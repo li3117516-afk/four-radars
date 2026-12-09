@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>开源雷达 · 展示页</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a2e; line-height: 1.6; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 24px 16px 48px; }
+  a.back { color: #57606a; text-decoration: none; font-size: 14px; }
+  header { margin: 16px 0 8px; }
+  h1 { font-size: 30px; }
+  .tagline { color: #57606a; margin-top: 4px; }
+  .stats { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+  .stat { background: #fff; border: 1px solid #e3e6ea; border-radius: 10px; padding: 8px 14px; font-size: 14px; }
+  .stat b { color: #0969da; }
+  .snapshot { background: #fff8e6; border: 1px solid #f0dfa8; border-radius: 10px; padding: 10px 14px; font-size: 13px; color: #7a5b00; margin-bottom: 20px; }
+  .card { background: #fff; border: 1px solid #e3e6ea; border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; display: flex; gap: 14px; }
+  .rank { font-size: 20px; font-weight: 700; color: #0969da; min-width: 30px; text-align: right; }
+  .card h3 { font-size: 16px; }
+  .card h3 a { color: #0969da; text-decoration: none; }
+  .card h3 a:hover { text-decoration: underline; }
+  .meta { font-size: 13px; color: #57606a; }
+  .meta .up { color: #1a7f37; font-weight: 600; }
+  .desc { font-size: 14px; margin-top: 2px; }
+  footer { margin-top: 28px; font-size: 13px; color: #8a919a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html">← 返回四个雷达首页</a>
+  <header>
+    <h1>🌟 开源雷达</h1>
+    <p class="tagline">每天扫描 GitHub，发现正在飙升的优质开源项目——按增长排序，第一时间看到下一个热门仓库。</p>
+  </header>
+  <div class="stats">
+    <span class="stat">累计收录 <b>177</b> 个项目</span>
+    <span class="stat">上次扫描 <b>12/9 01:39</b>（新增 +19）</span>
+    <span class="stat">更新频率 <b>每天上午自动扫描</b></span>
+  </div>
+  <div class="snapshot">📌 本页是 2026 年 12 月 9 日的展示快照（默认按增长排序的前 10 个项目，star 数为快照时刻数值）。实时数据请看在线版（公开链接待分享）。</div>
+
+  <div class="card"><div class="rank">1</div><div>
+    <h3><a href="https://github.com/stablyai/orca">stablyai/orca</a></h3>
+    <p class="meta">⭐ 163,410 · <span class="up">+5,084</span> 自上次扫描 · TypeScript</p>
+    <p class="desc">可用自有订阅同时运行多个编码机器人，覆盖桌面、移动、远程。</p>
+  </div></div>
+
+  <div class="card"><div class="rank">2</div><div>
+    <h3><a href="https://github.com/larpcity/larp">larpcity/larp</a></h3>
+    <p class="meta">⭐ 12,124 · <span class="up">+2,720</span> 自上次扫描 · HLSL</p>
+    <p class="desc">Xbox 转 Windows D3D12 兼容层源码，面向游戏兼容。</p>
+  </div></div>
+
+  <div class="card"><div class="rank">3</div><div>
+    <h3><a href="https://github.com/Niko1221/Strata">Niko1221/Strata</a></h3>
+    <p class="meta">⭐ 57,819 · <span class="up">+1,529</span> 自上次扫描 · C++</p>
+    <p class="desc">Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.</p>
+  </div></div>
+
+  <div class="card"><div class="rank">4</div><div>
+    <h3><a href="https://github.com/wrong-nebula/forma">wrong-nebula/forma</a></h3>
+    <p class="meta">⭐ 11,294 · <span class="up">+1,443</span> 自上次扫描 · Rust</p>
+    <p class="desc">A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server.</p>
+  </div></div>
+
+  <div class="card"><div class="rank">5</div><div>
+    <h3><a href="https://github.com/unslothai/unsloth">unslothai/unsloth</a></h3>
+    <p class="meta">⭐ 82,555 · <span class="up">+1,321</span> 自上次扫描 · Python</p>
+    <p class="desc">本地运行与训练大模型和扩散模型的界面工具。</p>
+  </div></div>
+
+  <div class="card"><div class="rank">6</div><div>
+    <h3><a href="https://github.com/wrong-nebula/sculta">wrong-nebula/sculta</a></h3>
+    <p class="meta">⭐ 14,020 · <span class="up">+1,243</span> 自上次扫描 · Rust</p>
+    <p class="desc">为 AI 智能体打造的 1.2MB 纯 Rust 无头 3D 建模引擎。</p>
+  </div></div>
+
+  <div class="card"><div class="rank">7</div><div>
+    <h3><a href="https://github.com/morluto/rea">morluto/rea</a></h3>
+    <p class="meta">⭐ 493,736 · <span class="up">+1,158</span> 自上次扫描 · TypeScript</p>
+    <p class="desc">可逆向从应用行为到原生二进制，覆盖面广。</p>
+  </div></div>
+
+  <div class="card"><div class="rank">8</div><div>
+    <h3><a href="https://github.com/HKUDS/Game-Anything">HKUDS/Game-Anything</a></h3>
+    <p class="meta">⭐ 3,585 · <span class="up">+1,134</span> 自上次扫描 · JavaScript</p>
+    <p class="desc">玩游戏学知识的 AI 智能体游戏生成项目（Game-Anything: Play Games. Learn Anything）。</p>
+  </div></div>
+
+  <div class="card"><div class="rank">9</div><div>
+    <h3><a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a></h3>
+    <p class="meta">⭐ 319,567 · <span class="up">+998</span> 自上次扫描 · JavaScript</p>
+    <p class="desc">为多种 AI 编程工具优化智能体性能的系统。</p>
+  </div></div>
+
+  <div class="card"><div class="rank">10</div><div>
+    <h3><a href="https://github.com/Panniantong/Agent-Reach">Panniantong/Agent-Reach</a></h3>
+    <p class="meta">⭐ 118,296 · <span class="up">+952</span> 自上次扫描 · Python</p>
+    <p class="desc">Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p>
+  </div></div>
+
+  <footer>开源雷达 · 数据来自 GitHub 公开 API，每天上午自动扫描一次 · 本页为 GitHub 展示快照，实时数据见在线版。</footer>
+</div>
+</body>
+</html>

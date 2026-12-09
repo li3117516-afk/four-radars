@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商机雷达 · 展示页</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a2e; line-height: 1.6; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 24px 16px 48px; }
+  a.back { color: #57606a; text-decoration: none; font-size: 14px; }
+  header { margin: 16px 0 8px; }
+  h1 { font-size: 30px; }
+  .tagline { color: #57606a; margin-top: 4px; }
+  .stats { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+  .stat { background: #fff; border: 1px solid #e3e6ea; border-radius: 10px; padding: 8px 14px; font-size: 14px; }
+  .stat b { color: #d97706; }
+  .snapshot { background: #fff8e6; border: 1px solid #f0dfa8; border-radius: 10px; padding: 10px 14px; font-size: 13px; color: #7a5b00; margin-bottom: 20px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .chip { background: #eef2ff; color: #3730a3; border-radius: 999px; padding: 4px 12px; font-size: 13px; }
+  .card { background: #fff; border: 1px solid #e3e6ea; border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+  .card.top { border-color: #d97706; border-width: 2px; }
+  .card h3 { font-size: 17px; margin-bottom: 4px; }
+  .meta { font-size: 13px; color: #57606a; margin-bottom: 6px; }
+  .meta .str { color: #d97706; font-weight: 600; }
+  .idea { font-size: 14px; color: #0f766e; margin-top: 6px; }
+  footer { margin-top: 28px; font-size: 13px; color: #8a919a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html">← 返回四个雷达首页</a>
+  <header>
+    <h1>📡 商机雷达</h1>
+    <p class="tagline">每天扫描社区原帖与公开汇总页，挖掘真实市场需求信号——每条都附出处、原话和变现思路。</p>
+  </header>
+  <div class="stats">
+    <span class="stat">累计信号 <b>90</b></span>
+    <span class="stat">今日新增 <b>19</b></span>
+    <span class="stat">上次扫描 <b>12/9 01:05</b></span>
+    <span class="stat">更新频率 <b>每天上午自动扫描</b></span>
+  </div>
+  <div class="snapshot">📌 本页是 2026 年 12 月 9 日的展示快照。雷达每天自动更新，实时数据请看在线版（公开链接待分享）。</div>
+  <div class="chips">
+    <span class="chip">需求空白 · 42</span>
+    <span class="chip">高频吐槽 · 36</span>
+    <span class="chip">求推荐 · 9</span>
+    <span class="chip">新兴场景 · 3</span>
+  </div>
+
+  <div class="card top">
+    <h3>⭐ 最新 · 最强信号：iOS 用户求推荐好用的 V2EX 客户端，老客户端登录失败频发</h3>
+    <p class="meta"><span class="str">信号强度 5/5</span> · 求推荐 · 来源 V2EX · 2026-12-09</p>
+    <p>iOS 用户在 V2EX 发帖询问有什么好用的客户端，帖子共有 48 条回复，多人反复推荐现有客户端，同时有用户反映原客户端掉登录、登录失败、验证码加载不出来——稳定可登录的 iOS 客户端仍有明确需求。原话：「iOS 上有什么好用的 V2EX 客户端啊」</p>
+    <p class="idea">💡 变现思路：推出稳定登录、无闪退的 iOS 版 V2EX 客户端，买断或 Pro 订阅收费。</p>
+  </div>
+
+  <div class="card">
+    <h3>小企业 SaaS 订阅费失控：12 人公司年付近 5 万美元</h3>
+    <p class="meta"><span class="str">信号强度 4/5</span> · 高频吐槽 · 来源 Business Ideas DB · 2026-12-09</p>
+    <p>r/Entrepreneur 热帖：12 人公司审计发现 23 个订阅、月付 $4,100，五年间同类功能费用从 $1,200/月涨到 $4,100/月，工具每年涨价 15–20% 还把原有功能移入高价套餐。</p>
+    <p class="idea">💡 变现思路：SaaS 订阅审计工具 $29–49/月，或按节省金额抽成 10–20%。</p>
+  </div>
+
+  <div class="card">
+    <h3>小企业 CRM 太难用：改个字段就崩、报表难拉、App 卡顿</h3>
+    <p class="meta"><span class="str">信号强度 3/5</span> · 高频吐槽 · 来源 Business Ideas DB · 2026-12-09</p>
+    <p>用户吐槽用了几年的 CRM：自定义改动费时且常弄坏其他功能，报表要绕弯子才能拉出基础数据，邮件日历同步常出问题，手机 App 卡顿，仪表盘加载极慢。</p>
+    <p class="idea">💡 变现思路：轻量 CRM 订阅 $15–25/用户/月。</p>
+  </div>
+
+  <div class="card">
+    <h3>免费工具突然收费/关停，用户急求替代品（V2EX）</h3>
+    <p class="meta"><span class="str">信号强度 3/5</span> · 求推荐 · 来源 AimFast.Dev 日报 · 2026-12-09</p>
+    <p>B 站空降助手消失后用户发帖找替代；UU 远程开始收费后用户自写 Tailscale 组网替代方案。工具政策突变正在批量制造替代需求。</p>
+    <p class="idea">💡 变现思路：$19 一次性替代方案报告，或 $9/月工具变更监控订阅。</p>
+  </div>
+
+  <div class="card">
+    <h3>个体创业者想要一个真正一体化的 AI 助手</h3>
+    <p class="meta"><span class="str">信号强度 3/5</span> · 需求空白 · 来源 Business Ideas DB · 2026-12-09</p>
+    <p>个体创业者一人包揽销售、内容、邮件、日程，拼凑的免费工具彼此不互通，管理工具的时间比干活还多，想要一个能处理日常任务而不只是聊天的 AI 助手。</p>
+    <p class="idea">💡 变现思路：一体化 AI 商务助手订阅 $19–29/月。</p>
+  </div>
+
+  <div class="card">
+    <h3>无需绑银行卡的免费试用到期提醒 App</h3>
+    <p class="meta"><span class="str">信号强度 3/5</span> · 需求空白 · 来源 Neodrop · 2026-12-09</p>
+    <p>用户想要只需手动输入服务名和到期日的试用提醒工具：现有订阅追踪器都要求绑定银行账户，用户不愿为一个提醒交出银行凭证。</p>
+    <p class="idea">💡 变现思路：一次性买断 $2.99，或小额打赏。</p>
+  </div>
+
+  <div class="card">
+    <h3>V2EX Polish 插件卡顿，用户需要极简轻量的楼中楼显示工具</h3>
+    <p class="meta"><span class="str">信号强度 3/5</span> · 高频吐槽 · 来源 80aj.com · 2026-12-09</p>
+    <p>社区普遍反馈 V2EX Polish 插件卡顿，已有作者用几小时做了只做楼中楼显示的极简替代插件——用户需要不堆功能、只解决一个问题的轻量工具。</p>
+    <p class="idea">💡 变现思路：轻量极简浏览器插件，一次性买断。</p>
+  </div>
+
+  <div class="card">
+    <h3>小红书申诉石沉大海、无在线客服，三次违规就永久封号</h3>
+    <p class="meta"><span class="str">信号强度 3/5</span> · 高频吐槽 · 来源 App Store · 2026-12-09</p>
+    <p>用户反映申诉没用、私信客服一周无人理、平台没有在线客服；一个账号只有三次违规机会，第三次直接永久封号。</p>
+    <p class="idea">💡 变现思路：账号申诉代办、合规自查与封号风险预警服务。</p>
+  </div>
+
+  <div class="card">
+    <h3>知乎广告已侵入评论区，关闭按钮小到一点就误触跳转</h3>
+    <p class="meta"><span class="str">信号强度 3/5</span> · 高频吐槽 · 来源 App Store · 2026-12-09</p>
+    <p>老用户反映更新后评论区也出现广告，关闭按钮很小，试图关闭时很容易误触跳转到广告页。</p>
+    <p class="idea">💡 变现思路：无广告或可彻底关闭广告的第三方阅读客户端，按月订阅。</p>
+  </div>
+
+  <div class="card">
+    <h3>屏幕时间控制 App 定价过高，用户想找低价平替</h3>
+    <p class="meta"><span class="str">信号强度 2/5</span> · 高频吐槽 · 来源 Reddit r/SomebodyMakeThis · 2026-12-09</p>
+    <p>帖子抱怨主流屏幕时间控制 App 年费 $40–50 甚至 $80–100，折射出用户对高价防沉迷工具的不满与低价替代需求。</p>
+    <p class="idea">💡 变现思路：低价年费 $7.99 或终身买断 $14.99。</p>
+  </div>
+
+  <div class="card">
+    <h3>按星座推送每月美甲 forecast 并导流本地美甲师</h3>
+    <p class="meta"><span class="str">信号强度 1/5</span> · 新兴场景 · 来源 Reddit r/SomebodyMakeThis · 2026-12-09</p>
+    <p>用户选星座查看本月美甲款式，每款设计都是本地美甲师的真实作品并带预约按钮，把内容流量导给本地手艺人。</p>
+    <p class="idea">💡 变现思路：按预约抽佣 + 美甲师/门店入驻月费。</p>
+  </div>
+
+  <footer>商机雷达 · 信号来自社区原帖与公开汇总页，每条都附出处与原话 · 本页为 GitHub 展示快照，实时数据见在线版。</footer>
+</div>
+</body>
+</html>

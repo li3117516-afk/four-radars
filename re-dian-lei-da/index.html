@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>热点雷达 · 展示页</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0;}
+body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; background: #f6f7f9; color: #1a1a2e; line-height: 1.6;}
+.wrap { max-width: 860px; margin: 0 auto; padding: 24px 16px 48px;}
+a.back { color: #57606a; text-decoration: none; font-size: 14px;}
+header { margin: 16px 0 8px;}
+h1 { font-size: 30px;}
+.tagline { color: #57606a; margin-top: 4px;}
+.stats { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0;}
+.stat { background: #fff; border: 1px solid #e3e6ea; border-radius: 10px; padding: 8px 14px; font-size: 14px;}
+.stat b { color: #dc2626;}
+.snapshot { background: #fff8e6; border: 1px solid #f0dfa8; border-radius: 10px; padding: 10px 14px; font-size: 13px; color: #7a5b00; margin-bottom: 20px;}
+.card { background: #fff; border: 1px solid #e3e6ea; border-radius: 12px; padding: 16px 18px; margin-bottom: 12px;}
+.card h2 { font-size: 19px; margin-bottom: 10px;}
+ol { padding-left: 22px;}
+li { margin: 6px 0;}
+.heat { color: #dc2626; font-size: 13px; white-space: nowrap;}
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px;}
+@media (max-width: 640px) {.grid { grid-template-columns: 1fr;}}
+footer { margin-top: 28px; font-size: 13px; color: #8a919a;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← 返回四个雷达首页</a>
+<header>
+<h1>🔥 热点雷达</h1>
+<p class="tagline">同时追踪百度热搜、抖音热榜、今日头条热榜、B站热门四个平台的公开榜单，合并成一份全网热榜，每 6 小时自动更新。</p>
+</header>
+<div class="stats">
+<span class="stat">更新于 <b>12/9 12:08</b></span>
+<span class="stat"><b>4/4</b> 个平台抓取正常</span>
+<span class="stat">共 <b>199</b> 条</span>
+<span class="stat">更新频率 <b>每 6 小时</b></span>
+</div>
+<div class="snapshot">📌 本页是 2026 年 12 月 9 日 12:08 那一期榜单的展示快照。热点变得快，实时榜单请看在线版（公开链接待分享）。</div>
+
+<div class="card">
+<h2>🌐 全网综合热榜（四平台排名合并）</h2>
+<ol>
+<li>中纪委连打三“虎” <span class="heat">热度 780.9万</span></li>
+<li>金银油集体上涨 <span class="heat">热度 502.5万</span></li>
+<li>多家机构发声：A股筑底基本完成 <span class="heat">热度 608.8万</span></li>
+<li>俄罗斯高颜值展团参加中国航展 <span class="heat">热度 742.4万</span></li>
+<li>拜仁3:5不敌布拉格斯拉维亚 <span class="heat">热度 1211.3万</span></li>
+</ol>
+</div>
+
+<div class="grid">
+<div class="card">
+<h2>百度热搜</h2>
+<ol>
+<li>中纪委连打三“虎” <span class="heat">780.9万</span></li>
+<li>陆续到账！四大行将发现金红包 <span class="heat">771.2万</span></li>
+<li>“青春小店”如何激发城市活力 <span class="heat">761.9万</span></li>
+<li>对巨贪适用死刑 击碎腐败侥幸 <span class="heat">752.2万</span></li>
+<li>俄罗斯高颜值展团参加中国航展 <span class="heat">742.4万</span></li>
+</ol>
+</div>
+<div class="card">
+<h2>抖音热榜</h2>
+<ol>
+<li>拜仁3:5不敌布拉格斯拉维亚 <span class="heat">1211.3万</span></li>
+<li>第十六届中国航展 <span class="heat">1110.5万</span></li>
+<li>建设统一大市场如何让百姓有感有得 <span class="heat">1106.9万</span></li>
+<li>WTT香港总决赛今日开赛 <span class="heat">1080.2万</span></li>
+<li>异环1.6版本前瞻 <span class="heat">1025.6万</span></li>
+</ol>
+</div>
+<div class="card">
+<h2>今日头条热榜</h2>
+<ol>
+<li>“22亿巨贪”杨有林被执行死刑 <span class="heat">2772.4万</span></li>
+<li>中纪委连打三“虎” <span class="heat">2508.6万</span></li>
+<li>科技向新 动能更新 <span class="heat">2269.9万</span></li>
+<li>媒体：对巨贪适用死刑击碎腐败侥幸 <span class="heat">2053.8万</span></li>
+<li>重庆“虎”罗蔺被双开 <span class="heat">1858.4万</span></li>
+</ol>
+</div>
+<div class="card">
+<h2>B站热门</h2>
+<ol>
+<li>沈腾·斯内普在霍格沃茨的第一堂课 <span class="heat">播放 46.7万</span></li>
+<li>「蚂蚁」搬家了，我们春节见！ <span class="heat">播放 123.8万</span></li>
+<li>聊斋系列之《陆判》（上） <span class="heat">播放 128.1万</span></li>
+<li>《原神》达妮卡角色PV——「冰锋海」 <span class="heat">播放 108.9万</span></li>
+<li>《宇宙级运动员》 <span class="heat">播放 54.3万</span></li>
+</ol>
+</div>
+</div>
+
+<footer>数据来源：百度热搜、抖音热榜、今日头条热榜、Bilibili 热门，抓取自各平台公开榜单页。综合榜按各平台名次合并计算，同一话题在多个平台上榜会合并为一条。· 本页为 GitHub 展示快照，实时数据见在线版。</footer>
+</div>
+</body>
+</html>
