@@ -1,0 +1,69 @@
+name: radars
+
+# 四个雷达 · 独立代码版自动运行
+# 每天跑一次四个 radar.py，并把各自的 output/ 与 state.json 提交回仓库。
+# fork 本仓库后，在 Actions 页启用 workflows 即可；也可手动 Run workflow。
+on:
+  schedule:
+    # UTC 01:17 ≈ 北京时间 09:17（GitHub 定时任务可能有延迟，属正常）
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radars
+  cancel-in-progress: false
+
+jobs:
+  run-radars:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 每个雷达独立一步：单个失败不挡其他雷达，日志里如实记录
+      - name: 开源雷达
+        continue-on-error: true
+        working-directory: code/kai-yuan-lei-da
+        env:
+          # Actions 自带 token，限额比未授权高，无需任何配置
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 radar.py
+
+      - name: 热点雷达
+        continue-on-error: true
+        working-directory: code/re-dian-lei-da
+        run: python3 radar.py
+
+      - name: 商机雷达
+        continue-on-error: true
+        working-directory: code/shang-ji-lei-da
+        env:
+          # 可选：在仓库 Settings → Secrets 里加 LLM_API_KEY 后
+          # 商机雷达会启用模型提炼；不加则用关键词初筛，照常运行
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: python3 radar.py
+
+      - name: 羊毛雷达
+        continue-on-error: true
+        working-directory: code/yang-mao-lei-da
+        run: python3 radar.py
+
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add code
+          if git diff --cached --quiet; then
+            echo "没有变化，跳过提交"
+          else
+            git commit -m "radars: auto update $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
