@@ -11,6 +11,7 @@
 
 👉 **在线看展示页**：https://li3117516-afk.github.io/four-radars/ —— 四个雷达各有一张卡片，点卡片进入各自的展示页（内容为 2026-12-09 的快照）。
 🧰 **想自己搭一个？** 看复刻搭建说明 [SETUP.md](SETUP.md) —— 四个雷达的完整搭建方法（Space 规格 + 定时任务 + 原版扫描提示词），在自己的 Muse 里照着就能复刻一套。
+💻 **想要真代码自己跑？** 看 [code/README.md](code/README.md) —— 四个雷达的独立 Python 代码版（零依赖），下载或 fork 后在本机、服务器或 GitHub Actions 里就能跑起来。
 
 ---
 

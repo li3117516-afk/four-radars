@@ -1,0 +1,253 @@
+{
+ "signals": {
+  "https://www.v2ex.com/t/1263499|115 网盘， 18 年 vip/800 元/无空间，值不值得上车，有没有跑路风险？": {
+   "title": "115 网盘， 18 年 VIP/800 元/无空间，值不值得上车，有没有跑路风险？",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1263499",
+   "extra": "V2EX · 问与答 · 52 回复",
+   "excerpt": "如题，115 生活 18 周年三重礼领了 75T 空间，开个这个无空间的会员怎么样？",
+   "evidence_quote": "如题，115 生活 18 周年三重礼领了 75T 空间，开个这个无空间的会员怎么样？",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-10"
+  },
+  "https://www.v2ex.com/t/1263589|redpot zero v0.4.0：纯 rust 异地组网与智能分流": {
+   "title": "RedPot Zero v0.4.0：纯 Rust 异地组网与智能分流",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1263589",
+   "extra": "V2EX · 分享创造 · 0 回复",
+   "excerpt": "前前后后用过 Tailscale、ZeroTier 和 EasyTier，基本把异地组网的坑都踩了一遍： - **Tailscale** 的控制面、MagicDNS 和 Exit Node 体验很好，但在国内三网（电信/联通/移动）多层对称 CGNAT 环境下，一旦打洞失败退回海外官方 DERP，晚高峰延迟直接飙升；自己建私有 DERP 又得折腾域名、证书和防白嫖。 - **ZeroTier** 的多网络隔离很顺手，但国内 Planet 握手偏慢，对称 NAT 打洞成功率也不理想。 - 家里有 NAS、手里有几台国内轻量云和海外小鸡时，一直想要一个**把三网打洞、抗 UDP QoS、自建中继极",
+   "evidence_quote": "前前后后用过 Tailscale、ZeroTier 和 EasyTier，基本把异地组网的坑都踩了一遍： - **Tailscale** 的控制面、MagicDNS 和 Exit Node 体验很好，但在国内三网（电信/联通/移动）多层对称 CGNAT 环境下，一旦打洞失败退回海外官方 DERP，晚高峰延迟直接飙升；自",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "想要一个"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-10"
+  },
+  "https://www.v2ex.com/t/1263573|macos27 外接戴尔的拓展副屏幕使用异常": {
+   "title": "MacOS27 外接戴尔的拓展副屏幕使用异常",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1263573",
+   "extra": "V2EX · macOS · 0 回复",
+   "excerpt": "经常遇到全屏使用 如 chrome ,vscode 等工具全屏使用，此时，鼠标移动到底部出现 apple 自己底部快捷应用图标，点击任何图标没有反应，必须缩小全屏的应用，再去点击图标才有用。 偶遇无论无法点击全屏，也是无效的。有没有遇到的伙伴， macos 26 没有以上问题，是我 2 周前升级 27 的，就频繁出现问题，我都要怀疑了，mac 还能正常办公么。",
+   "evidence_quote": "经常遇到全屏使用 如 chrome ,vscode 等工具全屏使用，此时，鼠标移动到底部出现 apple 自己底部快捷应用图标，点击任何图标没有反应，必须缩小全屏的应用，再去点击图标才有用。 偶遇无论无法点击全屏，也是无效的。有没有遇到的伙伴， macos 26 没有以上问题，是我 2 周前升级 27 的，就频繁出现问",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-10"
+  },
+  "https://www.v2ex.com/t/1263570|1password 还有不到 2 个月就到期了，有没有便宜的续费渠道？": {
+   "title": "1password 还有不到 2 个月就到期了，有没有便宜的续费渠道？",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1263570",
+   "extra": "V2EX · 问与答 · 5 回复",
+   "excerpt": "前几年土区低价上车的",
+   "evidence_quote": "前几年土区低价上车的",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-10"
+  },
+  "https://www.v2ex.com/t/1263547|请问有没有不掺水的图片生成中转站推荐呢？": {
+   "title": "请问有没有不掺水的图片生成中转站推荐呢？",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1263547",
+   "extra": "V2EX · 问与答 · 0 回复",
+   "excerpt": "朋友让我使用 AI 帮忙生成一个包装图片。 想着一步到位，用点好大模型，就没有使用豆包，而某中转站，里面还有余额，就使用 API 去调用，调用的是 gpt-image2.6 这个。 结果返回的图片怎么看也不满意，这设计也就这样一般般吧。还在想，设计师这个行业还是需要几年时间才会被 AI 赶上的，还有市场。 然后中转站余额不多，剩下的几块钱一下子就用光了，而图片觉得一般般就想再改一下，就直接打开 chatgpt 的网站，free 版本。哇！！！直接打开新世界的大门，一步到位，效果 YYDS，才发现，不是 AI 不够强，是中转站掺水太严重了。不是酒里掺水，而是水里掺酒了。 现在网页版本额度用光了，",
+   "evidence_quote": "朋友让我使用 AI 帮忙生成一个包装图片。 想着一步到位，用点好大模型，就没有使用豆包，而某中转站，里面还有余额，就使用 API 去调用，调用的是 gpt-image2.6 这个。 结果返回的图片怎么看也不满意，这设计也就这样一般般吧。还在想，设计师这个行业还是需要几年时间才会被 AI 赶上的，还有市场。 然后中转站余",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-10"
+  },
+  "https://news.ycombinator.com/item?id=50831517|ask hn: how do you organise your knowledge?": {
+   "title": "Ask HN: How do you organise your knowledge?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50831517",
+   "extra": "Hacker News · Ask HN · 4 评论",
+   "excerpt": "How do you keep track of interlinked pieces of information? I am talking about job applications, christmas gifts or upcoming deadlines. I sometimes resort to Excel, but it doesn&#x27;t work that well as a database, and I end up yak-shaving too much. Gave Obsidian a shot as well, but have found that ",
+   "evidence_quote": "How do you keep track of interlinked pieces of information? I am talking about job applications, christmas gifts or upcoming deadlines. I sometimes resort to Ex",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-10"
+  },
+  "https://news.ycombinator.com/item?id=50829644|why do i see so many secure connection warnings?": {
+   "title": "Why do I see so many secure connection warnings?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50829644",
+   "extra": "Hacker News · Ask HN · 1 评论",
+   "excerpt": "Within the last few months I&#x27;ve started seeing the alerts from Chrome &quot;This site doesn&#x27;t support a secure connection&quot; Is there a reason that this is popping up more frequently? Did whatever checks for security in Chrome recently change?",
+   "evidence_quote": "Within the last few months I&#x27;ve started seeing the alerts from Chrome &quot;This site doesn&#x27;t support a secure connection&quot; Is there a reason that",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-10"
+  },
+  "https://news.ycombinator.com/item?id=50826327|ask hn: how to find clients": {
+   "title": "Ask HN: How to Find Clients",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50826327",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "Given the rise of AI, code is cheap and so many layoffs and so many applicants for too little jobs. So, is there any way to find the clients, does this make sense to reach to vibe coders and ask like I have years of experience building this and I can help you. Sending messages&#x2F;emails to founder",
+   "evidence_quote": "Given the rise of AI, code is cheap and so many layoffs and so many applicants for too little jobs. So, is there any way to find the clients, does this make sen",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-10"
+  },
+  "https://news.ycombinator.com/item?id=50826155|ask hn: is there is any open source hacker news alternative?": {
+   "title": "Ask HN: Is there is any open source Hacker News alternative?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50826155",
+   "extra": "Hacker News · Ask HN · 44 评论",
+   "excerpt": "I like Hacker News, but I hate the fact that it&#x27;s not opensource and I started hating using any single propriety service. Is there is any opensource alternative? Bonus points if it has native Android client.",
+   "evidence_quote": "I like Hacker News, but I hate the fact that it&#x27;s not opensource and I started hating using any single propriety service. Is there is any opensource altern",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-10"
+  },
+  "https://news.ycombinator.com/item?id=50820748|ask hn: is there something better than claude code?": {
+   "title": "Ask HN: Is there something better than Claude Code?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50820748",
+   "extra": "Hacker News · Ask HN · 4 评论",
+   "excerpt": "have you tried using different setups and experienced better results? (opencode, openchamber?...)",
+   "evidence_quote": "have you tried using different setups and experienced better results? (opencode, openchamber?...)",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-10"
+  }
+ },
+ "runs": [
+  {
+   "ts": "2026-12-10 13:18:41",
+   "new": 5,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 53 帖，命中 5 条",
+     "fetched": 53,
+     "hits": 5
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 404: Not Found",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 0 条",
+     "fetched": 50,
+     "hits": 0
+    }
+   ]
+  },
+  {
+   "ts": "2026-12-10 13:18:56",
+   "new": 5,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 53 帖，命中 5 条",
+     "fetched": 53,
+     "hits": 5
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 404: Not Found",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 5 条",
+     "fetched": 50,
+     "hits": 5
+    }
+   ]
+  }
+ ],
+ "last_sources": [
+  {
+   "name": "V2EX",
+   "ok": true,
+   "note": "抓到 53 帖，命中 5 条",
+   "fetched": 53,
+   "hits": 5
+  },
+  {
+   "name": "Reddit",
+   "ok": false,
+   "note": "本轮抓取失败：HTTP Error 404: Not Found",
+   "fetched": 0,
+   "hits": 0
+  },
+  {
+   "name": "Hacker News",
+   "ok": true,
+   "note": "抓到 50 帖，命中 5 条",
+   "fetched": 50,
+   "hits": 5
+  }
+ ]
+}
