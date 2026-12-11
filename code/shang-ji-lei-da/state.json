@@ -169,6 +169,227 @@
    "monetization": "",
    "refined": false,
    "found_on": "2026-12-10"
+  },
+  "https://www.v2ex.com/t/1263766|orca 很好，但它太重了，我做了轻量开源的原生 app「cove」，无 webview 套壳，支持原生 ios 和 android": {
+   "title": "Orca 很好，但它太重了，我做了轻量开源的原生 App「Cove」，无 WebView 套壳，支持原生 iOS 和 Android",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1263766",
+   "extra": "V2EX · 分享创造 · 90 回复",
+   "excerpt": "Orca 用 Git Worktree 隔离多个 AI Coding Agent 的思路很好，但它是 Electron 全家桶（内置 Monaco 编辑器、Chromium 浏览器、xterm.js 终端等），长期挂在后台内存和发热都比较吃力。我平时写代码还是习惯用自己的编辑器和浏览器，只想要一个**够轻、够快、能管好多个 Agent 且手机随时能操控**的原生工作台。 所以我做了 **Cove**，MIT 开源，目前桌面端（macOS / Windows / Linux）和移动端（iOS / Android）都已经可用： GitHub：https://github.com/murongg/c",
+   "evidence_quote": "Orca 用 Git Worktree 隔离多个 AI Coding Agent 的思路很好，但它是 Electron 全家桶（内置 Monaco 编辑器、Chromium 浏览器、xterm.js 终端等），长期挂在后台内存和发热都比较吃力。我平时写代码还是习惯用自己的编辑器和浏览器，只想要一个**够轻、够快、能管好",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "想要一个"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://www.v2ex.com/t/1264023|发现一个打开就能玩的网页游戏站：60+ 款免费游戏，还能拉朋友联机": {
+   "title": "发现一个打开就能玩的网页游戏站：60+ 款免费游戏，还能拉朋友联机",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1264023",
+   "extra": "V2EX · 分享发现 · 0 回复",
+   "excerpt": "- **简体中文主站（星入幻境）** [https://www.xrhshui.com/zh/](https://www.xrhshui.com/zh/) - **英文主站（XEROSH）** [https://www.xrhshui.com/](https://www.xrhshui.com/) 想找个打开浏览器就能随手玩一局的网站？分享一下我做的 **星入幻境（XEROSH）**。这是一个有 60 多款免费游戏的网页游戏站，无需下载或注册。首页可以按类型挑游戏，从 3D 赛车、街机和解谜，到 RPG、经营、体育和棋牌都有。电脑、手机和平板都可以玩，具体键位和横竖屏要求可以在每款游戏的玩法指",
+   "evidence_quote": "- **简体中文主站（星入幻境）** [https://www.xrhshui.com/zh/](https://www.xrhshui.com/zh/) - **英文主站（XEROSH）** [https://www.xrhshui.com/](https://www.xrhshui.com/) 想找个打开浏览器就能",
+   "category": "recommendation",
+   "matched_keywords": [
+    "想找"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://www.v2ex.com/t/1263998|[出租] 日本 mac mini m6 远程整机 万兆网 速度嘎嘎快": {
+   "title": "[出租] 日本 Mac mini M6 远程整机 万兆网 速度嘎嘎快",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1263998",
+   "extra": "V2EX · 推广 · 0 回复",
+   "excerpt": "我在日本，家里放了台 Mac mini M6，16G 内存 256G 硬盘 租给国内需要用 Mac 的朋友，一台机器一个人，现在找客户这么难么，有没有老板给个机会。 我家用的 NURO 10G 有线，24 小时开着，断电了能自己开机。日本住宅 IP，我测过信任分 97（他们 100 分我也不知道咋搞的），GitHub 延迟 13ms，国内连过来不卡。 远程桌面交付，给你 ID 和验证码就能连，不用装一堆东西。机器跟我家里内网是隔开的，有监控，出问题能自动恢复。你还有个专属页面可以自己重启开机，不用等我。 到期自动锁机清数据，下一位拿到的是干净的。我只租机器和宽带，账号你自己的。这样你的号和机器",
+   "evidence_quote": "我在日本，家里放了台 Mac mini M6，16G 内存 256G 硬盘 租给国内需要用 Mac 的朋友，一台机器一个人，现在找客户这么难么，有没有老板给个机会。 我家用的 NURO 10G 有线，24 小时开着，断电了能自己开机。日本住宅 IP，我测过信任分 97（他们 100 分我也不知道咋搞的），GitHub ",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://www.v2ex.com/t/1263994|成都网络安全公司招人": {
+   "title": "成都网络安全公司招人",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1263994",
+   "extra": "V2EX · 酷工作 · 0 回复",
+   "excerpt": "我们公司在找做 Linux / VPP 转发的高手，不要新手，要相对工作年较限高的。 条件是熟悉 Linux、VPP/DPDK 二三层转发、会性能调优。 我观察了一下最多给 20K 左右，想找工作的留一下微信，我加你。 有效期截止到 2027 年 1 月 1 日。",
+   "evidence_quote": "我们公司在找做 Linux / VPP 转发的高手，不要新手，要相对工作年较限高的。 条件是熟悉 Linux、VPP/DPDK 二三层转发、会性能调优。 我观察了一下最多给 20K 左右，想找工作的留一下微信，我加你。 有效期截止到 2027 年 1 月 1 日。",
+   "category": "recommendation",
+   "matched_keywords": [
+    "想找"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://www.v2ex.com/t/1263988|大家有没有收集限免 app 的习惯？": {
+   "title": "大家有没有收集限免 app 的习惯？",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1263988",
+   "extra": "V2EX · 分享发现 · 11 回复",
+   "excerpt": "截止目前，已经收集了 900 多个 App。 每天几乎不间断，看到有意思的 App 就会顺手收集一下。最近感觉 App 上新越来越频繁，每天要处理的数量也越来越多，突然有点收集不过来了。🤣 一开始只是觉得挺有意思，没想到慢慢变成了一件需要持续投入时间的事情。 顺便分享一下我自己做的一个小项目：AppStash: App Archive Notes ![IMG_2026-12-11-19-21-13-1.webp](https://cdn.jsdelivr.net/gh/zhen-ke/img@main/202606/IMG_2026-12-11-19-21-13-1.webp) 不知道 V2E",
+   "evidence_quote": "截止目前，已经收集了 900 多个 App。 每天几乎不间断，看到有意思的 App 就会顺手收集一下。最近感觉 App 上新越来越频繁，每天要处理的数量也越来越多，突然有点收集不过来了。🤣 一开始只是觉得挺有意思，没想到慢慢变成了一件需要持续投入时间的事情。 顺便分享一下我自己做的一个小项目：AppStash: App",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://news.ycombinator.com/item?id=50854831|ask hn: technical books for learning ai?": {
+   "title": "Ask HN: Technical Books for Learning AI?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50854831",
+   "extra": "Hacker News · Ask HN · 14 评论",
+   "excerpt": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!",
+   "evidence_quote": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nit",
+   "category": "recommendation",
+   "matched_keywords": [
+    "recommend"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://news.ycombinator.com/item?id=50852567|ask hn: parents of hn, how do you guide your kids into digital life?": {
+   "title": "Ask HN: Parents of HN, how do you guide your kids into digital life?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50852567",
+   "extra": "Hacker News · Ask HN · 9 评论",
+   "excerpt": "Beyond delaying the first device as much as possible, what&#x27;s your approach? I am less interested in technical advice. It tends to change frequently.",
+   "evidence_quote": "Beyond delaying the first device as much as possible, what&#x27;s your approach? I am less interested in technical advice. It tends to change frequently.",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://news.ycombinator.com/item?id=50852200|ask hn: how do you deal with \"goal drift\" among agents?": {
+   "title": "Ask HN: How do you deal with \"goal drift\" among agents?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50852200",
+   "extra": "Hacker News · Ask HN · 1 评论",
+   "excerpt": "",
+   "evidence_quote": "Ask HN: How do you deal with \"goal drift\" among agents?",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://news.ycombinator.com/item?id=50851493|ask hn: can you please share your best prompts and agent-skills?": {
+   "title": "Ask HN: Can you please share your best prompts and agent-skills?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50851493",
+   "extra": "Hacker News · Ask HN · 3 评论",
+   "excerpt": "I don&#x27;t prefer using generally available skills, these aren&#x27;t one size fits all, unlike libraries or open-source modules. I would like to learn about your observations, and thus the changes you have made to your prompting style and skills. How do you go about prompting? How are you creatin",
+   "evidence_quote": "I don&#x27;t prefer using generally available skills, these aren&#x27;t one size fits all, unlike libraries or open-source modules. I would like to learn about ",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://news.ycombinator.com/item?id=50851366|control-freak developers; how do you deal with the ai reality?": {
+   "title": "Control-freak developers; how do you deal with the AI reality?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50851366",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "I have always been a very strict developer (pedantic one might say); not allowing warnings when committing, very strict directory structures, naming conventions, etcetera. With this new reality where AI writes the code and one just prompts and reviews, I feel at times stressed about letting go of co",
+   "evidence_quote": "I have always been a very strict developer (pedantic one might say); not allowing warnings when committing, very strict directory structures, naming conventions",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://news.ycombinator.com/item?id=50850407|ask hn: how do you record resolutions for multiple versions of the same video": {
+   "title": "Ask HN: How do you record resolutions for multiple versions of the same video",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50850407",
+   "extra": "Hacker News · Ask HN · 2 评论",
+   "excerpt": "I&#x27;m looking at a first-person video sample. The specifications state 1920×1080, but the preview MP4 is 1280×720. The &quot;width&quot; and &quot;height&quot; fields in the dataset correspond to the preview file. If a dataset provides the original, training, and preview versions, do you record t",
+   "evidence_quote": "I&#x27;m looking at a first-person video sample. The specifications state 1920×1080, but the preview MP4 is 1280×720. The &quot;width&quot; and &quot;height&quo",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://news.ycombinator.com/item?id=50849975|ask hn: annoying my team with prs all day": {
+   "title": "Ask HN: Annoying my team with PRs all day",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50849975",
+   "extra": "Hacker News · Ask HN · 2 评论",
+   "excerpt": "We are all busy and our team chat is basically everyone posting MRs all day so they can get the checkmark to merge it. Half the team leaves the AI slop description so it becomes impossible to read without losing your mind. On top of that, I myself feel like I’m annoying people because in the world o",
+   "evidence_quote": "We are all busy and our team chat is basically everyone posting MRs all day so they can get the checkmark to merge it. Half the team leaves the AI slop descript",
+   "category": "complaint",
+   "matched_keywords": [
+    "annoying"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
+  },
+  "https://news.ycombinator.com/item?id=50838027|how do you manage multiple apps revenue and spend together": {
+   "title": "How do you manage multiple apps revenue and spend together",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50838027",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "scalesensor.com",
+   "evidence_quote": "scalesensor.com",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-12"
   }
  },
  "runs": [
@@ -225,29 +446,56 @@
      "hits": 5
     }
    ]
+  },
+  {
+   "ts": "2026-12-12 00:21:58",
+   "new": 13,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 45 帖，命中 5 条",
+     "fetched": 45,
+     "hits": 5
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 8 条",
+     "fetched": 50,
+     "hits": 8
+    }
+   ]
   }
  ],
  "last_sources": [
   {
    "name": "V2EX",
    "ok": true,
-   "note": "抓到 53 帖，命中 5 条",
-   "fetched": 53,
+   "note": "抓到 45 帖，命中 5 条",
+   "fetched": 45,
    "hits": 5
   },
   {
    "name": "Reddit",
    "ok": false,
-   "note": "本轮抓取失败：HTTP Error 404: Not Found",
+   "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
    "fetched": 0,
    "hits": 0
   },
   {
    "name": "Hacker News",
    "ok": true,
-   "note": "抓到 50 帖，命中 5 条",
+   "note": "抓到 50 帖，命中 8 条",
    "fetched": 50,
-   "hits": 5
+   "hits": 8
   }
  ]
 }

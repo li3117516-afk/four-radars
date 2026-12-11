@@ -296,6 +296,72 @@
    "source_url": "https://www.ghacks.net/2026/11/30/crystaldiskmark-developer-is-building-cpuix-a-benchmark-for-40-years-of-processors/",
    "published": "Mon, 30 No",
    "found_at": "2026-12-10 13:18:41"
+  },
+  "https://www.appinn.com/videoproc-26/|26款软件免费拿！videoproc 圣诞狂欢，还有 ai 视频图像增强终身版": {
+   "title": "26款软件免费拿！VideoProc 圣诞狂欢，还有 AI 视频图像增强终身版",
+   "category": "其他",
+   "value_text": "又到了一年一度的圣诞福利季。如果你还在为&#8221;软件正版太贵&#8221;发愁，那这次 VideoProc 的圣诞 Advent Calendar 活动值得蹲一蹲。今年 VideoProc 团队",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/videoproc-26/",
+   "published": "Fri, 11 De",
+   "found_at": "2026-12-12 00:21:59"
+  },
+  "https://www.appinn.com/123pan-free-upload-download-restrictions/|【更新】123 云盘免费用户可在凌晨2点至早上9点免费取回「首次上传」数据": {
+   "title": "【更新】123 云盘免费用户可在凌晨2点至早上9点免费取回「首次上传」数据",
+   "category": "其他",
+   "value_text": "另外，感谢来自 oxvxo 同学的提醒，123网盘政策变化： 可在凌晨2点至早上9点免费取回自己首次上传的数据 免费用户每月可享20GB文件首传流量 原标题：123 云盘免费用户已无法上传、下载文件，",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/123pan-free-upload-download-restrictions/",
+   "published": "Fri, 11 De",
+   "found_at": "2026-12-12 00:21:59"
+  },
+  "https://www.appinn.com/eggs-1year-cv-domain/|赛博领鸡蛋：1年免费 .cv 顶级域名": {
+   "title": "赛博领鸡蛋：1年免费 .cv 顶级域名",
+   "category": "银行支付",
+   "value_text": "感谢 @千里猫 同学在论坛爆料：0 元拿下一年 .cv 顶级根域名（ola.cv），免信用卡实测可用且可托管 CF 刚实测成功，.cv 域名注册商 ola.cv 放了个首年立减 $10 的优惠码，正常",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/eggs-1year-cv-domain/",
+   "published": "Fri, 11 De",
+   "found_at": "2026-12-12 00:21:59"
+  },
+  "https://www.appinn.com/china-ex-city/|中国城市制霸：点亮你去过的中国城市": {
+   "title": "中国城市制霸：点亮你去过的中国城市",
+   "category": "平台补贴",
+   "value_text": "还记得中国制霸么？ 这是一个开源的在线小游戏，你可以在简化的中国地图上用不同颜色标记居住、游玩、去过的地方，然后生成一张图片。 风格是这样的： 前几天，开发者 @IdealistYu 同学在发现频道推",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/china-ex-city/",
+   "published": "Thu, 10 De",
+   "found_at": "2026-12-12 00:21:59"
+  },
+  "https://www.ghacks.net/2026/12/10/diablo-first-person-mod-is-complete-and-lets-you-play-the-1996-classic-from-a-new-view/|diablo first person mod is complete and lets you play the 1996 classic from a new view": {
+   "title": "Diablo First Person Mod Is Complete and Lets You Play the 1996 Classic From a New View",
+   "category": "其他",
+   "value_text": "A free mod that turns the original Diablo into a first-person game is now complete. Thank you for being a Ghacks reader. The post Diablo First Person Mod Is Complete and Lets You Play the 1996 Classic",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "Ghacks",
+   "source_url": "https://www.ghacks.net/2026/12/10/diablo-first-person-mod-is-complete-and-lets-you-play-the-1996-classic-from-a-new-view/",
+   "published": "Thu, 10 De",
+   "found_at": "2026-12-12 00:21:59"
+  },
+  "https://www.ghacks.net/2026/12/10/microsoft-confirms-windows-11-december-update-breaks-bluetooth-hands-free-calling/|microsoft confirms windows 11 december update breaks bluetooth hands-free calling": {
+   "title": "Microsoft Confirms Windows 11 December Update Breaks Bluetooth Hands-Free Calling",
+   "category": "其他",
+   "value_text": "Microsoft has confirmed that the December 2026 security update for Windows 11 breaks Bluetooth hands-free calling on some PCs. Thank you for being a Ghacks reader. The post Microsoft Confirms Windows ",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "Ghacks",
+   "source_url": "https://www.ghacks.net/2026/12/10/microsoft-confirms-windows-11-december-update-breaks-bluetooth-hands-free-calling/",
+   "published": "Thu, 10 De",
+   "found_at": "2026-12-12 00:21:59"
   }
  },
  "runs": [
@@ -333,18 +399,53 @@
     }
    ],
    "error": ""
+  },
+  {
+   "ts": "2026-12-12 00:21:59",
+   "status": "ok",
+   "fetched": 110,
+   "new": 6,
+   "removed": 0,
+   "feeds": [
+    {
+     "name": "什么值得买",
+     "ok": true,
+     "note": "抓到 20 条，命中 0 条"
+    },
+    {
+     "name": "小众软件",
+     "ok": true,
+     "note": "抓到 10 条，命中 4 条"
+    },
+    {
+     "name": "异次元软件世界",
+     "ok": true,
+     "note": "抓到 30 条，命中 20 条"
+    },
+    {
+     "name": "少数派",
+     "ok": true,
+     "note": "抓到 10 条，命中 0 条"
+    },
+    {
+     "name": "Ghacks",
+     "ok": true,
+     "note": "抓到 40 条，命中 6 条"
+    }
+   ],
+   "error": ""
   }
  ],
  "last_feeds": [
   {
    "name": "什么值得买",
    "ok": true,
-   "note": "抓到 20 条，命中 2 条"
+   "note": "抓到 20 条，命中 0 条"
   },
   {
    "name": "小众软件",
    "ok": true,
-   "note": "抓到 10 条，命中 1 条"
+   "note": "抓到 10 条，命中 4 条"
   },
   {
    "name": "异次元软件世界",
@@ -359,7 +460,7 @@
   {
    "name": "Ghacks",
    "ok": true,
-   "note": "抓到 40 条，命中 4 条"
+   "note": "抓到 40 条，命中 6 条"
   }
  ]
 }
