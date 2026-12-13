@@ -492,6 +492,125 @@
    "monetization": "",
    "refined": false,
    "found_on": "2026-12-12"
+  },
+  "https://www.v2ex.com/t/1264354|求教大肥鱼的食用姿势？——制作 ppt 的感想一篇": {
+   "title": "求教大肥鱼的食用姿势？——制作 ppt 的感想一篇",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1264354",
+   "extra": "V2EX · AI Agent 智能体 · 1 回复",
+   "excerpt": "做一个 PPT，感觉 deepseek 相比 GPT 来讲还是相对不好用的。 gpt 的话，我只需要把素材提供给它，它就能生成一个差不多的稿子。然后我逐页的去修改的时候，它能很快理解我的意图，能给我创造各种好用的小工具。然后，对我的意图理解的比较到位，遣词造句等方面也很优秀。 比如，我让他自己手搓了 3 个工具， 一个是 PPT 实时预览，这样可以在不打扰他对 PPT 原文件进行读写的同时，我可以看到 PPT 的改动。 第二个是排版操作工具，就相当于是电脑上的那种画图，使用简单的几何图形和文字在画布上设计排版和文字大纲，然后他就能读取这个版式并且利用我提供的素材去做设计。 第三个是图片批注工具",
+   "evidence_quote": "做一个 PPT，感觉 deepseek 相比 GPT 来讲还是相对不好用的。 gpt 的话，我只需要把素材提供给它，它就能生成一个差不多的稿子。然后我逐页的去修改的时候，它能很快理解我的意图，能给我创造各种好用的小工具。然后，对我的意图理解的比较到位，遣词造句等方面也很优秀。 比如，我让他自己手搓了 3 个工具， 一个",
+   "category": "complaint",
+   "matched_keywords": [
+    "不好用"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-13"
+  },
+  "https://www.v2ex.com/t/1264329|[秋招疑问] 大家知道系统工程师吗": {
+   "title": "[秋招疑问] 大家知道系统工程师吗",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1264329",
+   "extra": "V2EX · 酷工作 · 8 回复",
+   "excerpt": "最近收到不少系统工程的岗位，感觉主要负责跨部门技术协调、整机联调和指标拆解，本人还没工作过，也没接触过系统工程师岗位，感觉像是项目经理或者架构师？ 有没有大神大概说一下这个岗位发展前景如何，跳槽是否会受限制，因为收到的 offer 行业比较小众，未来如果跳槽到其他行业通用性强吗？会不会因为行业太小众被锁死？",
+   "evidence_quote": "最近收到不少系统工程的岗位，感觉主要负责跨部门技术协调、整机联调和指标拆解，本人还没工作过，也没接触过系统工程师岗位，感觉像是项目经理或者架构师？ 有没有大神大概说一下这个岗位发展前景如何，跳槽是否会受限制，因为收到的 offer 行业比较小众，未来如果跳槽到其他行业通用性强吗？会不会因为行业太小众被锁死？",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-13"
+  },
+  "https://www.v2ex.com/t/1264327|做了个帮查出海法规、给 word 加批注的 mcp / skill，想找几个真实问题测测": {
+   "title": "做了个帮查出海法规、给 Word 加批注的 MCP / Skill，想找几个真实问题测测",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1264327",
+   "extra": "V2EX · 推广 · 0 回复",
+   "excerpt": "做了个查出海法规、给 Word 加批注的 MCP / Skill，想找几个真实问题测测 我是做跨境业务的律师，最近做了个小工具，叫 X-Linked Counsel。 起因是我自己用 AI 查法律问题时，经常要花第二遍工夫去找它说的那条规定。给它看一份合同也有类似的问题：聊天框里列了五六条注意事项，我还得翻回 Word 找它说的是哪段。于是我先做了两件事：查到依据时附上出处，审 Word 时把批注挂到对应条款旁边。 我把它做成了 **MCP 和 Skill 两种接入方式**，因为我平时就在 AI 助手里问问题、看文件，想让查资料和审合同也能在同一个对话里做。 现在想找些没提前准备过的问题试试。",
+   "evidence_quote": "做了个查出海法规、给 Word 加批注的 MCP / Skill，想找几个真实问题测测 我是做跨境业务的律师，最近做了个小工具，叫 X-Linked Counsel。 起因是我自己用 AI 查法律问题时，经常要花第二遍工夫去找它说的那条规定。给它看一份合同也有类似的问题：聊天框里列了五六条注意事项，我还得翻回 Word",
+   "category": "recommendation",
+   "matched_keywords": [
+    "想找"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-13"
+  },
+  "https://news.ycombinator.com/item?id=50876719|has anyone written a complex software system with claude?": {
+   "title": "Has anyone written a complex software system with Claude?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50876719",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "has anyone written a complex software system with Claude? does it work? how do you know the output is correct? Claude has (in my opinion) fallen off a cliff since that IPO - the hallucinations are becoming endemic and catastrophic - the only ai danger is its sheer incompetence and inability to do an",
+   "evidence_quote": "has anyone written a complex software system with Claude? does it work? how do you know the output is correct? Claude has (in my opinion) fallen off a cliff sin",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-13"
+  },
+  "https://news.ycombinator.com/item?id=50874241|ask hn: how are you doing ui/ux with ai/llms?": {
+   "title": "Ask HN: How are you doing UI/UX with AI/LLMs?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50874241",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "Put it simply, how are you doing UI&#x2F;UX in this era (especially with LLMs)? There is a whole load of new frameworks now that I&#x27;m lost in this sea of slop and can&#x27;t decide on something to even give a try And how do you prevent it from looking vibecoded slop?",
+   "evidence_quote": "Put it simply, how are you doing UI&#x2F;UX in this era (especially with LLMs)? There is a whole load of new frameworks now that I&#x27;m lost in this sea of sl",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-13"
+  },
+  "https://news.ycombinator.com/item?id=50867587|ask hn: how do you stay up-to-date on current events and discourse within china?": {
+   "title": "Ask HN: How do you stay up-to-date on current events and discourse within China?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50867587",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "I’ve been reading AI-2040 this morning, and this passage jumped out to me: “ We can still proceed with AI development, but we must do it more cautiously, more transparently, and involving many more countries and companies. To the surprise of many in DC, China proves receptive. They had been debating",
+   "evidence_quote": "I’ve been reading AI-2040 this morning, and this passage jumped out to me: “ We can still proceed with AI development, but we must do it more cautiously, more t",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-13"
+  },
+  "https://news.ycombinator.com/item?id=50866437|ask hn: how do you even read through the plan generated by llms?": {
+   "title": "Ask HN: How do you even read through the plan generated by LLMs?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50866437",
+   "extra": "Hacker News · Ask HN · 7 评论",
+   "excerpt": "LLMs generate mountains of text, without a coherent flow. The sentences read like instructions list. The terminology it uses makes me question my judgement. How do you go about approving the plan? Do you discuss beforehand, and again afterwards? Do you just discuss once, either before or after and t",
+   "evidence_quote": "LLMs generate mountains of text, without a coherent flow. The sentences read like instructions list. The terminology it uses makes me question my judgement. How",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-13"
   }
  },
  "runs": [
@@ -602,15 +721,42 @@
      "hits": 9
     }
    ]
+  },
+  {
+   "ts": "2026-12-13 22:25:34",
+   "new": 7,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 50 帖，命中 3 条",
+     "fetched": 50,
+     "hits": 3
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 6 条",
+     "fetched": 50,
+     "hits": 6
+    }
+   ]
   }
  ],
  "last_sources": [
   {
    "name": "V2EX",
    "ok": true,
-   "note": "抓到 40 帖，命中 4 条",
-   "fetched": 40,
-   "hits": 4
+   "note": "抓到 50 帖，命中 3 条",
+   "fetched": 50,
+   "hits": 3
   },
   {
    "name": "Reddit",
@@ -622,9 +768,9 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "note": "抓到 50 帖，命中 9 条",
+   "note": "抓到 50 帖，命中 6 条",
    "fetched": 50,
-   "hits": 9
+   "hits": 6
   }
  ]
 }
