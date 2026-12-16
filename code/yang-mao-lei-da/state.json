@@ -648,6 +648,17 @@
    "source_url": "https://www.ghacks.net/2026/12/15/google-launches-the-free-gemini-agent-that-runs-errands-in-gmail-calendar-and-the-web/",
    "published": "Tue, 15 De",
    "found_at": "2026-12-16 04:18:35"
+  },
+  "https://www.appinn.com/iphone-backup-for-qnap/|不用 icloud，将 iphone 无线备份到 nas：开源免费的 iphone backup for qnap": {
+   "title": "不用 iCloud，将 iPhone 无线备份到 NAS：开源免费的 iPhone Backup for QNAP",
+   "category": "其他",
+   "value_text": "如果家里有一台常年开机的 NAS，为什么不直接用它来备份 iPhone 呢？ 来自发现频道，QNAP 的老朋友 枫叶飘落 同学自荐：https://meta.appinn.net/t/topic/98",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/iphone-backup-for-qnap/",
+   "published": "Wed, 16 De",
+   "found_at": "2026-12-16 20:20:50"
   }
  },
  "runs": [
@@ -860,18 +871,53 @@
     }
    ],
    "error": ""
+  },
+  {
+   "ts": "2026-12-16 20:20:50",
+   "status": "ok",
+   "fetched": 110,
+   "new": 1,
+   "removed": 0,
+   "feeds": [
+    {
+     "name": "什么值得买",
+     "ok": true,
+     "note": "抓到 20 条，命中 0 条"
+    },
+    {
+     "name": "小众软件",
+     "ok": true,
+     "note": "抓到 10 条，命中 2 条"
+    },
+    {
+     "name": "异次元软件世界",
+     "ok": true,
+     "note": "抓到 30 条，命中 19 条"
+    },
+    {
+     "name": "少数派",
+     "ok": true,
+     "note": "抓到 10 条，命中 0 条"
+    },
+    {
+     "name": "Ghacks",
+     "ok": true,
+     "note": "抓到 40 条，命中 10 条"
+    }
+   ],
+   "error": ""
   }
  ],
  "last_feeds": [
   {
    "name": "什么值得买",
    "ok": true,
-   "note": "抓到 20 条，命中 3 条"
+   "note": "抓到 20 条，命中 0 条"
   },
   {
    "name": "小众软件",
    "ok": true,
-   "note": "抓到 10 条，命中 3 条"
+   "note": "抓到 10 条，命中 2 条"
   },
   {
    "name": "异次元软件世界",
