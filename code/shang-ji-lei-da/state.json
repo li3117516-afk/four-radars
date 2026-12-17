@@ -1245,6 +1245,193 @@
    "monetization": "",
    "refined": false,
    "found_on": "2026-12-16"
+  },
+  "https://www.v2ex.com/t/1265456|甲骨文机器抖动问题，选的是东京的鸡": {
+   "title": "甲骨文机器抖动问题，选的是东京的鸡",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1265456",
+   "extra": "V2EX · 问与答 · 0 回复",
+   "excerpt": "连接特别不稳定，换过一次 ip 了。公网 ssh 也不稳定。有没有什么办法可以改善？",
+   "evidence_quote": "连接特别不稳定，换过一次 ip 了。公网 ssh 也不稳定。有没有什么办法可以改善？",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-17"
+  },
+  "https://www.v2ex.com/t/1265437|国内有没有代理公司卖 gpt 订阅的公司": {
+   "title": "国内有没有代理公司卖 GPT 订阅的公司",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1265437",
+   "extra": "V2EX · 问与答 · 7 回复",
+   "excerpt": "一直有同事自己买号,公司担心员工个人购买海外订阅有合规风险, 付款充值也很麻烦,想了解一下,目前在国内有没有能光明正大卖 chatgpt 订阅号的代理公司. 最好能证明,有给国企,大公司供货的案例?",
+   "evidence_quote": "一直有同事自己买号,公司担心员工个人购买海外订阅有合规风险, 付款充值也很麻烦,想了解一下,目前在国内有没有能光明正大卖 chatgpt 订阅号的代理公司. 最好能证明,有给国企,大公司供货的案例?",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-17"
+  },
+  "https://www.v2ex.com/t/1265431|用户的真实反馈，甚至愿意把错误日志,用邮件发给你用来改善产品，真的太难得了。": {
+   "title": "用户的真实反馈，甚至愿意把错误日志,用邮件发给你用来改善产品，真的太难得了。",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1265431",
+   "extra": "V2EX · 程序员 · 5 回复",
+   "excerpt": "之前发布的 超级日记 APP，打通 iOS 和 MacOS 双端同步，一个类型错误，让用户无法同步，一个用户给找出来，列出来问题，然后发来错误日志。对于我这种开发者来说，非常有帮助，及时的解决了这个问题，避免更多用户受损。 没有什么比看到一位真实用户不仅在使用你做的东西，还愿意花时间翻查系统日志，给你发来一份用心写的错误报告，更让人欣慰了。 每一条真实的反馈，都在无声地提醒你：你的工作确实对某个真实的人有意义。心怀感激。✦ 互相帮助才能走的更远。",
+   "evidence_quote": "之前发布的 超级日记 APP，打通 iOS 和 MacOS 双端同步，一个类型错误，让用户无法同步，一个用户给找出来，列出来问题，然后发来错误日志。对于我这种开发者来说，非常有帮助，及时的解决了这个问题，避免更多用户受损。 没有什么比看到一位真实用户不仅在使用你做的东西，还愿意花时间翻查系统日志，给你发来一份用心写的错",
+   "category": "complaint",
+   "matched_keywords": [
+    "太难"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-17"
+  },
+  "https://www.v2ex.com/t/1265425|codex 额度到底有没有缩水？我找到了一种可以自己验证的方法": {
+   "title": "Codex 额度到底有没有缩水？我找到了一种可以自己验证的方法",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1265425",
+   "extra": "V2EX · OpenAI · 8 回复",
+   "excerpt": "看到最近有不少 V 友在讨论额度重置、额度合并的问题，很多人反馈额度感觉不经用了 我也一直有这个疑问。后来想到一个办法，如果把每消耗 1% 周额度所能使用的 Token 数量统计出来，按模型、按周进行对比，应该就能比较直观地看出额度有没有缩水了，下面是我的统计结果 ![1% 周额度能用多少](https://img.tokendot.app/share/limit-yield-zh.png) 从结果看我的 Codex 额度还可以，结合我自己的使用体验，有两个比较直观的感受 - 6.3 Astra 比 6.2 Sol 额度差点，但是比 6.2 Astra 抗用多了 - 整体看还是没 Claude",
+   "evidence_quote": "看到最近有不少 V 友在讨论额度重置、额度合并的问题，很多人反馈额度感觉不经用了 我也一直有这个疑问。后来想到一个办法，如果把每消耗 1% 周额度所能使用的 Token 数量统计出来，按模型、按周进行对比，应该就能比较直观地看出额度有没有缩水了，下面是我的统计结果 ![1% 周额度能用多少](https://img.t",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-17"
+  },
+  "https://news.ycombinator.com/item?id=50927797|ask hn: what are you using as the gym for your brain?": {
+   "title": "Ask HN: What are you using as the gym for your brain?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50927797",
+   "extra": "Hacker News · Ask HN · 1 评论",
+   "excerpt": "Using LLMs is making me lose my edge and sharpness. Is there anything out there like a gym for your brain? Something like Leetcode, but less pattern match-y and more indexed on problem solving and critical thinking.",
+   "evidence_quote": "Using LLMs is making me lose my edge and sharpness. Is there anything out there like a gym for your brain? Something like Leetcode, but less pattern match-y and",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-17"
+  },
+  "https://news.ycombinator.com/item?id=50926943|ask hn: how do you test firmware and hardware security?": {
+   "title": "Ask HN: How do you test firmware and hardware security?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50926943",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "If you work on devices, what does your security testing process look like? Are there tests you skip or put off? If so, why? Who does the testing, and what tools do you use?",
+   "evidence_quote": "If you work on devices, what does your security testing process look like? Are there tests you skip or put off? If so, why? Who does the testing, and what tools",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-17"
+  },
+  "https://news.ycombinator.com/item?id=50926250|ask hn: what should tech interviews even be like in the age of ai?": {
+   "title": "Ask HN: What should tech interviews even be like in the age of AI?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50926250",
+   "extra": "Hacker News · Ask HN · 1 评论",
+   "excerpt": "I kind of stepped away for a few years to help out with a startup which I now know isn&#x27;t going to lead to income so I&#x27;m contemplating jumping back into the pool and looking for work again. I hate interviewing, it&#x27;s pretty much the worst part of the whole process, so I dread that part.",
+   "evidence_quote": "I kind of stepped away for a few years to help out with a startup which I now know isn&#x27;t going to lead to income so I&#x27;m contemplating jumping back int",
+   "category": "recommendation",
+   "matched_keywords": [
+    "looking for"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-17"
+  },
+  "https://news.ycombinator.com/item?id=50922488|ask hn: why is there such glee for ai subsuming humanity?": {
+   "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50922488",
+   "extra": "Hacker News · Ask HN · 241 评论",
+   "excerpt": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don&#x27;t have enough information to differentiate. For some topics, it&#x27;s obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech ",
+   "evidence_quote": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don&#x27;t have enoug",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-17"
+  },
+  "https://news.ycombinator.com/item?id=50921260|ask hn: how do you maintain flow state when working agents?": {
+   "title": "Ask HN: How do you maintain flow state when working agents?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50921260",
+   "extra": "Hacker News · Ask HN · 2 评论",
+   "excerpt": "I&#x27;m constantly switching back and forth between conversations with different agents because they take time to respond to a message. I miss when I could spend hours focused on just one task. Has anyone found ways to reduce the amount of context switching they have to do when working with agents?",
+   "evidence_quote": "I&#x27;m constantly switching back and forth between conversations with different agents because they take time to respond to a message. I miss when I could spe",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-17"
+  },
+  "https://news.ycombinator.com/item?id=50919835|what job is there even for me?": {
+   "title": "What job is there even for me?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50919835",
+   "extra": "Hacker News · Ask HN · 19 评论",
+   "excerpt": "I am a 16 year old student. I have to choose an education for my self soon where I am from. Ever since I was little, I never really viewed myself in any sort of job situations or even being in school long. I have wanted to work with different themes many times, but not one of them to call a &quot;dr",
+   "evidence_quote": "I am a 16 year old student. I have to choose an education for my self soon where I am from. Ever since I was little, I never really viewed myself in any sort of",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-17"
+  },
+  "https://news.ycombinator.com/item?id=50918847|ask hn: am i the only one addicted to llm tokens?": {
+   "title": "Ask HN: Am I the only one addicted to LLM tokens?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50918847",
+   "extra": "Hacker News · Ask HN · 3 评论",
+   "excerpt": "The problem is, guys, I&#x27;m actively looking for a job, and while I don&#x27;t have one, I&#x27;m having such FOMO. So I&#x27;m spending a lot on AI subscriptions. When my opencode&#x2F;commandcode&#x2F;z.ai&#x2F;antigravity&#x2F;claude&#x2F;codex plans are depleted, I start using OpenRouter heav",
+   "evidence_quote": "The problem is, guys, I&#x27;m actively looking for a job, and while I don&#x27;t have one, I&#x27;m having such FOMO. So I&#x27;m spending a lot on AI subscrip",
+   "category": "recommendation",
+   "matched_keywords": [
+    "looking for"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-17"
   }
  },
  "runs": [
@@ -1463,14 +1650,41 @@
      "hits": 4
     }
    ]
+  },
+  {
+   "ts": "2026-12-17 15:14:11",
+   "new": 11,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 51 帖，命中 4 条",
+     "fetched": 51,
+     "hits": 4
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 7 条",
+     "fetched": 50,
+     "hits": 7
+    }
+   ]
   }
  ],
  "last_sources": [
   {
    "name": "V2EX",
    "ok": true,
-   "note": "抓到 48 帖，命中 4 条",
-   "fetched": 48,
+   "note": "抓到 51 帖，命中 4 条",
+   "fetched": 51,
    "hits": 4
   },
   {
@@ -1483,9 +1697,9 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "note": "抓到 50 帖，命中 4 条",
+   "note": "抓到 50 帖，命中 7 条",
    "fetched": 50,
-   "hits": 4
+   "hits": 7
   }
  ]
 }

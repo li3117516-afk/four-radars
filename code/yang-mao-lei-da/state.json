@@ -659,6 +659,39 @@
    "source_url": "https://www.appinn.com/iphone-backup-for-qnap/",
    "published": "Wed, 16 De",
    "found_at": "2026-12-16 20:20:50"
+  },
+  "https://post.smzdm.com/p/anv56pg0/|3780元的羊年金银币，为啥中签的人排队挂出\"原价出\"？": {
+   "title": "3780元的羊年金银币，为啥中签的人排队挂出\"原价出\"？",
+   "category": "银行支付",
+   "value_text": "这几天币圈群聊和评论区热闹得不寻常，刷屏的往往是仨字：原价出。出的正是央行11月27日刚发行的丁未羊年金银币，全套11枚，金、银、铂齐活，主打套币（3克金+15克银）官方零售3780元，和去年马年套币持平。抢到金币云商和银行抽签的人，排着队挂出\"原价改地...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/anv56pg0/",
+   "published": "Thu, 17 De",
+   "found_at": "2026-12-17 15:14:12"
+  },
+  "https://post.smzdm.com/p/aggo302d/|屏幕挂灯别盲买：这四关里，前两关过不了再便宜也白搭": {
+   "title": "屏幕挂灯别盲买：这四关里，前两关过不了再便宜也白搭",
+   "category": "其他",
+   "value_text": "深夜关掉顶灯，整张桌子只剩屏幕一块刺眼的亮。这是屏幕挂灯评论区里出现频率最高的画面，也是一切购买冲动的起点。近期几场热门横评把这个问题又炒热了一轮。屏心而论做了覆盖30-1400元的实拍实测大横评。亦直数码把17款屏幕挂灯分4档横评，光路、照度显色、操控...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/aggo302d/",
+   "published": "Thu, 17 De",
+   "found_at": "2026-12-17 15:14:12"
+  },
+  "https://www.ghacks.net/2026/12/16/roblox-pre-roll-video-ads-loading-screens/|roblox pre-roll video ads start playing while games load, and creators cannot opt out": {
+   "title": "Roblox Pre-Roll Video Ads Start Playing While Games Load, and Creators Cannot Opt Out",
+   "category": "其他",
+   "value_text": "Roblox pre-roll video ads started rolling out on December 15 to a small percentage of mobile players in free-to-play games, and game creators cannot opt out. Thank you for being a Ghacks reader. The p",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "Ghacks",
+   "source_url": "https://www.ghacks.net/2026/12/16/roblox-pre-roll-video-ads-loading-screens/",
+   "published": "Wed, 16 De",
+   "found_at": "2026-12-17 15:14:12"
   }
  },
  "runs": [
@@ -906,13 +939,48 @@
     }
    ],
    "error": ""
+  },
+  {
+   "ts": "2026-12-17 15:14:12",
+   "status": "ok",
+   "fetched": 110,
+   "new": 3,
+   "removed": 0,
+   "feeds": [
+    {
+     "name": "什么值得买",
+     "ok": true,
+     "note": "抓到 20 条，命中 2 条"
+    },
+    {
+     "name": "小众软件",
+     "ok": true,
+     "note": "抓到 10 条，命中 2 条"
+    },
+    {
+     "name": "异次元软件世界",
+     "ok": true,
+     "note": "抓到 30 条，命中 19 条"
+    },
+    {
+     "name": "少数派",
+     "ok": true,
+     "note": "抓到 10 条，命中 0 条"
+    },
+    {
+     "name": "Ghacks",
+     "ok": true,
+     "note": "抓到 40 条，命中 11 条"
+    }
+   ],
+   "error": ""
   }
  ],
  "last_feeds": [
   {
    "name": "什么值得买",
    "ok": true,
-   "note": "抓到 20 条，命中 0 条"
+   "note": "抓到 20 条，命中 2 条"
   },
   {
    "name": "小众软件",
@@ -932,7 +1000,7 @@
   {
    "name": "Ghacks",
    "ok": true,
-   "note": "抓到 40 条，命中 10 条"
+   "note": "抓到 40 条，命中 11 条"
   }
  ]
 }
