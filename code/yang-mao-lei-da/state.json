@@ -692,6 +692,17 @@
    "source_url": "https://www.ghacks.net/2026/12/16/roblox-pre-roll-video-ads-loading-screens/",
    "published": "Wed, 16 De",
    "found_at": "2026-12-17 15:14:12"
+  },
+  "https://post.smzdm.com/p/awwm2gqk/|圣诞树事件上线首日就翻车？别急着捡苹果，先白嫖一个头饰": {
+   "title": "圣诞树事件上线首日就翻车？别急着捡苹果，先白嫖一个头饰",
+   "category": "其他",
+   "value_text": "12月17日晚，《超自然行动组》的圣诞树事件上线。虫谷玩家一窝蜂涌向树下许愿，结果第二天一早，评论区一片心酸实录：有人吭哧吭哧合成金苹果挂上去，换来一个路牌、一个金元宝——平时从棺里摸出来都想掉头就跑的常驻小金。小红书小红书小红书先说一件稳赚不赔的事：官...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/awwm2gqk/",
+   "published": "Fri, 18 De",
+   "found_at": "2026-12-18 14:32:12"
   }
  },
  "runs": [
@@ -974,13 +985,48 @@
     }
    ],
    "error": ""
+  },
+  {
+   "ts": "2026-12-18 14:32:12",
+   "status": "ok",
+   "fetched": 110,
+   "new": 1,
+   "removed": 0,
+   "feeds": [
+    {
+     "name": "什么值得买",
+     "ok": true,
+     "note": "抓到 20 条，命中 1 条"
+    },
+    {
+     "name": "小众软件",
+     "ok": true,
+     "note": "抓到 10 条，命中 2 条"
+    },
+    {
+     "name": "异次元软件世界",
+     "ok": true,
+     "note": "抓到 30 条，命中 19 条"
+    },
+    {
+     "name": "少数派",
+     "ok": true,
+     "note": "抓到 10 条，命中 0 条"
+    },
+    {
+     "name": "Ghacks",
+     "ok": true,
+     "note": "抓到 40 条，命中 11 条"
+    }
+   ],
+   "error": ""
   }
  ],
  "last_feeds": [
   {
    "name": "什么值得买",
    "ok": true,
-   "note": "抓到 20 条，命中 2 条"
+   "note": "抓到 20 条，命中 1 条"
   },
   {
    "name": "小众软件",

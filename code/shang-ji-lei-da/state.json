@@ -1432,6 +1432,159 @@
    "monetization": "",
    "refined": false,
    "found_on": "2026-12-17"
+  },
+  "https://www.v2ex.com/t/1265707|ai 就是一场巨大的外包": {
+   "title": "AI 就是一场巨大的外包",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1265707",
+   "extra": "V2EX · 人工智能 · 0 回复",
+   "excerpt": "AI Agent 的直译是“代理人”，俗称外包。 用 AI 和外包，出问题的方式都一样： 需求没说清：你想要的是苹果，乙方听成了梨，做出来货不对板。用得好 AI 的人，多半会当甲方（领导）。 还有，你能外包的，永远只是你验收得了的那部分：不懂账的老板把账外包出去，账做得对不对，他也只能点头；不懂代码的人让 AI 写代码，里面有没有埋雷。所以找外包考验委托方的眼力 有些事外包不了：能外包思考过程，但没法外包理解。“这个答案对我意味着什么”“我为什么需要它”“和我别的事对不对得上”理解是人拿着这件事，在自己身上做一次对照。 能外包劳动，但没办法外包责任。代理人签的字、说错的话、改坏的代码，最后找的",
+   "evidence_quote": "AI Agent 的直译是“代理人”，俗称外包。 用 AI 和外包，出问题的方式都一样： 需求没说清：你想要的是苹果，乙方听成了梨，做出来货不对板。用得好 AI 的人，多半会当甲方（领导）。 还有，你能外包的，永远只是你验收得了的那部分：不懂账的老板把账外包出去，账做得对不对，他也只能点头；不懂代码的人让 AI 写代码",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-18"
+  },
+  "https://www.v2ex.com/t/1265691|apple tv 看 f1 直播，怎么设置呀": {
+   "title": "Apple tv 看 F1 直播，怎么设置呀",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1265691",
+   "extra": "V2EX · Apple · 2 回复",
+   "excerpt": "我用了梯子还是显示该地区不可用呀，佬有没有办法教教我呀",
+   "evidence_quote": "我用了梯子还是显示该地区不可用呀，佬有没有办法教教我呀",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-18"
+  },
+  "https://www.v2ex.com/t/1265680|求推荐支持 ipv6 的机场": {
+   "title": "求推荐支持 ipv6 的机场",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1265680",
+   "extra": "V2EX · 机场 · 0 回复",
+   "excerpt": "背景介绍：本地宽带有 ipv6，但是目前在用的机场不支持 ipv6 代理。 v 友们能推荐几个支持 ipv6 出口的机场吗，要能通过机场访问 ipv6 单栈网站。 示意图： 本地------IPv4/v6------>机场------IPv6------>IPv6 单栈网站",
+   "evidence_quote": "背景介绍：本地宽带有 ipv6，但是目前在用的机场不支持 ipv6 代理。 v 友们能推荐几个支持 ipv6 出口的机场吗，要能通过机场访问 ipv6 单栈网站。 示意图： 本地------IPv4/v6------>机场------IPv6------>IPv6 单栈网站",
+   "category": "recommendation",
+   "matched_keywords": [
+    "求推荐"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-18"
+  },
+  "https://www.v2ex.com/t/1265676|自己做了个音乐盒子 melofly，网页、windows、安卓都能用，邀请制小范围体验，来求吐槽": {
+   "title": "自己做了个音乐盒子 Melofly，网页、Windows、安卓都能用，邀请制小范围体验，来求吐槽",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1265676",
+   "extra": "V2EX · 分享创造 · 1 回复",
+   "excerpt": "发个自己做的个人项目：Melofly（乐飞）。 官网：https://www.melofly.cn ## 为什么做 平时听歌挺碎的：电脑上存了一堆本地音乐，出门用手机又得倒腾；试过几个播放器，要么界面太花，要么功能太杂。后来干脆自己动手做了一个：浏览器打开就能听，桌面端把家里的曲库带出来，手机、电脑用同一个网址。 ## 现在能干嘛 - 搜歌即听：输入歌名或歌手，点一下就播 - 封面态播放页：歌词浮在封面上，手机上左滑展开 - 我的音乐：家里的 Windows 电脑开着桌面端，就能把本地曲库共享给同一账号下的其他设备随身听 - 好友分享：好歌分享给好友，随时可以撤销 - 主题：深色 4 套、浅色",
+   "evidence_quote": "发个自己做的个人项目：Melofly（乐飞）。 官网：https://www.melofly.cn ## 为什么做 平时听歌挺碎的：电脑上存了一堆本地音乐，出门用手机又得倒腾；试过几个播放器，要么界面太花，要么功能太杂。后来干脆自己动手做了一个：浏览器打开就能听，桌面端把家里的曲库带出来，手机、电脑用同一个网址。 ##",
+   "category": "complaint",
+   "matched_keywords": [
+    "吐槽"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-18"
+  },
+  "https://www.v2ex.com/t/1265675|[成都求职] 5 年前端开发｜react / vue / 跨端｜随时到岗": {
+   "title": "[成都求职] 5 年前端开发｜React / Vue / 跨端｜随时到岗",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1265675",
+   "extra": "V2EX · 求职 · 1 回复",
+   "excerpt": "大家好，我是 Icey，有 5 年前端开发经验。Web 主要做 React、Vue 和 TypeScript；跨端和移动端用过 uni-app、React Native、Expo 和 Swift。日常使用 Codex、ChatGPT 等 AI 工具辅助开发，也做过 Agent 和 MCP 服务。 想找成都直招的前端、跨端岗位，全栈和 AI 应用开发也可以聊。不考虑外包或驻场，随时可以到岗。 - 中文简历：https://resume.levwu.me/zh-cn/ - English résumé：https://resume.levwu.me/en/ - GitHub：https://git",
+   "evidence_quote": "大家好，我是 Icey，有 5 年前端开发经验。Web 主要做 React、Vue 和 TypeScript；跨端和移动端用过 uni-app、React Native、Expo 和 Swift。日常使用 Codex、ChatGPT 等 AI 工具辅助开发，也做过 Agent 和 MCP 服务。 想找成都直招的前端、跨",
+   "category": "recommendation",
+   "matched_keywords": [
+    "想找"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-18"
+  },
+  "https://www.v2ex.com/t/1265658|[上海] yaso（a 轮外企）招产品工程师 product engineer（ai agent / 全栈）30-40k·13 薪": {
+   "title": "[上海] YASO（A 轮外企）招产品工程师 Product Engineer（AI Agent / 全栈）30-40K·13 薪",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1265658",
+   "extra": "V2EX · 酷工作 · 0 回复",
+   "excerpt": "**30-40K × 13 薪 + 期权 | 上海混合办公（每周到岗 3 天）| 不 996** ## 关于 YASO YASO 是国际品牌在中国的电商操作系统。我们为品牌运营天猫、抖音、小红书、京东等平台的店铺，并自研支撑这一切的技术：平台对接、自有数据层、AI 自动化，以及 GEO（追踪品牌在豆包、DeepSeek、Kimi、通义千问等 AI 助手里的表现）。我们的目标是用自研的 Agent 体系，重新定义 AI 时代的电商运营。A 轮外企，伦敦和上海共约 40 人。 ## 这个岗位 我们在上海招聘产品工程师（AI Agent/全栈/大模型应用）。我们想找电脑里总有东西在跑的人——一个在干",
+   "evidence_quote": "**30-40K × 13 薪 + 期权 | 上海混合办公（每周到岗 3 天）| 不 996** ## 关于 YASO YASO 是国际品牌在中国的电商操作系统。我们为品牌运营天猫、抖音、小红书、京东等平台的店铺，并自研支撑这一切的技术：平台对接、自有数据层、AI 自动化，以及 GEO（追踪品牌在豆包、DeepSeek",
+   "category": "recommendation",
+   "matched_keywords": [
+    "想找"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-18"
+  },
+  "https://news.ycombinator.com/item?id=50947509|i made an alternative to idm free open source 3x faster": {
+   "title": "I Made an Alternative to IDM Free Open Source 3X Faster",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50947509",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "COMBINING ONLINE FREE TOOLS AND RUST LANGUAGE I MANAGED TO OPENSOURCE A DOWNLOAD MANAGER THAT IS 5 TIMES FASTER THAN THE NORMAL BROWSER DOWNLOAD SPEED HELPING EVERY WINDOW USER TO DOWNLOAD FASTER EVEN YOUTUBE VIDEOS. THE LINK ABOVE IS FOR OUR DISCORD SERVER https:&#x2F;&#x2F;discord.gg&#x2F;uFEbfnx5",
+   "evidence_quote": "COMBINING ONLINE FREE TOOLS AND RUST LANGUAGE I MANAGED TO OPENSOURCE A DOWNLOAD MANAGER THAT IS 5 TIMES FASTER THAN THE NORMAL BROWSER DOWNLOAD SPEED HELPING E",
+   "category": "recommendation",
+   "matched_keywords": [
+    "alternative to"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-18"
+  },
+  "https://news.ycombinator.com/item?id=50940161|ask hn: how do you find purpose in work you're increasingly removed from?": {
+   "title": "Ask HN: How do you find purpose in work you're increasingly removed from?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50940161",
+   "extra": "Hacker News · Ask HN · 1 评论",
+   "excerpt": "To what extent can an individual yield purpose from a process if, at each step, they themselves become one more removed than at the last? To feel purpose at all from participation in a process requires being involved in it to some degree, even if only as an outside observer whose input is valued. Ma",
+   "evidence_quote": "To what extent can an individual yield purpose from a process if, at each step, they themselves become one more removed than at the last? To feel purpose at all",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-18"
+  },
+  "https://news.ycombinator.com/item?id=50939678|ask hn: how should i securely shred documents now?": {
+   "title": "Ask HN: How should I securely shred documents now?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50939678",
+   "extra": "Hacker News · Ask HN · 109 评论",
+   "excerpt": "Is there a straightforward way to shred or destroy documents at home now?",
+   "evidence_quote": "Is there a straightforward way to shred or destroy documents at home now?",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-18"
   }
  },
  "runs": [
@@ -1677,15 +1830,42 @@
      "hits": 7
     }
    ]
+  },
+  {
+   "ts": "2026-12-18 14:32:11",
+   "new": 9,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 50 帖，命中 6 条",
+     "fetched": 50,
+     "hits": 6
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 3 条",
+     "fetched": 50,
+     "hits": 3
+    }
+   ]
   }
  ],
  "last_sources": [
   {
    "name": "V2EX",
    "ok": true,
-   "note": "抓到 51 帖，命中 4 条",
-   "fetched": 51,
-   "hits": 4
+   "note": "抓到 50 帖，命中 6 条",
+   "fetched": 50,
+   "hits": 6
   },
   {
    "name": "Reddit",
@@ -1697,9 +1877,9 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "note": "抓到 50 帖，命中 7 条",
+   "note": "抓到 50 帖，命中 3 条",
    "fetched": 50,
-   "hits": 7
+   "hits": 3
   }
  ]
 }

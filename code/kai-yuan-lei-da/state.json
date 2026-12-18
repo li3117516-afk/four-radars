@@ -17,16 +17,16 @@
     "rust",
     "step"
    ],
-   "stars": 30401,
-   "forks": 2320,
-   "open_issues": 283,
+   "stars": 31578,
+   "forks": 2411,
+   "open_issues": 287,
    "license": "GPL-3.0",
    "repo_created_at": "2026-12-02",
    "pushed_at": "2026-12-14",
    "stars_at_first_seen": 16199,
-   "prev_stars": 29274,
+   "prev_stars": 30401,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "larpcity/larp": {
    "full_name": "larpcity/larp",
@@ -104,16 +104,16 @@
     "reinforcement-learning",
     "rl-environment"
    ],
-   "stars": 8105,
-   "forks": 777,
-   "open_issues": 15,
+   "stars": 8262,
+   "forks": 793,
+   "open_issues": 9,
    "license": "MIT",
    "repo_created_at": "2026-12-06",
    "pushed_at": "2026-12-17",
    "stars_at_first_seen": 5069,
-   "prev_stars": 7966,
+   "prev_stars": 8105,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "RitOnchain/awesome-claude-trading": {
    "full_name": "RitOnchain/awesome-claude-trading",
@@ -126,16 +126,16 @@
     "algorithmic-trading",
     "claude"
    ],
-   "stars": 4682,
-   "forks": 697,
-   "open_issues": 23,
+   "stars": 4699,
+   "forks": 701,
+   "open_issues": 24,
    "license": "NOASSERTION",
    "repo_created_at": "2026-12-08",
    "pushed_at": "2026-12-09",
    "stars_at_first_seen": 3874,
-   "prev_stars": 4654,
+   "prev_stars": 4682,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "openai/mcpfs": {
    "full_name": "openai/mcpfs",
@@ -215,16 +215,16 @@
    "html_url": "https://github.com/MiniMax-AI/MFlashKV",
    "language": "C++",
    "topics": [],
-   "stars": 3304,
-   "forks": 357,
-   "open_issues": 22,
+   "stars": 3324,
+   "forks": 359,
+   "open_issues": 23,
    "license": "MIT",
    "repo_created_at": "2026-12-05",
    "pushed_at": "2026-12-15",
    "stars_at_first_seen": 2702,
-   "prev_stars": 3273,
+   "prev_stars": 3304,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "Covex-Code/covex-neuron": {
    "full_name": "Covex-Code/covex-neuron",
@@ -242,16 +242,16 @@
     "pytorch",
     "vllm"
    ],
-   "stars": 3471,
+   "stars": 3465,
    "forks": 1802,
-   "open_issues": 16,
+   "open_issues": 17,
    "license": "Apache-2.0",
    "repo_created_at": "2026-12-05",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 2456,
-   "prev_stars": 3475,
+   "prev_stars": 3471,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "xikhar/pixelcore": {
    "full_name": "xikhar/pixelcore",
@@ -301,18 +301,18 @@
    "topics": [
     "android",
     "ios",
-    "virtual-machine"
+    "ios-on-android"
    ],
-   "stars": 14919,
-   "forks": 1672,
-   "open_issues": 347,
+   "stars": 15748,
+   "forks": 1786,
+   "open_issues": 430,
    "license": "GPL-3.0",
    "repo_created_at": "2026-12-09",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 2081,
-   "prev_stars": 14425,
+   "prev_stars": 14919,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "luka0x12/Lyra": {
    "full_name": "luka0x12/Lyra",
@@ -341,16 +341,16 @@
    "html_url": "https://github.com/sai2fast/zword",
    "language": "Rust",
    "topics": [],
-   "stars": 3177,
-   "forks": 391,
-   "open_issues": 11,
+   "stars": 3253,
+   "forks": 400,
+   "open_issues": 15,
    "license": "Apache-2.0",
    "repo_created_at": "2026-12-07",
    "pushed_at": "2026-12-16",
    "stars_at_first_seen": 1917,
-   "prev_stars": 3120,
+   "prev_stars": 3177,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "LumineResearch/Lumine2": {
    "full_name": "LumineResearch/Lumine2",
@@ -430,16 +430,16 @@
    "html_url": "https://github.com/QwinkleTee/fastsh",
    "language": "Rust",
    "topics": [],
-   "stars": 2540,
-   "forks": 169,
+   "stars": 2599,
+   "forks": 175,
    "open_issues": 45,
    "license": "MIT",
    "repo_created_at": "2026-12-06",
    "pushed_at": "2026-12-14",
    "stars_at_first_seen": 1700,
-   "prev_stars": 2470,
+   "prev_stars": 2540,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "atomsprout/vphone-windows": {
    "full_name": "atomsprout/vphone-windows",
@@ -462,16 +462,16 @@
     "vulkan",
     "windows"
    ],
-   "stars": 2280,
-   "forks": 266,
-   "open_issues": 9,
+   "stars": 2315,
+   "forks": 269,
+   "open_issues": 3,
    "license": "NOASSERTION",
    "repo_created_at": "2026-12-06",
    "pushed_at": "2026-12-17",
    "stars_at_first_seen": 1609,
-   "prev_stars": 2248,
+   "prev_stars": 2280,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "sfumato-ai/tela": {
    "full_name": "sfumato-ai/tela",
@@ -575,16 +575,16 @@
     "model-provider",
     "openai-compatible"
    ],
-   "stars": 99155,
-   "forks": 2871,
-   "open_issues": 152,
+   "stars": 99450,
+   "forks": 2888,
+   "open_issues": 95,
    "license": "NOASSERTION",
    "repo_created_at": "2026-09-24",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 96530,
-   "prev_stars": 98926,
+   "prev_stars": 99155,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "storytold/photocraft": {
    "full_name": "storytold/photocraft",
@@ -602,16 +602,16 @@
     "photo-editing",
     "rust"
    ],
-   "stars": 84849,
-   "forks": 14736,
-   "open_issues": 6029,
+   "stars": 84969,
+   "forks": 14750,
+   "open_issues": 6210,
    "license": "Apache-2.0",
    "repo_created_at": "2026-09-30",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 83908,
-   "prev_stars": 84739,
+   "prev_stars": 84849,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "Gathin23/cleanyourtv": {
    "full_name": "Gathin23/cleanyourtv",
@@ -639,16 +639,16 @@
     "vibe-coding",
     "xiaomi"
    ],
-   "stars": 65172,
-   "forks": 8660,
-   "open_issues": 107,
+   "stars": 65286,
+   "forks": 8686,
+   "open_issues": 129,
    "license": "NOASSERTION",
    "repo_created_at": "2026-10-17",
    "pushed_at": "2026-12-17",
    "stars_at_first_seen": 64120,
-   "prev_stars": 65090,
+   "prev_stars": 65172,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "Niko1221/Strata": {
    "full_name": "Niko1221/Strata",
@@ -658,16 +658,16 @@
    "html_url": "https://github.com/Niko1221/Strata",
    "language": "C++",
    "topics": [],
-   "stars": 65082,
-   "forks": 7218,
-   "open_issues": 2827,
+   "stars": 65544,
+   "forks": 7264,
+   "open_issues": 2920,
    "license": "MIT",
    "repo_created_at": "2026-09-24",
    "pushed_at": "2026-12-16",
    "stars_at_first_seen": 59078,
-   "prev_stars": 64605,
+   "prev_stars": 65082,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "storytold/craft-anything": {
    "full_name": "storytold/craft-anything",
@@ -677,16 +677,16 @@
    "html_url": "https://github.com/storytold/craft-anything",
    "language": "Rust",
    "topics": [],
-   "stars": 53450,
-   "forks": 10547,
-   "open_issues": 645,
+   "stars": 53735,
+   "forks": 10582,
+   "open_issues": 651,
    "license": "Apache-2.0",
    "repo_created_at": "2026-10-31",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 51146,
-   "prev_stars": 53202,
+   "prev_stars": 53450,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "yetone/magpie": {
    "full_name": "yetone/magpie",
@@ -712,16 +712,16 @@
     "macos",
     "windows"
    ],
-   "stars": 49656,
-   "forks": 4676,
-   "open_issues": 7108,
+   "stars": 49997,
+   "forks": 4715,
+   "open_issues": 7154,
    "license": "MIT",
    "repo_created_at": "2026-09-23",
    "pushed_at": "2026-12-17",
    "stars_at_first_seen": 47333,
-   "prev_stars": 49406,
+   "prev_stars": 49656,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "ccch1mneyyy/dsh-Go": {
    "full_name": "ccch1mneyyy/dsh-Go",
@@ -743,16 +743,16 @@
     "flutter",
     "llm"
    ],
-   "stars": 60100,
-   "forks": 2337,
-   "open_issues": 1684,
+   "stars": 62140,
+   "forks": 2406,
+   "open_issues": 1745,
    "license": "AGPL-3.0",
    "repo_created_at": "2026-10-25",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 42356,
-   "prev_stars": 58183,
+   "prev_stars": 60100,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "NandhaKishorM/laya": {
    "full_name": "NandhaKishorM/laya",
@@ -816,16 +816,16 @@
     "sqlite",
     "typescript"
    ],
-   "stars": 44348,
-   "forks": 15929,
-   "open_issues": 191,
+   "stars": 45376,
+   "forks": 16316,
+   "open_issues": 220,
    "license": "AGPL-3.0",
    "repo_created_at": "2026-10-08",
    "pushed_at": "2026-12-17",
    "stars_at_first_seen": 35837,
-   "prev_stars": 43492,
+   "prev_stars": 44348,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "KnifeLemon/Filee": {
    "full_name": "KnifeLemon/Filee",
@@ -856,16 +856,16 @@
     "video-converter",
     "windows"
    ],
-   "stars": 37109,
-   "forks": 2095,
+   "stars": 37352,
+   "forks": 2107,
    "open_issues": 145,
    "license": "MIT",
    "repo_created_at": "2026-09-29",
    "pushed_at": "2026-12-17",
    "stars_at_first_seen": 35184,
-   "prev_stars": 36907,
+   "prev_stars": 37109,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "wheresryan22/anatomy": {
    "full_name": "wheresryan22/anatomy",
@@ -880,16 +880,16 @@
     "svg",
     "vizualization"
    ],
-   "stars": 31681,
-   "forks": 2728,
+   "stars": 31761,
+   "forks": 2741,
    "open_issues": 76,
    "license": "MIT",
    "repo_created_at": "2026-10-08",
    "pushed_at": "2026-10-18",
    "stars_at_first_seen": 31019,
-   "prev_stars": 31621,
+   "prev_stars": 31681,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "heydamir/unslop": {
    "full_name": "heydamir/unslop",
@@ -899,16 +899,16 @@
    "html_url": "https://github.com/heydamir/unslop",
    "language": "JavaScript",
    "topics": [],
-   "stars": 31017,
-   "forks": 2085,
-   "open_issues": 20,
+   "stars": 31373,
+   "forks": 2112,
+   "open_issues": 21,
    "license": "CC-BY-4.0",
    "repo_created_at": "2026-10-29",
    "pushed_at": "2026-12-11",
    "stars_at_first_seen": 28368,
-   "prev_stars": 30680,
+   "prev_stars": 31017,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "deepseek-ai/DeepInfer": {
    "full_name": "deepseek-ai/DeepInfer",
@@ -918,16 +918,16 @@
    "html_url": "https://github.com/deepseek-ai/DeepInfer",
    "language": "Python",
    "topics": [],
-   "stars": 28111,
-   "forks": 3518,
-   "open_issues": 331,
+   "stars": 28136,
+   "forks": 3524,
+   "open_issues": 332,
    "license": "Apache-2.0",
    "repo_created_at": "2026-10-16",
    "pushed_at": "2026-12-16",
    "stars_at_first_seen": 27964,
-   "prev_stars": 28100,
+   "prev_stars": 28111,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "google-research/harness2": {
    "full_name": "google-research/harness2",
@@ -937,16 +937,16 @@
    "html_url": "https://github.com/google-research/harness2",
    "language": "Python",
    "topics": [],
-   "stars": 29179,
-   "forks": 2933,
-   "open_issues": 225,
+   "stars": 29286,
+   "forks": 2942,
+   "open_issues": 220,
    "license": "Apache-2.0",
    "repo_created_at": "2026-10-06",
    "pushed_at": "2026-11-02",
    "stars_at_first_seen": 27720,
-   "prev_stars": 29074,
+   "prev_stars": 29179,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "lemomo-ai/lemo-opuscar": {
    "full_name": "lemomo-ai/lemo-opuscar",
@@ -977,16 +977,16 @@
     "video-production",
     "webgl"
    ],
-   "stars": 30410,
-   "forks": 4045,
+   "stars": 30687,
+   "forks": 4085,
    "open_issues": 4,
    "license": "NOASSERTION",
    "repo_created_at": "2026-09-26",
    "pushed_at": "2026-11-26",
    "stars_at_first_seen": 27569,
-   "prev_stars": 30191,
+   "prev_stars": 30410,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "google/elephant-goldfish-model": {
    "full_name": "google/elephant-goldfish-model",
@@ -1032,16 +1032,16 @@
    "html_url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
    "language": "TypeScript",
    "topics": [],
-   "stars": 25570,
-   "forks": 3250,
+   "stars": 25596,
+   "forks": 3258,
    "open_issues": 0,
    "license": "MIT",
    "repo_created_at": "2026-10-31",
    "pushed_at": "2026-11-03",
    "stars_at_first_seen": 25371,
-   "prev_stars": 25554,
+   "prev_stars": 25570,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "browser-use/jev-ultrafast": {
    "full_name": "browser-use/jev-ultrafast",
@@ -1070,16 +1070,16 @@
    "html_url": "https://github.com/Droid-Deck/DroidDeck",
    "language": "Kotlin",
    "topics": [],
-   "stars": 25032,
-   "forks": 1289,
-   "open_issues": 983,
+   "stars": 25117,
+   "forks": 1290,
+   "open_issues": 982,
    "license": "GPL-3.0",
    "repo_created_at": "2026-09-24",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 24151,
-   "prev_stars": 24972,
+   "prev_stars": 25032,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "anefzaoui/misterdownloadmanager": {
    "full_name": "anefzaoui/misterdownloadmanager",
@@ -1110,16 +1110,16 @@
     "youtube-downloader",
     "yt-dlp"
    ],
-   "stars": 25248,
-   "forks": 2094,
-   "open_issues": 77,
+   "stars": 25472,
+   "forks": 2107,
+   "open_issues": 84,
    "license": "GPL-3.0",
    "repo_created_at": "2026-10-29",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 23078,
-   "prev_stars": 25039,
+   "prev_stars": 25248,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "storytold/pdfcraft": {
    "full_name": "storytold/pdfcraft",
@@ -1138,16 +1138,16 @@
     "pdf-viewer",
     "rust"
    ],
-   "stars": 23702,
-   "forks": 8097,
-   "open_issues": 4461,
+   "stars": 23821,
+   "forks": 8119,
+   "open_issues": 4402,
    "license": "Apache-2.0",
    "repo_created_at": "2026-09-30",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 22854,
-   "prev_stars": 23556,
+   "prev_stars": 23702,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "Zagitta/gpu-unlock": {
    "full_name": "Zagitta/gpu-unlock",
@@ -1157,16 +1157,16 @@
    "html_url": "https://github.com/Zagitta/gpu-unlock",
    "language": "C",
    "topics": [],
-   "stars": 24161,
-   "forks": 2505,
-   "open_issues": 173,
+   "stars": 24217,
+   "forks": 2507,
+   "open_issues": 174,
    "license": "",
    "repo_created_at": "2026-10-18",
    "pushed_at": "2026-12-02",
    "stars_at_first_seen": 22427,
-   "prev_stars": 24092,
+   "prev_stars": 24161,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "tangency-labs/solidcraft": {
    "full_name": "tangency-labs/solidcraft",
@@ -1186,16 +1186,16 @@
     "step",
     "wasm"
    ],
-   "stars": 21942,
-   "forks": 3187,
-   "open_issues": 6435,
+   "stars": 22071,
+   "forks": 3209,
+   "open_issues": 6544,
    "license": "Apache-2.0",
    "repo_created_at": "2026-10-07",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 20788,
-   "prev_stars": 21823,
+   "prev_stars": 21942,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "storytold/filmcraft": {
    "full_name": "storytold/filmcraft",
@@ -1264,16 +1264,16 @@
     "resources",
     "software"
    ],
-   "stars": 505215,
-   "forks": 57404,
-   "open_issues": 3680,
+   "stars": 505337,
+   "forks": 57442,
+   "open_issues": 3693,
    "license": "MIT",
    "repo_created_at": "2016-03-20",
-   "pushed_at": "2026-12-13",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 504030,
-   "prev_stars": 505086,
+   "prev_stars": 505215,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "morluto/rea": {
    "full_name": "morluto/rea",
@@ -1304,16 +1304,16 @@
     "touhou",
     "typescript"
    ],
-   "stars": 502138,
-   "forks": 120285,
-   "open_issues": 1111,
+   "stars": 503199,
+   "forks": 120440,
+   "open_issues": 1057,
    "license": "MIT",
    "repo_created_at": "2026-04-14",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 494957,
-   "prev_stars": 501245,
+   "prev_stars": 502138,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "freeCodeCamp/freeCodeCamp": {
    "full_name": "freeCodeCamp/freeCodeCamp",
@@ -1339,16 +1339,16 @@
     "react",
     "teachers"
    ],
-   "stars": 460320,
-   "forks": 46903,
-   "open_issues": 139,
+   "stars": 460356,
+   "forks": 46906,
+   "open_issues": 146,
    "license": "BSD-3-Clause",
    "repo_created_at": "2014-12-24",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 460126,
-   "prev_stars": 460319,
+   "prev_stars": 460320,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "EbookFoundation/free-programming-books": {
    "full_name": "EbookFoundation/free-programming-books",
@@ -1364,16 +1364,16 @@
     "list",
     "resource"
    ],
-   "stars": 403909,
-   "forks": 67358,
-   "open_issues": 156,
+   "stars": 403962,
+   "forks": 67362,
+   "open_issues": 161,
    "license": "CC-BY-4.0",
    "repo_created_at": "2013-10-11",
    "pushed_at": "2026-12-17",
    "stars_at_first_seen": 403563,
-   "prev_stars": 403859,
+   "prev_stars": 403909,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "openclaw/openclaw": {
    "full_name": "openclaw/openclaw",
@@ -1391,16 +1391,16 @@
     "own-your-data",
     "personal"
    ],
-   "stars": 396336,
-   "forks": 83231,
-   "open_issues": 10635,
+   "stars": 396382,
+   "forks": 83247,
+   "open_issues": 10534,
    "license": "MIT",
    "repo_created_at": "2025-11-24",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 395946,
-   "prev_stars": 396292,
+   "prev_stars": 396336,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "nilbuild/developer-roadmap": {
    "full_name": "nilbuild/developer-roadmap",
@@ -1429,16 +1429,16 @@
     "software-architect-roadmap",
     "vue-roadmap"
    ],
-   "stars": 373962,
-   "forks": 45499,
-   "open_issues": 1,
+   "stars": 374043,
+   "forks": 45512,
+   "open_issues": 2,
    "license": "NOASSERTION",
    "repo_created_at": "2017-03-15",
    "pushed_at": "2026-12-16",
    "stars_at_first_seen": 373624,
-   "prev_stars": 373913,
+   "prev_stars": 373962,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "awesome-selfhosted/awesome-selfhosted": {
    "full_name": "awesome-selfhosted/awesome-selfhosted",
@@ -1457,16 +1457,16 @@
     "self-hosted",
     "selfhosted"
    ],
-   "stars": 346981,
-   "forks": 16178,
+   "stars": 347267,
+   "forks": 16188,
    "open_issues": 0,
    "license": "NOASSERTION",
    "repo_created_at": "2015-06-01",
    "pushed_at": "2026-12-16",
    "stars_at_first_seen": 344787,
-   "prev_stars": 346729,
+   "prev_stars": 346981,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "mattpocock/skills": {
    "full_name": "mattpocock/skills",
@@ -1476,16 +1476,16 @@
    "html_url": "https://github.com/mattpocock/skills",
    "language": "Shell",
    "topics": [],
-   "stars": 349990,
-   "forks": 29681,
-   "open_issues": 228,
+   "stars": 351159,
+   "forks": 29774,
+   "open_issues": 229,
    "license": "MIT",
    "repo_created_at": "2026-02-03",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 343801,
-   "prev_stars": 348994,
+   "prev_stars": 349990,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "vinta/awesome-python": {
    "full_name": "vinta/awesome-python",
@@ -1502,16 +1502,16 @@
     "python-libraries",
     "python-tools"
    ],
-   "stars": 340567,
-   "forks": 29246,
+   "stars": 340755,
+   "forks": 29252,
    "open_issues": 22,
    "license": "NOASSERTION",
    "repo_created_at": "2014-06-27",
    "pushed_at": "2026-12-10",
    "stars_at_first_seen": 339106,
-   "prev_stars": 340425,
+   "prev_stars": 340567,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "obra/superpowers": {
    "full_name": "obra/superpowers",
@@ -1530,16 +1530,16 @@
     "subagent-driven-development",
     "superpowers"
    ],
-   "stars": 339330,
-   "forks": 30221,
+   "stars": 339955,
+   "forks": 30268,
    "open_issues": 238,
    "license": "MIT",
    "repo_created_at": "2025-10-09",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 335593,
-   "prev_stars": 338941,
+   "prev_stars": 339330,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "affaan-m/ECC": {
    "full_name": "affaan-m/ECC",
@@ -1558,16 +1558,16 @@
     "mcp",
     "productivity"
    ],
-   "stars": 324045,
-   "forks": 47393,
-   "open_issues": 287,
+   "stars": 324451,
+   "forks": 47440,
+   "open_issues": 228,
    "license": "MIT",
    "repo_created_at": "2026-01-18",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 320382,
-   "prev_stars": 323737,
+   "prev_stars": 324045,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "deepseek-ai/deepseek-harness": {
    "full_name": "deepseek-ai/deepseek-harness",
@@ -1582,16 +1582,16 @@
     "dsh",
     "dsh-plugin"
    ],
-   "stars": 296318,
-   "forks": 37276,
+   "stars": 296891,
+   "forks": 37347,
    "open_issues": 0,
    "license": "MIT",
    "repo_created_at": "2026-08-13",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 292831,
-   "prev_stars": 295876,
+   "prev_stars": 296318,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "practical-tutorials/project-based-learning": {
    "full_name": "practical-tutorials/project-based-learning",
@@ -1610,16 +1610,16 @@
     "tutorial",
     "webdevelopment"
    ],
-   "stars": 291734,
-   "forks": 36921,
+   "stars": 291792,
+   "forks": 36935,
    "open_issues": 222,
    "license": "MIT",
    "repo_created_at": "2017-04-12",
    "pushed_at": "2026-12-14",
    "stars_at_first_seen": 291308,
-   "prev_stars": 291638,
+   "prev_stars": 291734,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "NousResearch/hermes-agent": {
    "full_name": "NousResearch/hermes-agent",
@@ -1643,16 +1643,16 @@
     "nous-research",
     "openai"
    ],
-   "stars": 273666,
-   "forks": 62453,
-   "open_issues": 56909,
+   "stars": 274013,
+   "forks": 62568,
+   "open_issues": 57401,
    "license": "NOASSERTION",
    "repo_created_at": "2025-07-22",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 269744,
-   "prev_stars": 273375,
+   "prev_stars": 273666,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "torvalds/linux": {
    "full_name": "torvalds/linux",
@@ -1662,16 +1662,16 @@
    "html_url": "https://github.com/torvalds/linux",
    "language": "C",
    "topics": [],
-   "stars": 257014,
-   "forks": 66649,
+   "stars": 257137,
+   "forks": 66670,
    "open_issues": 3,
    "license": "NOASSERTION",
    "repo_created_at": "2011-09-04",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 257643,
-   "prev_stars": 256930,
+   "prev_stars": 257014,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "react/react": {
    "full_name": "react/react",
@@ -1688,16 +1688,16 @@
     "react",
     "ui"
    ],
-   "stars": 251446,
-   "forks": 51911,
-   "open_issues": 1744,
+   "stars": 251491,
+   "forks": 51917,
+   "open_issues": 1736,
    "license": "MIT",
    "repo_created_at": "2013-05-24",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 252498,
-   "prev_stars": 251425,
+   "prev_stars": 251446,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "anomalyco/opencode": {
    "full_name": "anomalyco/opencode",
@@ -1707,16 +1707,16 @@
    "html_url": "https://github.com/anomalyco/opencode",
    "language": "Rust",
    "topics": [],
-   "stars": 233656,
-   "forks": 32097,
-   "open_issues": 4587,
+   "stars": 233998,
+   "forks": 32159,
+   "open_issues": 4543,
    "license": "MIT",
    "repo_created_at": "2025-04-30",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 232110,
-   "prev_stars": 233474,
+   "prev_stars": 233656,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "TheAlgorithms/Python": {
    "full_name": "TheAlgorithms/Python",
@@ -1780,16 +1780,16 @@
     "web-search",
     "webscraping"
    ],
-   "stars": 221191,
-   "forks": 11634,
-   "open_issues": 967,
+   "stars": 221498,
+   "forks": 11655,
+   "open_issues": 1012,
    "license": "AGPL-3.0",
    "repo_created_at": "2024-04-15",
    "pushed_at": "2026-12-17",
    "stars_at_first_seen": 218743,
-   "prev_stars": 220927,
+   "prev_stars": 221191,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "yt-dlp/yt-dlp": {
    "full_name": "yt-dlp/yt-dlp",
@@ -1807,16 +1807,16 @@
     "youtube-downloader",
     "yt-dlp"
    ],
-   "stars": 216121,
-   "forks": 19187,
-   "open_issues": 2740,
+   "stars": 216359,
+   "forks": 19214,
+   "open_issues": 2737,
    "license": "Unlicense",
    "repo_created_at": "2020-10-26",
-   "pushed_at": "2026-12-14",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 214299,
-   "prev_stars": 215948,
+   "prev_stars": 216121,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "DietrichGebert/ponytail": {
    "full_name": "DietrichGebert/ponytail",
@@ -1837,16 +1837,16 @@
     "prompt-engineering",
     "yagni"
    ],
-   "stars": 214918,
-   "forks": 12585,
-   "open_issues": 409,
+   "stars": 215580,
+   "forks": 12644,
+   "open_issues": 421,
    "license": "MIT",
    "repo_created_at": "2026-06-12",
    "pushed_at": "2026-12-14",
    "stars_at_first_seen": 208011,
-   "prev_stars": 214349,
+   "prev_stars": 214918,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "ollama/ollama": {
    "full_name": "ollama/ollama",
@@ -1871,16 +1871,16 @@
     "ollama",
     "qwen"
    ],
-   "stars": 189780,
-   "forks": 19497,
-   "open_issues": 5051,
+   "stars": 190554,
+   "forks": 19681,
+   "open_issues": 5234,
    "license": "MIT",
    "repo_created_at": "2023-06-26",
-   "pushed_at": "2026-12-10",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 189780,
    "prev_stars": 189780,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-10 13:18:28"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "Significant-Gravitas/AutoGPT": {
    "full_name": "Significant-Gravitas/AutoGPT",
@@ -1911,16 +1911,16 @@
     "self-hosted",
     "workflow-automation"
    ],
-   "stars": 188535,
-   "forks": 45781,
-   "open_issues": 811,
+   "stars": 188591,
+   "forks": 45773,
+   "open_issues": 825,
    "license": "NOASSERTION",
    "repo_created_at": "2023-03-16",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 188400,
-   "prev_stars": 188529,
+   "prev_stars": 188535,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-16 20:20:35"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "f/prompts.chat": {
    "full_name": "f/prompts.chat",
@@ -1949,16 +1949,16 @@
     "prompts-chat",
     "typescript"
    ],
-   "stars": 179899,
-   "forks": 22844,
+   "stars": 180252,
+   "forks": 22872,
    "open_issues": 106,
    "license": "NOASSERTION",
    "repo_created_at": "2022-12-05",
-   "pushed_at": "2026-12-12",
+   "pushed_at": "2026-12-16",
    "stars_at_first_seen": 179722,
-   "prev_stars": 179848,
+   "prev_stars": 179899,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-12 23:34:41"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "huggingface/transformers": {
    "full_name": "huggingface/transformers",
@@ -1988,16 +1988,16 @@
     "transformer",
     "vlm"
    ],
-   "stars": 169745,
-   "forks": 35471,
-   "open_issues": 1245,
+   "stars": 169992,
+   "forks": 35525,
+   "open_issues": 1211,
    "license": "Apache-2.0",
    "repo_created_at": "2018-10-29",
-   "pushed_at": "2026-12-12",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 169743,
-   "prev_stars": 169793,
+   "prev_stars": 169745,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-12 23:34:41"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "langgenius/dify": {
    "full_name": "langgenius/dify",
@@ -2027,16 +2027,16 @@
     "skills",
     "workflow"
    ],
-   "stars": 163148,
-   "forks": 25854,
-   "open_issues": 1576,
+   "stars": 163262,
+   "forks": 25878,
+   "open_issues": 1632,
    "license": "NOASSERTION",
    "repo_created_at": "2023-04-12",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 162751,
-   "prev_stars": 163118,
+   "prev_stars": 163148,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-16 20:20:35"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "open-webui/open-webui": {
    "full_name": "open-webui/open-webui",
@@ -2062,16 +2062,16 @@
     "ui",
     "webui"
    ],
-   "stars": 161055,
-   "forks": 23341,
-   "open_issues": 215,
+   "stars": 161395,
+   "forks": 23392,
+   "open_issues": 181,
    "license": "NOASSERTION",
    "repo_created_at": "2023-10-06",
-   "pushed_at": "2026-12-14",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 160680,
-   "prev_stars": 160680,
+   "prev_stars": 161055,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-14 23:36:42"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "Graphify-Labs/graphify": {
    "full_name": "Graphify-Labs/graphify",
@@ -2102,16 +2102,16 @@
     "skills",
     "tree-sitter"
    ],
-   "stars": 161873,
-   "forks": 15634,
-   "open_issues": 2034,
+   "stars": 162228,
+   "forks": 15670,
+   "open_issues": 2047,
    "license": "Apache-2.0",
    "repo_created_at": "2026-04-03",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 159183,
-   "prev_stars": 161576,
+   "prev_stars": 161873,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "langchain-ai/langchain": {
    "full_name": "langchain-ai/langchain",
@@ -2142,16 +2142,16 @@
     "rag",
     "typescript"
    ],
-   "stars": 150858,
-   "forks": 25308,
-   "open_issues": 846,
+   "stars": 150926,
+   "forks": 25324,
+   "open_issues": 845,
    "license": "MIT",
    "repo_created_at": "2022-10-17",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 150599,
-   "prev_stars": 150824,
+   "prev_stars": 150858,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-16 20:20:35"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "harry0703/MoneyPrinterTurbo": {
    "full_name": "harry0703/MoneyPrinterTurbo",
@@ -2176,16 +2176,16 @@
     "workflow-automation",
     "youtube-shorts"
    ],
-   "stars": 148616,
-   "forks": 24028,
-   "open_issues": 103,
+   "stars": 149619,
+   "forks": 24176,
+   "open_issues": 106,
    "license": "MIT",
    "repo_created_at": "2024-03-11",
-   "pushed_at": "2026-12-09",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 148616,
    "prev_stars": 148616,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-10 13:18:28"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "TauricResearch/TradingAgents": {
    "full_name": "TauricResearch/TradingAgents",
@@ -2197,20 +2197,21 @@
    "topics": [
     "agent",
     "finance",
+    "investment",
     "llm",
     "multiagent",
     "trading"
    ],
-   "stars": 125945,
-   "forks": 24078,
-   "open_issues": 163,
+   "stars": 126618,
+   "forks": 24164,
+   "open_issues": 177,
    "license": "Apache-2.0",
    "repo_created_at": "2024-12-28",
-   "pushed_at": "2026-12-08",
+   "pushed_at": "2026-12-15",
    "stars_at_first_seen": 125945,
    "prev_stars": 125945,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-10 13:18:28"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "JuliusBrussee/caveman": {
    "full_name": "JuliusBrussee/caveman",
@@ -2231,16 +2232,16 @@
     "skill",
     "tokens"
    ],
-   "stars": 125876,
-   "forks": 7391,
-   "open_issues": 148,
+   "stars": 127338,
+   "forks": 7460,
+   "open_issues": 177,
    "license": "Apache-2.0",
    "repo_created_at": "2026-04-04",
-   "pushed_at": "2026-12-08",
+   "pushed_at": "2026-12-16",
    "stars_at_first_seen": 125876,
    "prev_stars": 125876,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-10 13:18:28"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "n8n-io/n8n": {
    "full_name": "n8n-io/n8n",
@@ -2271,16 +2272,16 @@
     "workflow",
     "workflow-automation"
    ],
-   "stars": 214314,
-   "forks": 61880,
-   "open_issues": 1187,
+   "stars": 214511,
+   "forks": 61889,
+   "open_issues": 1175,
    "license": "NOASSERTION",
    "repo_created_at": "2019-06-22",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 213614,
-   "prev_stars": 214256,
+   "prev_stars": 214314,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-16 20:20:35"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "ohmyzsh/ohmyzsh": {
    "full_name": "ohmyzsh/ohmyzsh",
@@ -2306,16 +2307,16 @@
     "zsh",
     "zsh-configuration"
    ],
-   "stars": 191167,
-   "forks": 26860,
-   "open_issues": 95,
+   "stars": 191326,
+   "forks": 26494,
+   "open_issues": 78,
    "license": "MIT",
    "repo_created_at": "2009-08-28",
-   "pushed_at": "2026-12-13",
+   "pushed_at": "2026-12-16",
    "stars_at_first_seen": 191200,
-   "prev_stars": 191200,
+   "prev_stars": 191167,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-13 22:25:22"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "sherlock-project/sherlock": {
    "full_name": "sherlock-project/sherlock",
@@ -2342,16 +2343,16 @@
     "sherlock",
     "tools"
    ],
-   "stars": 122694,
-   "forks": 13924,
-   "open_issues": 456,
+   "stars": 123316,
+   "forks": 13985,
+   "open_issues": 457,
    "license": "MIT",
    "repo_created_at": "2018-12-24",
-   "pushed_at": "2026-12-13",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 122197,
-   "prev_stars": 122197,
+   "prev_stars": 122694,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-13 22:25:22"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "Panniantong/Agent-Reach": {
    "full_name": "Panniantong/Agent-Reach",
@@ -2379,16 +2380,16 @@
     "xiaohongshu",
     "youtube-transcript"
    ],
-   "stars": 121133,
-   "forks": 10988,
-   "open_issues": 237,
+   "stars": 121781,
+   "forks": 11057,
+   "open_issues": 247,
    "license": "MIT",
    "repo_created_at": "2026-02-24",
    "pushed_at": "2026-12-12",
    "stars_at_first_seen": 119130,
-   "prev_stars": 120609,
+   "prev_stars": 121133,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-16 20:20:35"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "google-gemini/gemini-cli": {
    "full_name": "google-gemini/gemini-cli",
@@ -2406,16 +2407,16 @@
     "mcp-client",
     "mcp-server"
    ],
-   "stars": 109936,
-   "forks": 15150,
-   "open_issues": 849,
+   "stars": 110049,
+   "forks": 15174,
+   "open_issues": 876,
    "license": "Apache-2.0",
    "repo_created_at": "2025-04-17",
-   "pushed_at": "2026-12-13",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 109845,
-   "prev_stars": 109845,
+   "prev_stars": 109936,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-13 22:25:22"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "OpenHands/OpenHands": {
    "full_name": "OpenHands/OpenHands",
@@ -2435,16 +2436,16 @@
     "llm",
     "openai"
    ],
-   "stars": 95731,
-   "forks": 12863,
-   "open_issues": 1438,
+   "stars": 95799,
+   "forks": 12882,
+   "open_issues": 1450,
    "license": "MIT",
    "repo_created_at": "2024-03-13",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 95258,
-   "prev_stars": 95468,
+   "prev_stars": 95731,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "rtk-ai/rtk": {
    "full_name": "rtk-ai/rtk",
@@ -2468,16 +2469,16 @@
     "rust",
     "token-optimization"
    ],
-   "stars": 90131,
-   "forks": 5852,
-   "open_issues": 1756,
+   "stars": 90231,
+   "forks": 5864,
+   "open_issues": 1767,
    "license": "Apache-2.0",
    "repo_created_at": "2026-01-22",
    "pushed_at": "2026-12-17",
    "stars_at_first_seen": 89330,
-   "prev_stars": 89741,
+   "prev_stars": 90131,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "junegunn/fzf": {
    "full_name": "junegunn/fzf",
@@ -2498,16 +2499,16 @@
     "vim",
     "zsh"
    ],
-   "stars": 84957,
-   "forks": 3380,
-   "open_issues": 339,
+   "stars": 84939,
+   "forks": 3179,
+   "open_issues": 337,
    "license": "MIT",
    "repo_created_at": "2013-10-23",
-   "pushed_at": "2026-12-13",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 85003,
-   "prev_stars": 85003,
+   "prev_stars": 84957,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-13 22:25:22"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "jesseduffield/lazygit": {
    "full_name": "jesseduffield/lazygit",
@@ -2521,16 +2522,16 @@
     "git",
     "terminal"
    ],
-   "stars": 84483,
-   "forks": 3262,
-   "open_issues": 1057,
+   "stars": 84512,
+   "forks": 3263,
+   "open_issues": 1061,
    "license": "MIT",
    "repo_created_at": "2018-05-19",
-   "pushed_at": "2026-12-13",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 84439,
-   "prev_stars": 84439,
+   "prev_stars": 84483,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-13 22:25:22"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "BurntSushi/ripgrep": {
    "full_name": "BurntSushi/ripgrep",
@@ -2551,16 +2552,16 @@
     "rust",
     "search"
    ],
-   "stars": 71017,
-   "forks": 3356,
-   "open_issues": 96,
+   "stars": 71089,
+   "forks": 3147,
+   "open_issues": 107,
    "license": "Unlicense",
    "repo_created_at": "2016-03-11",
    "pushed_at": "2026-11-24",
    "stars_at_first_seen": 71029,
-   "prev_stars": 71029,
+   "prev_stars": 71017,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-13 22:25:22"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "Raphire/Win11Debloat": {
    "full_name": "Raphire/Win11Debloat",
@@ -2591,16 +2592,16 @@
     "windows10",
     "windows11"
    ],
-   "stars": 65430,
-   "forks": 2930,
-   "open_issues": 31,
+   "stars": 65788,
+   "forks": 2948,
+   "open_issues": 35,
    "license": "MIT",
    "repo_created_at": "2020-10-27",
-   "pushed_at": "2026-12-12",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 65078,
-   "prev_stars": 65078,
+   "prev_stars": 65430,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-13 22:25:22"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "tldr-pages/tldr": {
    "full_name": "tldr-pages/tldr",
@@ -2631,16 +2632,16 @@
     "tldr",
     "windows"
    ],
-   "stars": 64417,
-   "forks": 5646,
-   "open_issues": 304,
+   "stars": 64441,
+   "forks": 5658,
+   "open_issues": 311,
    "license": "NOASSERTION",
    "repo_created_at": "2013-12-08",
-   "pushed_at": "2026-12-13",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 64394,
-   "prev_stars": 64394,
+   "prev_stars": 64417,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-13 22:25:22"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "tw93/Pake": {
    "full_name": "tw93/Pake",
@@ -2669,16 +2670,16 @@
     "windows",
     "youtube"
    ],
-   "stars": 64418,
-   "forks": 13141,
-   "open_issues": 0,
+   "stars": 64552,
+   "forks": 13161,
+   "open_issues": 2,
    "license": "GPL-3.0",
    "repo_created_at": "2022-10-14",
-   "pushed_at": "2026-12-10",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 64363,
-   "prev_stars": 64363,
+   "prev_stars": 64418,
    "first_seen_at": "2026-12-10 13:18:13",
-   "last_seen_at": "2026-12-13 22:25:22"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "51bodila/all-uncensored-ai": {
    "full_name": "51bodila/all-uncensored-ai",
@@ -2702,16 +2703,16 @@
     "uncensored",
     "uncensored-ai"
    ],
-   "stars": 7195,
-   "forks": 749,
-   "open_issues": 69,
+   "stars": 7605,
+   "forks": 795,
+   "open_issues": 68,
    "license": "MIT",
    "repo_created_at": "2026-12-10",
-   "pushed_at": "2026-12-14",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 4104,
-   "prev_stars": 7077,
+   "prev_stars": 7195,
    "first_seen_at": "2026-12-12 00:21:43",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "51bodila/quant-trading-math": {
    "full_name": "51bodila/quant-trading-math",
@@ -2728,16 +2729,16 @@
     "quant-interview",
     "quantitative-finance"
    ],
-   "stars": 4057,
-   "forks": 885,
+   "stars": 4074,
+   "forks": 889,
    "open_issues": 8,
    "license": "MIT",
    "repo_created_at": "2026-12-09",
    "pushed_at": "2026-12-10",
    "stars_at_first_seen": 3301,
-   "prev_stars": 4024,
+   "prev_stars": 4057,
    "first_seen_at": "2026-12-12 00:21:43",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "skuza-oss/vodka": {
    "full_name": "skuza-oss/vodka",
@@ -2747,16 +2748,16 @@
    "html_url": "https://github.com/skuza-oss/vodka",
    "language": "HLSL",
    "topics": [],
-   "stars": 12663,
-   "forks": 1441,
-   "open_issues": 2588,
+   "stars": 13468,
+   "forks": 1580,
+   "open_issues": 2839,
    "license": "GPL-3.0",
    "repo_created_at": "2026-12-06",
    "pushed_at": "2026-12-17",
    "stars_at_first_seen": 2831,
-   "prev_stars": 11932,
+   "prev_stars": 12663,
    "first_seen_at": "2026-12-12 00:21:43",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "Misakago/langcore-live2d-studio": {
    "full_name": "Misakago/langcore-live2d-studio",
@@ -2785,16 +2786,16 @@
     "webgl2",
     "zero-sdk"
    ],
-   "stars": 3563,
-   "forks": 399,
-   "open_issues": 77,
+   "stars": 3619,
+   "forks": 412,
+   "open_issues": 82,
    "license": "AGPL-3.0",
    "repo_created_at": "2026-12-09",
-   "pushed_at": "2026-12-15",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 2504,
-   "prev_stars": 3500,
+   "prev_stars": 3563,
    "first_seen_at": "2026-12-12 00:21:43",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "QwenLM/Qwen-SVG": {
    "full_name": "QwenLM/Qwen-SVG",
@@ -2804,16 +2805,16 @@
    "html_url": "https://github.com/QwenLM/Qwen-SVG",
    "language": "",
    "topics": [],
-   "stars": 3443,
-   "forks": 146,
+   "stars": 3475,
+   "forks": 147,
    "open_issues": 8,
    "license": "",
    "repo_created_at": "2026-12-08",
    "pushed_at": "2026-12-11",
    "stars_at_first_seen": 2417,
-   "prev_stars": 3391,
+   "prev_stars": 3443,
    "first_seen_at": "2026-12-12 00:21:43",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "mrnote-ai/MRNote": {
    "full_name": "mrnote-ai/MRNote",
@@ -2876,16 +2877,16 @@
     "x86sim",
     "xcode"
    ],
-   "stars": 3588,
-   "forks": 332,
-   "open_issues": 7,
+   "stars": 3647,
+   "forks": 339,
+   "open_issues": 29,
    "license": "MIT",
    "repo_created_at": "2026-12-08",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 1608,
-   "prev_stars": 3522,
+   "prev_stars": 3588,
    "first_seen_at": "2026-12-12 00:21:43",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "robbietilton/Compositor": {
    "full_name": "robbietilton/Compositor",
@@ -3669,16 +3670,16 @@
     "awesome-list",
     "free-llm-api"
    ],
-   "stars": 3064,
-   "forks": 366,
-   "open_issues": 14,
+   "stars": 3163,
+   "forks": 378,
+   "open_issues": 13,
    "license": "NOASSERTION",
    "repo_created_at": "2026-12-10",
    "pushed_at": "2026-12-10",
    "stars_at_first_seen": 2442,
-   "prev_stars": 3020,
+   "prev_stars": 3064,
    "first_seen_at": "2026-12-12 23:34:41",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "openai/math": {
    "full_name": "openai/math",
@@ -3688,16 +3689,16 @@
    "html_url": "https://github.com/openai/math",
    "language": "Lean",
    "topics": [],
-   "stars": 21355,
-   "forks": 2283,
+   "stars": 21404,
+   "forks": 2287,
    "open_issues": 0,
    "license": "Apache-2.0",
    "repo_created_at": "2026-10-06",
    "pushed_at": "2026-12-15",
    "stars_at_first_seen": 19871,
-   "prev_stars": 21284,
+   "prev_stars": 21355,
    "first_seen_at": "2026-12-13 22:25:22",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "stablyai/orca": {
    "full_name": "stablyai/orca",
@@ -4085,16 +4086,16 @@
     "text-to-music",
     "vllm"
    ],
-   "stars": 3465,
-   "forks": 253,
-   "open_issues": 50,
+   "stars": 4187,
+   "forks": 272,
+   "open_issues": 56,
    "license": "Apache-2.0",
    "repo_created_at": "2026-12-11",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 2303,
-   "prev_stars": 2836,
+   "prev_stars": 3465,
    "first_seen_at": "2026-12-14 23:36:42",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "immich-app/immich": {
    "full_name": "immich-app/immich",
@@ -4969,16 +4970,16 @@
     "voice-control",
     "windows"
    ],
-   "stars": 21165,
-   "forks": 3796,
-   "open_issues": 1396,
+   "stars": 27195,
+   "forks": 4786,
+   "open_issues": 1690,
    "license": "MIT",
    "repo_created_at": "2026-12-15",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 5371,
-   "prev_stars": 13322,
+   "prev_stars": 21165,
    "first_seen_at": "2026-12-16 04:18:20",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "anomalyco/blood": {
    "full_name": "anomalyco/blood",
@@ -4996,16 +4997,16 @@
     "refinement-types",
     "systems-programming"
    ],
-   "stars": 2291,
-   "forks": 31,
+   "stars": 2407,
+   "forks": 33,
    "open_issues": 16,
    "license": "MIT",
    "repo_created_at": "2026-12-12",
    "pushed_at": "2026-12-13",
    "stars_at_first_seen": 2038,
-   "prev_stars": 2164,
+   "prev_stars": 2291,
    "first_seen_at": "2026-12-16 04:18:20",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "petergpt/cpp-3d-styles": {
    "full_name": "petergpt/cpp-3d-styles",
@@ -5015,16 +5016,16 @@
    "html_url": "https://github.com/petergpt/cpp-3d-styles",
    "language": "C++",
    "topics": [],
-   "stars": 2133,
-   "forks": 276,
-   "open_issues": 3,
+   "stars": 2228,
+   "forks": 293,
+   "open_issues": 4,
    "license": "MIT",
    "repo_created_at": "2026-12-11",
    "pushed_at": "2026-12-12",
    "stars_at_first_seen": 1937,
-   "prev_stars": 2052,
+   "prev_stars": 2133,
    "first_seen_at": "2026-12-16 04:18:20",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "anomalyco/tear": {
    "full_name": "anomalyco/tear",
@@ -5068,16 +5069,16 @@
     "rust",
     "tokens"
    ],
-   "stars": 2058,
-   "forks": 203,
-   "open_issues": 77,
+   "stars": 2160,
+   "forks": 210,
+   "open_issues": 45,
    "license": "MIT",
    "repo_created_at": "2026-12-08",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-17",
    "stars_at_first_seen": 1796,
-   "prev_stars": 1923,
+   "prev_stars": 2058,
    "first_seen_at": "2026-12-16 04:18:20",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "datawhalechina/how-agentic": {
    "full_name": "datawhalechina/how-agentic",
@@ -5138,16 +5139,16 @@
     "webassembly",
     "webgl2"
    ],
-   "stars": 1811,
-   "forks": 214,
+   "stars": 2064,
+   "forks": 241,
    "open_issues": 5,
    "license": "MIT",
    "repo_created_at": "2026-12-06",
    "pushed_at": "2026-12-13",
    "stars_at_first_seen": 1722,
-   "prev_stars": 1722,
+   "prev_stars": 1811,
    "first_seen_at": "2026-12-16 04:18:20",
-   "last_seen_at": "2026-12-16 20:20:35"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "Ray-lea/Argus": {
    "full_name": "Ray-lea/Argus",
@@ -5165,16 +5166,16 @@
     "windows",
     "windows-11"
    ],
-   "stars": 23469,
-   "forks": 793,
-   "open_issues": 180,
+   "stars": 24902,
+   "forks": 844,
+   "open_issues": 169,
    "license": "AGPL-3.0",
    "repo_created_at": "2026-10-12",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 21144,
-   "prev_stars": 22344,
+   "prev_stars": 23469,
    "first_seen_at": "2026-12-16 04:18:20",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "garrytan/gstack": {
    "full_name": "garrytan/gstack",
@@ -5379,16 +5380,16 @@
     "webgl",
     "youtube-automation"
    ],
-   "stars": 2880,
-   "forks": 435,
+   "stars": 3304,
+   "forks": 506,
    "open_issues": 1,
    "license": "MIT",
    "repo_created_at": "2026-12-06",
-   "pushed_at": "2026-12-16",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 2294,
-   "prev_stars": 2294,
+   "prev_stars": 2880,
    "first_seen_at": "2026-12-16 20:20:35",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "saadkamal/opensky": {
    "full_name": "saadkamal/opensky",
@@ -5419,16 +5420,16 @@
     "voice-control",
     "windows"
    ],
-   "stars": 3594,
-   "forks": 524,
-   "open_issues": 100,
+   "stars": 5062,
+   "forks": 708,
+   "open_issues": 179,
    "license": "MIT",
    "repo_created_at": "2026-12-14",
-   "pushed_at": "2026-12-17",
+   "pushed_at": "2026-12-18",
    "stars_at_first_seen": 3594,
    "prev_stars": 3594,
    "first_seen_at": "2026-12-17 15:13:56",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
   },
   "lostfnm/hotd0g": {
    "full_name": "lostfnm/hotd0g",
@@ -5438,8 +5439,8 @@
    "html_url": "https://github.com/lostfnm/hotd0g",
    "language": "Objective-C",
    "topics": [],
-   "stars": 2160,
-   "forks": 399,
+   "stars": 2327,
+   "forks": 424,
    "open_issues": 1,
    "license": "GPL-3.0",
    "repo_created_at": "2026-12-11",
@@ -5447,7 +5448,64 @@
    "stars_at_first_seen": 2160,
    "prev_stars": 2160,
    "first_seen_at": "2026-12-17 15:13:56",
-   "last_seen_at": "2026-12-17 15:13:56"
+   "last_seen_at": "2026-12-18 14:31:58"
+  },
+  "lymvista/DeskDive": {
+   "full_name": "lymvista/DeskDive",
+   "name": "DeskDive",
+   "owner_login": "lymvista",
+   "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+   "html_url": "https://github.com/lymvista/DeskDive",
+   "language": "Rust",
+   "topics": [
+    "codex",
+    "computer-use",
+    "computer-use-agent",
+    "deepseek",
+    "desktop-agent",
+    "desktop-automation",
+    "gemini-live",
+    "gui-agent",
+    "linux",
+    "macos",
+    "mcp",
+    "ollama",
+    "openai-skydive",
+    "rust",
+    "skydive",
+    "skydive-alternative",
+    "voice-control",
+    "windows"
+   ],
+   "stars": 2464,
+   "forks": 294,
+   "open_issues": 60,
+   "license": "Apache-2.0",
+   "repo_created_at": "2026-12-15",
+   "pushed_at": "2026-12-18",
+   "stars_at_first_seen": 2464,
+   "prev_stars": 2464,
+   "first_seen_at": "2026-12-18 14:31:58",
+   "last_seen_at": "2026-12-18 14:31:58"
+  },
+  "janestreet/agent_skills": {
+   "full_name": "janestreet/agent_skills",
+   "name": "agent_skills",
+   "owner_login": "janestreet",
+   "description": "Agent skills",
+   "html_url": "https://github.com/janestreet/agent_skills",
+   "language": "",
+   "topics": [],
+   "stars": 20356,
+   "forks": 1406,
+   "open_issues": 5,
+   "license": "MIT",
+   "repo_created_at": "2026-11-03",
+   "pushed_at": "2026-11-30",
+   "stars_at_first_seen": 20356,
+   "prev_stars": 20356,
+   "first_seen_at": "2026-12-18 14:31:58",
+   "last_seen_at": "2026-12-18 14:31:58"
   }
  },
  "runs": [
@@ -5576,6 +5634,20 @@
    "new": 2,
    "updated": 95,
    "note": "新星: 25 条；飙升新仓: 25 条；活跃老仓: 20 条；主题·devops: 15 条；主题·developer-tools: 15 条"
+  },
+  {
+   "started_at": "2026-12-18 14:31:58",
+   "status": "ok",
+   "channels": [
+    "新星",
+    "飙升新仓",
+    "活跃老仓",
+    "主题·llm",
+    "主题·cli"
+   ],
+   "new": 2,
+   "updated": 91,
+   "note": "新星: 25 条；飙升新仓: 25 条；活跃老仓: 20 条；主题·llm: 15 条；主题·cli: 15 条"
   }
  ]
 }
