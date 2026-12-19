@@ -703,6 +703,61 @@
    "source_url": "https://post.smzdm.com/p/awwm2gqk/",
    "published": "Fri, 18 De",
    "found_at": "2026-12-18 14:32:12"
+  },
+  "https://post.smzdm.com/p/ae6o843z/|插混减税打了折，不用充电的油混突然吃香：吉利先吃掉56%": {
+   "title": "插混减税打了折，不用充电的油混突然吃香：吉利先吃掉56%",
+   "category": "平台补贴",
+   "value_text": "插混减税打了折，不用充电的油混突然吃香：吉利先吃掉56%2026年买车最扎心的瞬间，不是销售逼单，是算计算器：去年还全额免购置税的插混，今年起改减半征收，每台最多省1.5万，纯电续航不足100公里的短插混还被直接踢出优惠名单。政策撑开的价差被削薄，展厅里...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/ae6o843z/",
+   "published": "Sat, 19 De",
+   "found_at": "2026-12-19 14:10:00"
+  },
+  "https://post.smzdm.com/p/a82wdzml/|ie600评论区成了自救现场：海绵套、暖声尾巴和2000元差价之争": {
+   "title": "IE600评论区成了自救现场：海绵套、暖声尾巴和2000元差价之争",
+   "category": "其他",
+   "value_text": "被IE600\"骗\"进坑的人，经历都差不多。先在烧友家试听，惊觉\"同样的音乐，仿佛从1080来到4K\"。自己下单，地铁里一戴——人声被报站碾过去，高频还莫名扎耳，瞬间怀疑自己交了智商税。小红书别急着定罪。把最近小红书、知乎上IE600帖子底下的几百条评论翻...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/a82wdzml/",
+   "published": "Sat, 19 De",
+   "found_at": "2026-12-19 14:10:00"
+  },
+  "https://www.appinn.com/dearmob-iphone-manager-26/|圣诞限免：免费获得 dearmob iphone manager，一键解决 iphone 手机存储空间不足问题【windows/mac】": {
+   "title": "圣诞限免：免费获得 DearMob iPhone Manager，一键解决 iPhone 手机存储空间不足问题【Windows/Mac】",
+   "category": "免费试用",
+   "value_text": "先说一个很多人都经历过的场景：iPhone手机弹出&#8221;存储空间不足&#8221;，你打开设置一看，照片和视频占了大头。想清理，舍不得删；想备份，iCloud免费只有5GB，升级要按月付费；用",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/dearmob-iphone-manager-26/",
+   "published": "Fri, 18 De",
+   "found_at": "2026-12-19 14:10:00"
+  },
+  "https://www.appinn.com/eggs-261218/|本周赛博领鸡蛋（12.18~12.24）：《沙石镇时光》《the dark meadow》": {
+   "title": "本周赛博领鸡蛋（12.18~12.24）：《沙石镇时光》《The Dark Meadow》",
+   "category": "其他",
+   "value_text": "本周赛博领鸡蛋 Epic 送出 2 款游戏：电脑端可领取《沙石镇时光 / My Time at Sandrock》；手机端可领取《The Dark Meadow》。 《沙石镇时光 / My Time",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/eggs-261218/",
+   "published": "Fri, 18 De",
+   "found_at": "2026-12-19 14:10:00"
+  },
+  "https://www.ghacks.net/2026/12/18/firestorm-free-command-conquer-shooter-renegade-x/|firestorm, a free command & conquer shooter from the renegade x team, launches december 18": {
+   "title": "Firestorm, a Free Command & Conquer Shooter From the Renegade X Team, Launches December 18",
+   "category": "其他",
+   "value_text": "Firestorm, a free first-person shooter set in the world of Command &#38; Conquer: Tiberian Sun, launches on December 18 for Windows PCs. Thank you for being a Ghacks reader. The post Firestorm, a Free",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "Ghacks",
+   "source_url": "https://www.ghacks.net/2026/12/18/firestorm-free-command-conquer-shooter-renegade-x/",
+   "published": "Fri, 18 De",
+   "found_at": "2026-12-19 14:10:00"
   }
  },
  "runs": [
@@ -1020,18 +1075,53 @@
     }
    ],
    "error": ""
+  },
+  {
+   "ts": "2026-12-19 14:10:00",
+   "status": "ok",
+   "fetched": 110,
+   "new": 5,
+   "removed": 0,
+   "feeds": [
+    {
+     "name": "什么值得买",
+     "ok": true,
+     "note": "抓到 20 条，命中 2 条"
+    },
+    {
+     "name": "小众软件",
+     "ok": true,
+     "note": "抓到 10 条，命中 3 条"
+    },
+    {
+     "name": "异次元软件世界",
+     "ok": true,
+     "note": "抓到 30 条，命中 19 条"
+    },
+    {
+     "name": "少数派",
+     "ok": true,
+     "note": "抓到 10 条，命中 0 条"
+    },
+    {
+     "name": "Ghacks",
+     "ok": true,
+     "note": "抓到 40 条，命中 12 条"
+    }
+   ],
+   "error": ""
   }
  ],
  "last_feeds": [
   {
    "name": "什么值得买",
    "ok": true,
-   "note": "抓到 20 条，命中 1 条"
+   "note": "抓到 20 条，命中 2 条"
   },
   {
    "name": "小众软件",
    "ok": true,
-   "note": "抓到 10 条，命中 2 条"
+   "note": "抓到 10 条，命中 3 条"
   },
   {
    "name": "异次元软件世界",
@@ -1046,7 +1136,7 @@
   {
    "name": "Ghacks",
    "ok": true,
-   "note": "抓到 40 条，命中 11 条"
+   "note": "抓到 40 条，命中 12 条"
   }
  ]
 }
