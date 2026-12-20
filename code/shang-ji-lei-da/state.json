@@ -1722,6 +1722,126 @@
    "monetization": "",
    "refined": false,
    "found_on": "2026-12-19"
+  },
+  "https://www.v2ex.com/t/1266036|现在 x 值不值得专门做呀，想更新更新自己的经验啥的": {
+   "title": "现在 x 值不值得专门做呀，想更新更新自己的经验啥的",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1266036",
+   "extra": "V2EX · 问与答 · 2 回复",
+   "excerpt": "之前主要在自己的博客和知乎分享点经验，有朋友推荐我开个 x 运营 话说有没有什么被请喝茶的风险呀，还有蓝 v 啥的有必要开吗 有懂的朋友吗 参考一下，博客[在这]( https://koukyo.site)",
+   "evidence_quote": "之前主要在自己的博客和知乎分享点经验，有朋友推荐我开个 x 运营 话说有没有什么被请喝茶的风险呀，还有蓝 v 啥的有必要开吗 有懂的朋友吗 参考一下，博客[在这]( https://koukyo.site)",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-20"
+  },
+  "https://www.v2ex.com/t/1266033|自己做了个浏览器里能联机的搜打撤，想请 v 友帮忙试两局": {
+   "title": "自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1266033",
+   "extra": "V2EX · 分享创造 · 4 回复",
+   "excerpt": "最近做了个叫《奇袭阿克》的小游戏，俯视角，进地图翻箱子、打机甲，捡到好东西得坐电梯撤出来才算带回家。 画面用 Three.js 做的，联机走 WebSocket。电脑上用键鼠，手机上全靠两根大拇指。之前基本都是群里的朋友在玩，想找几位没接触过这游戏的 V 友试试。 https://111.231.2.92/demo 这是我在上海的测试服，直接用 IP 访问。手机和电脑浏览器都能玩，免费，自己起个账号、设个密码就行。内测建议用个单独的密码。 我最想听听在手机上玩的人怎么说。边走边打的时候，有没有哪个键你老是按不到，或者老是按错？要是碰到了，顺手告诉我用的什么手机和浏览器就好。谢谢各位！",
+   "evidence_quote": "最近做了个叫《奇袭阿克》的小游戏，俯视角，进地图翻箱子、打机甲，捡到好东西得坐电梯撤出来才算带回家。 画面用 Three.js 做的，联机走 WebSocket。电脑上用键鼠，手机上全靠两根大拇指。之前基本都是群里的朋友在玩，想找几位没接触过这游戏的 V 友试试。 https://111.231.2.92/demo 这",
+   "category": "recommendation",
+   "matched_keywords": [
+    "有没有",
+    "想找"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-20"
+  },
+  "https://www.v2ex.com/t/1266028|你写的 7 中间有没有一横？做了个写 0–9 就猜你是哪国人的小游戏": {
+   "title": "你写的 7 中间有没有一横？做了个写 0–9 就猜你是哪国人的小游戏",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1266028",
+   "extra": "V2EX · 分享创造 · 9 回复",
+   "excerpt": "网址：https://number-tells.com 最近在推特上看到日本独立开发者コツラボ做的「スウジバレ」：从 0 写到 9，它就猜你是哪国人。我觉得很有意思。 我照着这个点子用 AI 做了一版： 支持 8 种语言（英、西、葡、法、德、日、韩、繁中） 能猜 26 个国家和地区，顺便猜你是左撇子还是右撇子 计算都在浏览器里做，不看 IP，也不看浏览器语言，欢迎 F12 检查 还能看别的玩家写的数字，猜他的国家 结果能存成一张卡片 有 bug 或者别扭的地方也请直接说，这两天我都在线改。",
+   "evidence_quote": "网址：https://number-tells.com 最近在推特上看到日本独立开发者コツラボ做的「スウジバレ」：从 0 写到 9，它就猜你是哪国人。我觉得很有意思。 我照着这个点子用 AI 做了一版： 支持 8 种语言（英、西、葡、法、德、日、韩、繁中） 能猜 26 个国家和地区，顺便猜你是左撇子还是右撇子 计算都在",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-20"
+  },
+  "https://www.v2ex.com/t/1266015|gemini 圣诞节新年有没有给老用户年付订阅优惠？": {
+   "title": "Gemini 圣诞节新年有没有给老用户年付订阅优惠？",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1266015",
+   "extra": "V2EX · Google Gemini · 2 回复",
+   "excerpt": "25 年买过 99 刀一年的，要过期了",
+   "evidence_quote": "25 年买过 99 刀一年的，要过期了",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-20"
+  },
+  "https://www.v2ex.com/t/1266007|有没有人和我一样，怀念 23 年以前的视频平台和内容平台。": {
+   "title": "有没有人和我一样，怀念 23 年以前的视频平台和内容平台。",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1266007",
+   "extra": "V2EX · 互联网 · 2 回复",
+   "excerpt": "现在每天刷信息时，脑子下意识会去判断 这些内容是否属于 AI 生成的，让本来就劳累的前额叶更是雪上加霜。 今年四月份 gpt-image-2 出来之后的这八个月，AI 图也纳入前额叶的判断里了，四月份之前的 AI 图还是一眼顶针能分辨出来的。Fabl 六月份 Fable5 出来之后，各种 AI 视频画质越来越好，但是对我来说，看多了还是恶心想吐，还是喜欢看真人出镜的。 看 23 年以前的视频完全不需要考虑这些问题 现在内容产出速度已经远远超过人类的吸收速度，目前来看 各领域都有这样的趋势（最近的数学，生物） 从人体结构上看，人脑短时间内不会进化，以及一天只有 24H，内容产出和人类理解的鸿沟会",
+   "evidence_quote": "现在每天刷信息时，脑子下意识会去判断 这些内容是否属于 AI 生成的，让本来就劳累的前额叶更是雪上加霜。 今年四月份 gpt-image-2 出来之后的这八个月，AI 图也纳入前额叶的判断里了，四月份之前的 AI 图还是一眼顶针能分辨出来的。Fabl 六月份 Fable5 出来之后，各种 AI 视频画质越来越好，但是对",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-20"
+  },
+  "https://news.ycombinator.com/item?id=50971546|tell hn: experiment in untokenized models –. looking for volunteers": {
+   "title": "Tell HN: Experiment in untokenized models –. looking for volunteers",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50971546",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "We&#x27;re looking for people interested in researching tokenizer-free models and latent reasoning. Models today divide information into predefined vocabulary units (tokens) and compute there. existing models extrapolate &quot;embeddings&quot; from their higher-level &quot;thinking&quot; space into ",
+   "evidence_quote": "We&#x27;re looking for people interested in researching tokenizer-free models and latent reasoning. Models today divide information into predefined vocabulary u",
+   "category": "recommendation",
+   "matched_keywords": [
+    "looking for"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-20"
+  },
+  "https://news.ycombinator.com/item?id=50971229|ask hn: how do you responsibly submit a paper co-written by ai?": {
+   "title": "Ask HN: How do you responsibly submit a paper co-written by AI?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50971229",
+   "extra": "Hacker News · Ask HN · 12 评论",
+   "excerpt": "Hello HN! I may have made a modest advancement to an open problem in math. I am not a mathamatician or even an academic. I did this mainly for fun and curiosity with an AI model by using lateral thinking, ablation tests, and deductions from other problems in other fields I understand better. I would",
+   "evidence_quote": "Hello HN! I may have made a modest advancement to an open problem in math. I am not a mathamatician or even an academic. I did this mainly for fun and curiosity",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-20"
   }
  },
  "runs": [
@@ -2021,15 +2141,42 @@
      "hits": 2
     }
    ]
+  },
+  {
+   "ts": "2026-12-20 14:14:47",
+   "new": 7,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 46 帖，命中 5 条",
+     "fetched": 46,
+     "hits": 5
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 3 条",
+     "fetched": 50,
+     "hits": 3
+    }
+   ]
   }
  ],
  "last_sources": [
   {
    "name": "V2EX",
    "ok": true,
-   "note": "抓到 53 帖，命中 7 条",
-   "fetched": 53,
-   "hits": 7
+   "note": "抓到 46 帖，命中 5 条",
+   "fetched": 46,
+   "hits": 5
   },
   {
    "name": "Reddit",
@@ -2041,9 +2188,9 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "note": "抓到 50 帖，命中 2 条",
+   "note": "抓到 50 帖，命中 3 条",
    "fetched": 50,
-   "hits": 2
+   "hits": 3
   }
  ]
 }
