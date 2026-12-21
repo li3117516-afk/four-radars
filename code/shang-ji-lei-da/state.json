@@ -1842,6 +1842,160 @@
    "monetization": "",
    "refined": false,
    "found_on": "2026-12-20"
+  },
+  "https://www.v2ex.com/t/1266151|哪怕是奔往铁人三项的路上，也要开心的度过，第二个游戏上线，继续前 100 给铜": {
+   "title": "哪怕是奔往铁人三项的路上，也要开心的度过，第二个游戏上线，继续前 100 给铜",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1266151",
+   "extra": "V2EX · 分享创造 · 103 回复",
+   "excerpt": "- 算是给未来的孩子的游戏吧，看自己在上班前（如果还有班上）能做几个吧，吐槽一下，现在做啥都是红海，门槛降低了，做的人多了，玩的人都玩不过来 - 欢迎各位厉评 - 老规矩，前 100 送铜哈 ![img](https://i.imgur.com/bi0EVco.jpeg)",
+   "evidence_quote": "- 算是给未来的孩子的游戏吧，看自己在上班前（如果还有班上）能做几个吧，吐槽一下，现在做啥都是红海，门槛降低了，做的人多了，玩的人都玩不过来 - 欢迎各位厉评 - 老规矩，前 100 送铜哈 ![img](https://i.imgur.com/bi0EVco.jpeg)",
+   "category": "complaint",
+   "matched_keywords": [
+    "吐槽"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-21"
+  },
+  "https://www.v2ex.com/t/1266321|大家订阅的 google ai pro 的权益都怎么用的": {
+   "title": "大家订阅的 Google AI Pro 的权益都怎么用的",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1266321",
+   "extra": "V2EX · 问与答 · 0 回复",
+   "excerpt": "我发现 Pro 订阅里面还有个 google flow，里面每个月会有 1000 点数，每天还有 50 点数，可以用来生图和视频，但是自己又没有这方面的需求，想问下各位屌大的兄弟们有没有可以折现的路子？",
+   "evidence_quote": "我发现 Pro 订阅里面还有个 google flow，里面每个月会有 1000 点数，每天还有 50 点数，可以用来生图和视频，但是自己又没有这方面的需求，想问下各位屌大的兄弟们有没有可以折现的路子？",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-21"
+  },
+  "https://www.v2ex.com/t/1266303|上海游戏公司招 系统运维专家（中间件方向）": {
+   "title": "上海游戏公司招 系统运维专家（中间件方向）",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1266303",
+   "extra": "V2EX · 酷工作 · 0 回复",
+   "excerpt": "岗位要求 1.本科及以上学历，拥有 5 年及以上中间件运维管理工作经验； 2.有主流中间件的运维经验，包括但不限于 Nginx、Redis、Elasticsearch、Apollo、Kafka 或 RabbitMQ、Minio、TDengine 等； 公司名：鹰角网络 主要游戏：明日方舟、终末地（ 1.22 开服两周 12 亿）... 投递方式 打开链接直接选择岗位投递 - https://app.mokahr.com/recommendation-apply/hypergryph/28713?recommendCode=NTA6WPs#/jobs 搜索服务端、后端、前端、web 、数据、测试",
+   "evidence_quote": "岗位要求 1.本科及以上学历，拥有 5 年及以上中间件运维管理工作经验； 2.有主流中间件的运维经验，包括但不限于 Nginx、Redis、Elasticsearch、Apollo、Kafka 或 RabbitMQ、Minio、TDengine 等； 公司名：鹰角网络 主要游戏：明日方舟、终末地（ 1.22 开服两周 ",
+   "category": "recommendation",
+   "matched_keywords": [
+    "recommend"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-21"
+  },
+  "https://www.v2ex.com/t/1266301|orca 设计的太重了，有没有比较轻量一点的 ade 做 agent 编排的": {
+   "title": "orca 设计的太重了，有没有比较轻量一点的 ADE 做 agent 编排的",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1266301",
+   "extra": "V2EX · 分享创造 · 1 回复",
+   "excerpt": "orca 用了一段时间后，感觉 bot 太多根本没法管理，而且交互实在让人太难受了，手机端也是各种问题，索性自己做了个一个 ADE（https://github.com/amesh-dev/A.ME ），支持局域网自动发现，自己用免费的 cloudfare 就能做手机中继，天然就支持跨引擎协调和通讯，打磨了一段时间了，目前用着还算顺手。大家有没有好的 ADE 产品推荐一下",
+   "evidence_quote": "orca 用了一段时间后，感觉 bot 太多根本没法管理，而且交互实在让人太难受了，手机端也是各种问题，索性自己做了个一个 ADE（https://github.com/amesh-dev/A.ME ），支持局域网自动发现，自己用免费的 cloudfare 就能做手机中继，天然就支持跨引擎协调和通讯，打磨了一段时间了，",
+   "category": "complaint",
+   "matched_keywords": [
+    "有没有",
+    "太难"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-21"
+  },
+  "https://www.v2ex.com/t/1266296|看到 antigravity 这个主题就想到了当年 antdesign 的圣诞彩蛋事件": {
+   "title": "看到 Antigravity 这个主题就想到了当年 AntDesign 的圣诞彩蛋事件",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1266296",
+   "extra": "V2EX · 程序员 · 6 回复",
+   "excerpt": "![描述文字](https://s1.tuoguanyun.cn/autoupload/fr/uSVzqdV3XITB63aP1f8CHPjjplKKtfxF_1cOR7GFEm-yl5f0KlZfm6UsKj-HyTuv/20261221/RQWC/1656X616/ScreenShot_2026-12-21_140650_576%402x.png/webp) 不知道还有没有人记得,之前还用这个彩蛋来验证面试者的工龄哈哈哈",
+   "evidence_quote": "![描述文字](https://s1.tuoguanyun.cn/autoupload/fr/uSVzqdV3XITB63aP1f8CHPjjplKKtfxF_1cOR7GFEm-yl5f0KlZfm6UsKj-HyTuv/20261221/RQWC/1656X616/ScreenShot_2026-12-21_140",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-21"
+  },
+  "https://news.ycombinator.com/item?id=50981684|ask hn: is there any organization working on ensuring open intelligence?": {
+   "title": "Ask HN: Is there any organization working on ensuring open intelligence?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50981684",
+   "extra": "Hacker News · Ask HN · 1 评论",
+   "excerpt": "I&#x27;m a nervous optimist. On the one side, we have huge trillion dollar+ corporations like Anthropic, OpenAI, and Google, hoovering up as much intelligence as possible and building whatever walls they can around it. Right now, the local community is 6 months behind, but it&#x27;s clear that is a ",
+   "evidence_quote": "I&#x27;m a nervous optimist. On the one side, we have huge trillion dollar+ corporations like Anthropic, OpenAI, and Google, hoovering up as much intelligence a",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-21"
+  },
+  "https://news.ycombinator.com/item?id=50977960|ask hn: is there no way to delete chatgpt codex cloud sessions?": {
+   "title": "Ask HN: Is there no way to delete ChatGPT Codex Cloud sessions?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50977960",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "I tried Codex in the ChatGPT app on my iPhone. Now I have &quot;archived&quot; Codex Cloud sessions and there seems to be no way to delete them. I searched around and found a few reports of this: https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;42613 https:&#x2F;&#x2F;github.com&",
+   "evidence_quote": "I tried Codex in the ChatGPT app on my iPhone. Now I have &quot;archived&quot; Codex Cloud sessions and there seems to be no way to delete them. I searched arou",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-21"
+  },
+  "https://news.ycombinator.com/item?id=50974991|arxiv has suspended my account": {
+   "title": "ArXiv has suspended my account",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50974991",
+   "extra": "Hacker News · Ask HN · 2 评论",
+   "excerpt": "Apparently, they found some errors in the references of a paper we submitted in the fall of 2025 that could suggest AI hallucinations (the errors were there but arxiv hallucinated the hallucinations I think it’s great that we can now use AI to automatically review published papers looking for potent",
+   "evidence_quote": "Apparently, they found some errors in the references of a paper we submitted in the fall of 2025 that could suggest AI hallucinations (the errors were there but",
+   "category": "recommendation",
+   "matched_keywords": [
+    "looking for"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-21"
+  },
+  "https://news.ycombinator.com/item?id=50974221|how will you decide to take universal basic income or not?": {
+   "title": "How will you decide to take Universal Basic Income or not?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=50974221",
+   "extra": "Hacker News · Ask HN · 8 评论",
+   "excerpt": "How do you decide on Universal Basic Income? Will you take it? Universal Basic Income - A basic income given to you by Govt to do nothing, when hypothetically AI does all the jobs. There are 3300 odd Billionaires in the world &amp; 1 nearing Trillionaire status. So imagine, they own all the wealth, ",
+   "evidence_quote": "How do you decide on Universal Basic Income? Will you take it? Universal Basic Income - A basic income given to you by Govt to do nothing, when hypothetically A",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-21"
   }
  },
  "runs": [
@@ -2168,14 +2322,41 @@
      "hits": 3
     }
    ]
+  },
+  {
+   "ts": "2026-12-21 15:14:11",
+   "new": 9,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 53 帖，命中 5 条",
+     "fetched": 53,
+     "hits": 5
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 6 条",
+     "fetched": 50,
+     "hits": 6
+    }
+   ]
   }
  ],
  "last_sources": [
   {
    "name": "V2EX",
    "ok": true,
-   "note": "抓到 46 帖，命中 5 条",
-   "fetched": 46,
+   "note": "抓到 53 帖，命中 5 条",
+   "fetched": 53,
    "hits": 5
   },
   {
@@ -2188,9 +2369,9 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "note": "抓到 50 帖，命中 3 条",
+   "note": "抓到 50 帖，命中 6 条",
    "fetched": 50,
-   "hits": 3
+   "hits": 6
   }
  ]
 }

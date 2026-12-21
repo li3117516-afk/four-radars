@@ -791,6 +791,39 @@
    "source_url": "https://www.ghacks.net/2026/12/20/ace-combat-8-demo-ps5-xbox-steam/",
    "published": "Sun, 20 De",
    "found_at": "2026-12-20 14:14:48"
+  },
+  "https://post.smzdm.com/p/apqwk3x2/|5元到250元的冰爪：便宜的先掉，贵的多半白买": {
+   "title": "5元到250元的冰爪：便宜的先掉，贵的多半白买",
+   "category": "其他",
+   "value_text": "5元到250元的冰爪：便宜的先掉，贵的多半白买这几天的黄山，雪景是真美，石阶也是真滑。小红书上一条\"还是要说下这种冰爪完全没用\"的帖子，一天收了两百多个赞、三百多条评论，评论区全是同款遭遇：有人爬衡山\"走几步就掉下来\"，停下来扒拉半天；有人14块拼单买的...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/apqwk3x2/",
+   "published": "Mon, 21 De",
+   "found_at": "2026-12-21 15:14:11"
+  },
+  "https://post.smzdm.com/p/apqwk362/|xd05bal停产倒计时：1380抄底，还是等明年的cpii？": {
+   "title": "XD05BAL停产倒计时：1380抄底，还是等明年的CPii？",
+   "category": "其他",
+   "value_text": "今年乂度，大概没哪句话比\"卖完无补\"说得更多。10月16日，XD05BAL官宣停产倒计时；10月27日双11价格表出炉：日常2380元、到手1380、直降1000，清仓状态写着\"最后一批现货\"。而它的接班人XD05CPii，还停在工程机阶段，官宣的邀请是...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/apqwk362/",
+   "published": "Mon, 21 De",
+   "found_at": "2026-12-21 15:14:11"
+  },
+  "https://www.iplaysoft.com/news/3586|支付宝红包，又疯狂“加码”送钱了！人均 1-20 元 (无套路/每天能领)": {
+   "title": "支付宝红包，又疯狂“加码”送钱了！人均 1-20 元 (无套路/每天能领)",
+   "category": "银行支付",
+   "value_text": "之前「支付宝」为了拉拢用户，曾多次大规模发放大额红包。而今天再一次开启“狂送钱”官方活动！大幅提高了红包金额，基本人均能领 1~20 元， 能直接线下支付时当现金用！没有套路，非常厚道！而且还每天都能领 1 次，很容易能领到几块甚至十几块钱红包！简直杀疯了…… 方法 1：复制下面的…… 「 前往查看原文.... 」 异次元首页 &nbsp;&nbsp;|&nbsp;&nbsp; 微信公众号 &nb",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "异次元软件世界",
+   "source_url": "https://www.iplaysoft.com/news/3586",
+   "published": "Mon, 21 De",
+   "found_at": "2026-12-21 15:14:11"
   }
  },
  "runs": [
@@ -1178,13 +1211,48 @@
     }
    ],
    "error": ""
+  },
+  {
+   "ts": "2026-12-21 15:14:11",
+   "status": "ok",
+   "fetched": 110,
+   "new": 3,
+   "removed": 0,
+   "feeds": [
+    {
+     "name": "什么值得买",
+     "ok": true,
+     "note": "抓到 20 条，命中 2 条"
+    },
+    {
+     "name": "小众软件",
+     "ok": true,
+     "note": "抓到 10 条，命中 3 条"
+    },
+    {
+     "name": "异次元软件世界",
+     "ok": true,
+     "note": "抓到 30 条，命中 19 条"
+    },
+    {
+     "name": "少数派",
+     "ok": true,
+     "note": "抓到 10 条，命中 0 条"
+    },
+    {
+     "name": "Ghacks",
+     "ok": true,
+     "note": "抓到 40 条，命中 10 条"
+    }
+   ],
+   "error": ""
   }
  ],
  "last_feeds": [
   {
    "name": "什么值得买",
    "ok": true,
-   "note": "抓到 20 条，命中 1 条"
+   "note": "抓到 20 条，命中 2 条"
   },
   {
    "name": "小众软件",
