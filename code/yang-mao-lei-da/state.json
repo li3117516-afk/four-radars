@@ -901,6 +901,17 @@
    "source_url": "https://www.ghacks.net/2026/12/21/unhobblex-physx-mod-cpu-threads-borderlands-2/",
    "published": "Mon, 21 De",
    "found_at": "2026-12-22 15:30:43"
+  },
+  "https://www.ghacks.net/2026/12/22/amazon-prime-free-pc-games-luna-december/|amazon prime members can claim 8 free pc games on luna, and two expire december 23": {
+   "title": "Amazon Prime Members Can Claim 8 Free PC Games on Luna, and Two Expire December 23",
+   "category": "其他",
+   "value_text": "Amazon Prime members can claim 8 free PC games on Amazon Luna right now, and two of them, Werewolf: The Apocalypse - Earthblood and CLeM, are only available&#8230; Thank you for being a Ghacks reader.",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "Ghacks",
+   "source_url": "https://www.ghacks.net/2026/12/22/amazon-prime-free-pc-games-luna-december/",
+   "published": "Tue, 22 De",
+   "found_at": "2026-12-23 15:12:35"
   }
  },
  "runs": [
@@ -1358,6 +1369,41 @@
     }
    ],
    "error": ""
+  },
+  {
+   "ts": "2026-12-23 15:12:35",
+   "status": "ok",
+   "fetched": 110,
+   "new": 1,
+   "removed": 0,
+   "feeds": [
+    {
+     "name": "什么值得买",
+     "ok": true,
+     "note": "抓到 20 条，命中 0 条"
+    },
+    {
+     "name": "小众软件",
+     "ok": true,
+     "note": "抓到 10 条，命中 4 条"
+    },
+    {
+     "name": "异次元软件世界",
+     "ok": true,
+     "note": "抓到 30 条，命中 19 条"
+    },
+    {
+     "name": "少数派",
+     "ok": true,
+     "note": "抓到 10 条，命中 0 条"
+    },
+    {
+     "name": "Ghacks",
+     "ok": true,
+     "note": "抓到 40 条，命中 8 条"
+    }
+   ],
+   "error": ""
   }
  ],
  "last_feeds": [
@@ -1384,7 +1430,7 @@
   {
    "name": "Ghacks",
    "ok": true,
-   "note": "抓到 40 条，命中 9 条"
+   "note": "抓到 40 条，命中 8 条"
   }
  ]
 }
