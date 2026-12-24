@@ -2405,6 +2405,125 @@
    "monetization": "",
    "refined": false,
    "found_on": "2026-12-23"
+  },
+  "https://www.v2ex.com/t/1267163|发现白天做力量训练后半夜容易醒，有什么解决办法吗？": {
+   "title": "发现白天做力量训练后半夜容易醒，有什么解决办法吗？",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1267163",
+   "extra": "V2EX · 健身 · 48 回复",
+   "excerpt": "我主要跟着 Apple Fitness+做力量训练，最近发现强度稍微大点就会半夜醒了睡不者。 这个问题还挺头疼的,有没有类似经历的兄弟？",
+   "evidence_quote": "我主要跟着 Apple Fitness+做力量训练，最近发现强度稍微大点就会半夜醒了睡不者。 这个问题还挺头疼的,有没有类似经历的兄弟？",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-24"
+  },
+  "https://www.v2ex.com/t/1267276|开发了个关于爵士乐的网站": {
+   "title": "开发了个关于爵士乐的网站",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1267276",
+   "extra": "V2EX · 分享创造 · 0 回复",
+   "excerpt": "作为一个爵士乐爱好者，一直在寻找一个可以把爵士音乐家之间的合作关系整理清除的工具。 不过找了很久，发现都不如自己开发一个来的直接。 于是便有了 [https://jazzalldayz.com/](https://jazzalldazy.com)。 在这个项目中，依靠 AI 抓取和整理了 wikipedia 上的爵士乐手和专辑信息，并通过专辑信息整理了爵士乐手之间的合作关系。 另外，出于一点点收听的需求，同时接入了一些开放电台的信息，可以在 Dig 的同时听听来自世界各地的爵士乐电台。 希望有同样喜欢爵士乐的大家一起来玩儿，提出你的使用建议！",
+   "evidence_quote": "作为一个爵士乐爱好者，一直在寻找一个可以把爵士音乐家之间的合作关系整理清除的工具。 不过找了很久，发现都不如自己开发一个来的直接。 于是便有了 [https://jazzalldayz.com/](https://jazzalldazy.com)。 在这个项目中，依靠 AI 抓取和整理了 wikipedia 上的爵士乐",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "希望有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-24"
+  },
+  "https://news.ycombinator.com/item?id=51031290|ask hn: can there ever be too much encryption?": {
+   "title": "Ask HN: Can there ever be too much encryption?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51031290",
+   "extra": "Hacker News · Ask HN · 1 评论",
+   "excerpt": "I&#x27;m hoping there are some cryptography experts that may have an opinion on this. I developed a progressive web app with financial data at rest which I wish to encrypt. Other people may want to use the app and I don&#x27;t want to be responsible for a data breach. The data includes account numbe",
+   "evidence_quote": "I&#x27;m hoping there are some cryptography experts that may have an opinion on this. I developed a progressive web app with financial data at rest which I wish",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "i wish"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-24"
+  },
+  "https://news.ycombinator.com/item?id=51031185|stop lurking and post": {
+   "title": "Stop Lurking and Post",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51031185",
+   "extra": "Hacker News · Ask HN · 6 评论",
+   "excerpt": "I have recently started to actively post and comment on the social media platforms I use. Before I used to feel drained after browsing, but now I often feel engaged if not even refreshed! Highly recommend trying if like me you have been lurking for years.",
+   "evidence_quote": "I have recently started to actively post and comment on the social media platforms I use. Before I used to feel drained after browsing, but now I often feel eng",
+   "category": "recommendation",
+   "matched_keywords": [
+    "recommend"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-24"
+  },
+  "https://news.ycombinator.com/item?id=51028704|ask hn: books where one page holds what took you years to learn?": {
+   "title": "Ask HN: Books where one page holds what took you years to learn?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51028704",
+   "extra": "Hacker News · Ask HN · 279 评论",
+   "excerpt": "I&#x27;m looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can&#x27;t believe the author fit into it what took you years to figure out. It doesn&#x27;t have to be about tech. I&#x27;d also like to know ",
+   "evidence_quote": "I&#x27;m looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can",
+   "category": "recommendation",
+   "matched_keywords": [
+    "looking for"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-24"
+  },
+  "https://news.ycombinator.com/item?id=51028592|ask hn: what should i check out in san francisco?": {
+   "title": "Ask HN: What should I check out in San Francisco?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51028592",
+   "extra": "Hacker News · Ask HN · 11 评论",
+   "excerpt": "I&#x27;m going there for the first time in my life with my fiance. This place naturally seemed like a good place to ask since I&#x27;m on here all the time and with the heavy tech presence in SF I know a lot of users here either live there or are familiar with the city. Any recommendations? From the",
+   "evidence_quote": "I&#x27;m going there for the first time in my life with my fiance. This place naturally seemed like a good place to ask since I&#x27;m on here all the time and ",
+   "category": "recommendation",
+   "matched_keywords": [
+    "recommend"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-24"
+  },
+  "https://news.ycombinator.com/item?id=51028081|ask hn: how are you staying sane with agentic coding?": {
+   "title": "Ask HN: How are you staying sane with Agentic coding?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51028081",
+   "extra": "Hacker News · Ask HN · 33 评论",
+   "excerpt": "how do you preserve your original strengths and find the right balance, are still able to use AI and deliver? Now this is not a question how to optimize your productivity with AI. I felt like a strong engineer before, and I realized not being able to sleep over the problems, not spending enough time",
+   "evidence_quote": "how do you preserve your original strengths and find the right balance, are still able to use AI and deliver? Now this is not a question how to optimize your pr",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-24"
   }
  },
  "runs": [
@@ -2812,15 +2931,42 @@
      "hits": 5
     }
    ]
+  },
+  {
+   "ts": "2026-12-24 15:23:41",
+   "new": 7,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 50 帖，命中 2 条",
+     "fetched": 50,
+     "hits": 2
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 5 条",
+     "fetched": 50,
+     "hits": 5
+    }
+   ]
   }
  ],
  "last_sources": [
   {
    "name": "V2EX",
    "ok": true,
-   "note": "抓到 49 帖，命中 7 条",
-   "fetched": 49,
-   "hits": 7
+   "note": "抓到 50 帖，命中 2 条",
+   "fetched": 50,
+   "hits": 2
   },
   {
    "name": "Reddit",
