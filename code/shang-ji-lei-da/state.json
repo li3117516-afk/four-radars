@@ -2524,6 +2524,125 @@
    "monetization": "",
    "refined": false,
    "found_on": "2026-12-24"
+  },
+  "https://www.v2ex.com/t/1267469|你有没有那些之前一个人想做但做不到, 现在有了 ai 实现的东西?": {
+   "title": "你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1267469",
+   "extra": "V2EX · 🤖Vibe Coding · 70 回复",
+   "excerpt": "先说我: 在我高中的时候, 我贼喜欢一款步步高电子词典游戏, 叫做 伏魔记, 后来上了大学, 我花了非常多的力气在研究通宵虫写的游戏引擎, 非常魔性, 但是说实话, 搞不定, 只能说当时的程序员真的是面向 bit 编程的, 实在太复杂了. 现在有了 AI 我又重启了这条路, 发现一个人可以完成. 再说我朋友: 之前一直想做一款给自己孩子用的 APP, 但是无奈他不会编程, 现在他也做到了. 你有哪些之前未实现, 但现在实现了的东西, 可以讲讲?",
+   "evidence_quote": "先说我: 在我高中的时候, 我贼喜欢一款步步高电子词典游戏, 叫做 伏魔记, 后来上了大学, 我花了非常多的力气在研究通宵虫写的游戏引擎, 非常魔性, 但是说实话, 搞不定, 只能说当时的程序员真的是面向 bit 编程的, 实在太复杂了. 现在有了 AI 我又重启了这条路, 发现一个人可以完成. 再说我朋友: 之前一直",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-25"
+  },
+  "https://www.v2ex.com/t/1267612|ai4s，有没有搞头？": {
+   "title": "ai4s，有没有搞头？",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1267612",
+   "extra": "V2EX · 问与答 · 0 回复",
+   "excerpt": "今天在和 ai 聊天的时候聊到了一个事情，ai 为什么在有些领域如文字，图像，音频等表现的比较好。在某些领域如具身智能表现的差。 最后发现的核心问题在于数据，ai 可以方便的接触到文本，图像等可电子化的信息和数据，因此处理他们是非常方便的，最近爆发的 personal agent，也是能方便的解除到各类软件工具接口。 如何让 ai 接触到真实世界的或者场景的数据是不是下一个爆发的行业？ 我和他聊到了 ai4s，比如现在的化学仪器，电子仪器等都是为人来建设的，是否可以发明一种新型的 ai 仪器？他可以将部分数据直接 ai 读取，并且由 LLM 读取。示波器，传感器也是，以前是显示在屏幕上，是否可",
+   "evidence_quote": "今天在和 ai 聊天的时候聊到了一个事情，ai 为什么在有些领域如文字，图像，音频等表现的比较好。在某些领域如具身智能表现的差。 最后发现的核心问题在于数据，ai 可以方便的接触到文本，图像等可电子化的信息和数据，因此处理他们是非常方便的，最近爆发的 personal agent，也是能方便的解除到各类软件工具接口。 ",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-25"
+  },
+  "https://www.v2ex.com/t/1267581|开源写了个 mac 机械键盘音效工具 keythock，塞进木鱼/lo-fi/麻将音等 8 种解压玩法": {
+   "title": "开源写了个 Mac 机械键盘音效工具 KeyThock，塞进木鱼/Lo-Fi/麻将音等 8 种解压玩法",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1267581",
+   "extra": "V2EX · 分享创造 · 0 回复",
+   "excerpt": "各位 V 友好，分享一个我最近自己维护并开源的 macOS 菜单栏小工具：**KeyThock**。 ### 起因 之前一直在用 Klack 模拟机械键盘手感，用久了有几个痛点： 1. 开会、接电话，或者别人远程控制我电脑的时候，担心噼里啪啦的键盘声吵到对面（或者忘了关被同事吐槽）； 2. 想换键帽材质、轴体音色不方便，而且商业版还要订阅； 3. 改代码改烦的时候，总觉得键盘除了打字好像还能有点别的乐子…… 于是基于 MIT 开源的 KeyCream fork 出来独立维护了这个分支（改名 KeyThock），吸收了 Kliq 的键帽录音，然后顺手做了一堆脑洞解压功能。 ### 正经功能（日常",
+   "evidence_quote": "各位 V 友好，分享一个我最近自己维护并开源的 macOS 菜单栏小工具：**KeyThock**。 ### 起因 之前一直在用 Klack 模拟机械键盘手感，用久了有几个痛点： 1. 开会、接电话，或者别人远程控制我电脑的时候，担心噼里啪啦的键盘声吵到对面（或者忘了关被同事吐槽）； 2. 想换键帽材质、轴体音色不方便",
+   "category": "complaint",
+   "matched_keywords": [
+    "吐槽"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-25"
+  },
+  "https://news.ycombinator.com/item?id=51046999|how do you run your ai agents?": {
+   "title": "How do you run your AI agents?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51046999",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "Just out of curiosity: - Are you running the agent as-is, or inside a microVM or a sandbox? - What kind of access control are you putting in place for your agent? Be it your local or a deployed one - And one final one, do you trust it with your credentials and session IDs?",
+   "evidence_quote": "Just out of curiosity: - Are you running the agent as-is, or inside a microVM or a sandbox? - What kind of access control are you putting in place for your agen",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-25"
+  },
+  "https://news.ycombinator.com/item?id=51045162|ask hn: which hn reader app do you use?": {
+   "title": "Ask HN: Which HN Reader App do you use?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51045162",
+   "extra": "Hacker News · Ask HN · 3 评论",
+   "excerpt": "Hey, im mostly on my phone lately and I want to surf HN. Which ios HN readers do you recommend?",
+   "evidence_quote": "Hey, im mostly on my phone lately and I want to surf HN. Which ios HN readers do you recommend?",
+   "category": "recommendation",
+   "matched_keywords": [
+    "recommend"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-25"
+  },
+  "https://news.ycombinator.com/item?id=51038367|ask hn: what is your vision of the future?": {
+   "title": "Ask HN: What is your vision of the future?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51038367",
+   "extra": "Hacker News · Ask HN · 3 评论",
+   "excerpt": "It feels to me like a lot of companies these days are way behind the curve. How do you think the future will look? What ideas are you exploring that others think are crazy? I can&#x27;t help thinking that most ideas these days are just not radical enough.",
+   "evidence_quote": "It feels to me like a lot of companies these days are way behind the curve. How do you think the future will look? What ideas are you exploring that others thin",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-25"
+  },
+  "https://news.ycombinator.com/item?id=51035645|ask hn: why is there so much hate for anthropic lately?": {
+   "title": "Ask HN: Why is there so much hate for Anthropic lately?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51035645",
+   "extra": "Hacker News · Ask HN · 9 评论",
+   "excerpt": "Anthropic used to be the favored child of HN with Claude being the better more conscious AI with a constitution while OpenAI was the hated money maximizer. Now they are both hated and people call openly on X for an embargo. Looks really sentimental over reaction to the unknown future.",
+   "evidence_quote": "Anthropic used to be the favored child of HN with Claude being the better more conscious AI with a constitution while OpenAI was the hated money maximizer. Now ",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-25"
   }
  },
  "runs": [
@@ -2958,15 +3077,42 @@
      "hits": 5
     }
    ]
+  },
+  {
+   "ts": "2026-12-25 15:39:05",
+   "new": 7,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 51 帖，命中 3 条",
+     "fetched": 51,
+     "hits": 3
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 6 条",
+     "fetched": 50,
+     "hits": 6
+    }
+   ]
   }
  ],
  "last_sources": [
   {
    "name": "V2EX",
    "ok": true,
-   "note": "抓到 50 帖，命中 2 条",
-   "fetched": 50,
-   "hits": 2
+   "note": "抓到 51 帖，命中 3 条",
+   "fetched": 51,
+   "hits": 3
   },
   {
    "name": "Reddit",
@@ -2978,9 +3124,9 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "note": "抓到 50 帖，命中 5 条",
+   "note": "抓到 50 帖，命中 6 条",
    "fetched": 50,
-   "hits": 5
+   "hits": 6
   }
  ]
 }
