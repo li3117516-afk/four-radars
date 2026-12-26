@@ -2643,6 +2643,178 @@
    "monetization": "",
    "refined": false,
    "found_on": "2026-12-25"
+  },
+  "https://www.v2ex.com/t/1267779|做新 app 画图标卡住了，顺手撸了个能按画面搜 8 万个真实 app 图标的站": {
+   "title": "做新 App 画图标卡住了，顺手撸了个能按画面搜 8 万个真实 App 图标的站",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1267779",
+   "extra": "V2EX · 奇思妙想 · 0 回复",
+   "excerpt": "最近在做一个新 App，轮到定图标的时候卡住了。 脑子里想找点「蓝底白云」「黑底金冠」或者「像素风」的真实 App 图标找找灵感，翻了一圈商店和老图库，基本只能按应用名或大类找，没法直接搜「长什么样」。 干脆自己撸了一个：https://appicons.app/zh-hans/ 目前大概有 8 万个 App（主要是 iOS 和 macOS，Android/Windows 还很少）。直接搜应用名或者打画面描述都行，比如搜「太阳」「像素风」「白底黑猫」「黑白极简几何」，点进去也能看相似图标、色板，部分大厂应用顺手整理了改版历史。 另外做图标的时候被 iOS 18 的着色模式（Tinted）坑过，",
+   "evidence_quote": "最近在做一个新 App，轮到定图标的时候卡住了。 脑子里想找点「蓝底白云」「黑底金冠」或者「像素风」的真实 App 图标找找灵感，翻了一圈商店和老图库，基本只能按应用名或大类找，没法直接搜「长什么样」。 干脆自己撸了一个：https://appicons.app/zh-hans/ 目前大概有 8 万个 App（主要是 ",
+   "category": "recommendation",
+   "matched_keywords": [
+    "想找"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-26"
+  },
+  "https://www.v2ex.com/t/1267775|有没有比官网便宜一些的正规大厂中转推荐？": {
+   "title": "有没有比官网便宜一些的正规大厂中转推荐？",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1267775",
+   "extra": "V2EX · OpenAI · 8 回复",
+   "excerpt": "之前用过一些中转，踩了不少坑，掺水的实在太多了，用着总感觉不太放心，有些还不如直接用官网。 主要还是想找个性价比高的，官网虽然稳定，但价格确实有点贵，长期用下来成本也不低。 便宜的小中转又不太敢用，感觉还是正规大厂做的中转靠谱一些。 想问问大家，有没有比官网便宜一些，质量和稳定性又有保障的正规大厂中转？最好是自己长期用过的，想听听真实体验。",
+   "evidence_quote": "之前用过一些中转，踩了不少坑，掺水的实在太多了，用着总感觉不太放心，有些还不如直接用官网。 主要还是想找个性价比高的，官网虽然稳定，但价格确实有点贵，长期用下来成本也不低。 便宜的小中转又不太敢用，感觉还是正规大厂做的中转靠谱一些。 想问问大家，有没有比官网便宜一些，质量和稳定性又有保障的正规大厂中转？最好是自己长期用",
+   "category": "recommendation",
+   "matched_keywords": [
+    "有没有",
+    "想找"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-26"
+  },
+  "https://www.v2ex.com/t/1267767|arc 还装着却登录不了？先把工作区导出来，再搬到 chrome": {
+   "title": "Arc 还装着却登录不了？先把工作区导出来，再搬到 Chrome",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1267767",
+   "extra": "V2EX · 分享创造 · 0 回复",
+   "excerpt": "如果你还没备份，先别卸载 Arc。Mac 和 Windows 版停服后，打开 Arc 看到未登录的界面，仍可以从那里导出数据。把 `Arc Data Export`.`md` 留好，再复制一份当备份。已经卸载的朋友，可以先看看其他电脑或备份里有没有这个文件。 我做了一个 Chrome 扩展 Arctify，想解决的是换浏览器后，怎么还能按原来的工作区和文件夹找东西。 比如你原来在「设计 → 项目 → 春季」里存过一条链接。迁完以后，最值得先检查的是这条链接还在不在。 1. 在桌面 Chrome 140 或更新版中安装 Arctify。欢迎页点「导入 Arc 导出文件」。已经安装的话，右击扩展图",
+   "evidence_quote": "如果你还没备份，先别卸载 Arc。Mac 和 Windows 版停服后，打开 Arc 看到未登录的界面，仍可以从那里导出数据。把 `Arc Data Export`.`md` 留好，再复制一份当备份。已经卸载的朋友，可以先看看其他电脑或备份里有没有这个文件。 我做了一个 Chrome 扩展 Arctify，想解决的是换",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-26"
+  },
+  "https://www.v2ex.com/t/1267765|之前在看到有人吐槽 pdf 转 word 效果太差，于是我自己做了一个，免费开源，纯本地运行": {
+   "title": "之前在看到有人吐槽 PDF 转 Word 效果太差，于是我自己做了一个，免费开源，纯本地运行",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1267765",
+   "extra": "V2EX · 分享创造 · 2 回复",
+   "excerpt": "之前在 V2 看到有老哥吐槽，现在的 PDF 转 Word 工具虽然很多，但是转换效果都不太理想。 我自己也经常遇到这些问题： 1.转换完之后表格全乱了，合并单元格对不上。 2.看着排版挺像原稿，一修改文字就乱套。 3.扫描件识别出来的数字、小数点经常出错。 4.图片、印章丢失，多栏论文的文字串在一起。 5.有些在线转换工具，转换完下载的时候才告诉你要收费。 6.涉及合同、发票之类的文件，又不太放心上传到别人的服务器。 于是就想着，能不能自己做一个免费、开源、本地运行，并且尽可能把转换精度做好的工具。 折腾了一段时间，做出了现在这个版本，名字叫 女娲（Nuwa）。 目前支持的功能 - PDF、",
+   "evidence_quote": "之前在 V2 看到有老哥吐槽，现在的 PDF 转 Word 工具虽然很多，但是转换效果都不太理想。 我自己也经常遇到这些问题： 1.转换完之后表格全乱了，合并单元格对不上。 2.看着排版挺像原稿，一修改文字就乱套。 3.扫描件识别出来的数字、小数点经常出错。 4.图片、印章丢失，多栏论文的文字串在一起。 5.有些在线转",
+   "category": "complaint",
+   "matched_keywords": [
+    "吐槽"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-26"
+  },
+  "https://www.v2ex.com/t/1267755|有没有给孩子学习的游戏": {
+   "title": "有没有给孩子学习的游戏",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1267755",
+   "extra": "V2EX · 分享发现 · 0 回复",
+   "excerpt": "现在 AI 开发太方便了，有没有家里有小孩的。做了一些给孩子玩又能学习的好游戏，语数英都可以，能发一些出来让我膜拜膜拜一下吗？家里正好有两娃，一个小学，一个中学。让他们体验一下。",
+   "evidence_quote": "现在 AI 开发太方便了，有没有家里有小孩的。做了一些给孩子玩又能学习的好游戏，语数英都可以，能发一些出来让我膜拜膜拜一下吗？家里正好有两娃，一个小学，一个中学。让他们体验一下。",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-26"
+  },
+  "https://news.ycombinator.com/item?id=51058270|ask hn: how do you deal with spotlight search?": {
+   "title": "Ask HN: How do you deal with spotlight search?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51058270",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "I&#x27;m not sure if it&#x27;s just me but the spotlight search is absolutely garbage. It can&#x27;t even find case insensitive searches and half the time it doesn&#x27;t even list Apple&#x27;s own apps. Tried rebuilding the index as per Apple&#x27;s articles. I want to know what you&#x27;re doing t",
+   "evidence_quote": "I&#x27;m not sure if it&#x27;s just me but the spotlight search is absolutely garbage. It can&#x27;t even find case insensitive searches and half the time it do",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-26"
+  },
+  "https://news.ycombinator.com/item?id=51055389|ask hn: what 75 hard approved books do you recommend for 2027?": {
+   "title": "Ask HN: What 75 hard approved books do you recommend for 2027?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51055389",
+   "extra": "Hacker News · Ask HN · 13 评论",
+   "excerpt": "I&#x27;m planning on trying 75 hard again Jan 1, I did it last year and loved it, but was re-reading some books from the past, looking for other suggestions. A few I read, Can&#x27;t Hurt Me, and Extreme ownership, are two of the ones I recalled the names to. I also read about ultra running, and wei",
+   "evidence_quote": "I&#x27;m planning on trying 75 hard again Jan 1, I did it last year and loved it, but was re-reading some books from the past, looking for other suggestions. A ",
+   "category": "recommendation",
+   "matched_keywords": [
+    "looking for",
+    "recommend"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-26"
+  },
+  "https://news.ycombinator.com/item?id=51053043|ask hn: how to use left over tokens of llm subscriptions": {
+   "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51053043",
+   "extra": "Hacker News · Ask HN · 20 评论",
+   "excerpt": "Sometimes I still have larger amounts of tokens left over before the reset of my subscription plan. Sometimes I come up with interesting and explorative projects I then implement. But sometimes I do not really have the time or motivation to come up with new projects, so I am looking for a useful way",
+   "evidence_quote": "Sometimes I still have larger amounts of tokens left over before the reset of my subscription plan. Sometimes I come up with interesting and explorative project",
+   "category": "recommendation",
+   "matched_keywords": [
+    "looking for"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-26"
+  },
+  "https://news.ycombinator.com/item?id=51047479|ask hn: how to deal with ai anxiety": {
+   "title": "Ask HN: How to Deal with AI Anxiety",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51047479",
+   "extra": "Hacker News · Ask HN · 4 评论",
+   "excerpt": "Merry Christmas. I am pretty young and I am scared of the futur with ai, whats the job market look like. Will ai take over. I am the only one and how are you guys dealing with it? Looking for advice.",
+   "evidence_quote": "Merry Christmas. I am pretty young and I am scared of the futur with ai, whats the job market look like. Will ai take over. I am the only one and how are you gu",
+   "category": "recommendation",
+   "matched_keywords": [
+    "looking for"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-26"
+  },
+  "https://news.ycombinator.com/item?id=51047388|ask hn: folks who post on show hn, how do you handle spam?": {
+   "title": "Ask HN: Folks who post on Show HN, how do you handle spam?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51047388",
+   "extra": "Hacker News · Ask HN · 4 评论",
+   "excerpt": "Every time I post something on Show HN I get at least half a dozen emails from folks offering growth &#x2F; marketing &#x2F; exposure services of dubious value. They all follow the same pattern: I&#x27;ve seen &lt;x&gt;, then some generic praise, and close with &quot;If you&#x27;re not interested, r",
+   "evidence_quote": "Every time I post something on Show HN I get at least half a dozen emails from folks offering growth &#x2F; marketing &#x2F; exposure services of dubious value.",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-26"
   }
  },
  "runs": [
@@ -3104,15 +3276,42 @@
      "hits": 6
     }
    ]
+  },
+  {
+   "ts": "2026-12-26 15:14:33",
+   "new": 10,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 49 帖，命中 5 条",
+     "fetched": 49,
+     "hits": 5
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 6 条",
+     "fetched": 50,
+     "hits": 6
+    }
+   ]
   }
  ],
  "last_sources": [
   {
    "name": "V2EX",
    "ok": true,
-   "note": "抓到 51 帖，命中 3 条",
-   "fetched": 51,
-   "hits": 3
+   "note": "抓到 49 帖，命中 5 条",
+   "fetched": 49,
+   "hits": 5
   },
   {
    "name": "Reddit",
