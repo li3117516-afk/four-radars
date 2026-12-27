@@ -1077,6 +1077,50 @@
    "source_url": "https://www.appinn.com/eggs-christmas-2026/",
    "published": "Sat, 26 De",
    "found_at": "2026-12-26 15:14:34"
+  },
+  "https://post.smzdm.com/p/a0335n98/|1680元往耳朵里塞6个单元，达音科prs6正面闯进电竞圈": {
+   "title": "1680元往耳朵里塞6个单元，达音科PRS6正面闯进电竞圈",
+   "category": "其他",
+   "value_text": "打游戏、听歌一塞全包？1680块的六单元\"游戏塞\"，脚步声人声都听清了残局里队友喊\"他在后面\"，四个人挤在语音里吵空间几何，人已经从门口进来把你补了——那一刻你才承认：耳朵欠的账，手速还不上。哔哩哔哩达音科今年新开的PRS系列，就是冲着这笔账来的。PRS...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/a0335n98/",
+   "published": "Sun, 27 De",
+   "found_at": "2026-12-27 15:08:33"
+  },
+  "https://post.smzdm.com/p/a6zz6x2o/|prs5听着爽，prs6听着净：达音科680元差价买的是啥": {
+   "title": "PRS5听着爽，PRS6听着净：达音科680元差价买的是啥",
+   "category": "其他",
+   "value_text": "“已经入了PRS5，PRS6到底要不要上？”——这是PRS系列评测内容下面最高频的提问。今年达音科开出的全新PRS（Pro Response Sound）系列，999元的PRS5和1680元的PRS6这对“姐妹塞”，把一票初烧问出了选择困难：长得像，线都...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/a6zz6x2o/",
+   "published": "Sun, 27 De",
+   "found_at": "2026-12-27 15:08:33"
+  },
+  "https://www.appinn.com/eggs-christmas-2026/|每日赛博领鸡蛋（2026 圣诞特别版）12月27日": {
+   "title": "每日赛博领鸡蛋（2026 圣诞特别版）12月27日",
+   "category": "其他",
+   "value_text": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/eggs-christmas-2026/",
+   "published": "Sun, 27 De",
+   "found_at": "2026-12-27 15:08:33"
+  },
+  "https://www.appinn.com/gog-memoria-free/|赛博领鸡蛋：gog 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏": {
+   "title": "赛博领鸡蛋：GOG 限时免费领取《黑暗之眼：记忆》，手绘奇幻点击解谜游戏",
+   "category": "其他",
+   "value_text": "GOG 冬季促销期间又来赛博领鸡蛋了。这次限时免费的是奇幻点击式解谜冒险游戏 《黑暗之眼：记忆 / Memoria》，领取后永久入库，而且是 GOG 一贯的 DRM-free（无数字版权加密） 版本。",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/gog-memoria-free/",
+   "published": "Sat, 26 De",
+   "found_at": "2026-12-27 15:08:33"
   }
  },
  "runs": [
@@ -1674,13 +1718,48 @@
     }
    ],
    "error": ""
+  },
+  {
+   "ts": "2026-12-27 15:08:33",
+   "status": "ok",
+   "fetched": 110,
+   "new": 4,
+   "removed": 0,
+   "feeds": [
+    {
+     "name": "什么值得买",
+     "ok": true,
+     "note": "抓到 20 条，命中 2 条"
+    },
+    {
+     "name": "小众软件",
+     "ok": true,
+     "note": "抓到 10 条，命中 2 条"
+    },
+    {
+     "name": "异次元软件世界",
+     "ok": true,
+     "note": "抓到 30 条，命中 20 条"
+    },
+    {
+     "name": "少数派",
+     "ok": true,
+     "note": "抓到 10 条，命中 0 条"
+    },
+    {
+     "name": "Ghacks",
+     "ok": true,
+     "note": "抓到 40 条，命中 7 条"
+    }
+   ],
+   "error": ""
   }
  ],
  "last_feeds": [
   {
    "name": "什么值得买",
    "ok": true,
-   "note": "抓到 20 条，命中 1 条"
+   "note": "抓到 20 条，命中 2 条"
   },
   {
    "name": "小众软件",
@@ -1700,7 +1779,7 @@
   {
    "name": "Ghacks",
    "ok": true,
-   "note": "抓到 40 条，命中 8 条"
+   "note": "抓到 40 条，命中 7 条"
   }
  ]
 }
