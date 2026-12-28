@@ -1121,6 +1121,61 @@
    "source_url": "https://www.appinn.com/gog-memoria-free/",
    "published": "Sat, 26 De",
    "found_at": "2026-12-27 15:08:33"
+  },
+  "https://post.smzdm.com/p/apqqpen0/|走六户亲戚不送大礼盒，80元内这三样真能用": {
+   "title": "走六户亲戚不送大礼盒，80元内这三样真能用",
+   "category": "其他",
+   "value_text": "往年过年最让我头疼的不是买年货，是走亲戚带什么。礼盒拎着体面，可我拆过太多那种「外层金纸、中层塑料托、里头几小包饼干」的东西，主人家收下不好意思拒，转头塞进柜子，来年又原封不动拎回来。今年我干脆定了条规矩：不买礼盒壳，只买对方当场能拆开、当晚就能用上的东...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/apqqpen0/",
+   "published": "Mon, 28 De",
+   "found_at": "2026-12-28 16:02:36"
+  },
+  "https://post.smzdm.com/p/az88qd0r/|二里头夏都遗址博物馆：免费志愿者讲解，逛博物馆的正确打开方式": {
+   "title": "二里头夏都遗址博物馆：免费志愿者讲解，逛博物馆的正确打开方式",
+   "category": "其他",
+   "value_text": "去洛阳做行程的时候，二里头夏都遗址博物馆我其实犹豫了很久离市区几十公里，听起来也不是热门打卡点，怕去了就是拍几张文物照、走马观花逛一圈，对不起路上花的时间。最后还是抱着 “来都来了” 的心态去了，没提前约讲解，也没做太多功课。结果这趟逛完，直接成了我洛阳...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/az88qd0r/",
+   "published": "Mon, 28 De",
+   "found_at": "2026-12-28 16:02:36"
+  },
+  "https://www.appinn.com/epic-monument-valley-3-free/|赛博领鸡蛋：epic 免费送《纪念碑谷 3》，仅限 24 小时": {
+   "title": "赛博领鸡蛋：Epic 免费送《纪念碑谷 3》，仅限 24 小时",
+   "category": "抽奖赠品",
+   "value_text": "今天的赛博领鸡蛋，Epic 限时免费送出著名的解谜游戏 《纪念碑谷 3》（Monument Valley 3）。这次送的是 Windows 电脑版，只有 24 小时，领取后永久入库。 领取截止：北京时",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/epic-monument-valley-3-free/",
+   "published": "Mon, 28 De",
+   "found_at": "2026-12-28 16:02:36"
+  },
+  "https://www.iplaysoft.com/handbrake.html|handbrake 官方绿色中文版 - 开源免费视频格式转换/压缩转码压制工具 (跨平台)": {
+   "title": "HandBrake 官方绿色中文版 - 开源免费视频格式转换/压缩转码压制工具 (跨平台)",
+   "category": "其他",
+   "value_text": "无论是下载高清 电影 ，还是用手机录制的 视频 ，很多时候文件体积都非常巨大。收藏保存或分享时会比较麻烦，因此常备一款真正好用的 免费视频压缩压制/格式转换软件 是很有必要的。 网上视频处理工具非常繁多，收费免费的一大堆，很多人根本不知道怎么选。而在尝试过的软件中，我认为 Handbrake 可能是最好的 开源 免费跨平台视频压缩和格式 转换 软件了！作为一 款万能视频转码压制工具 (压片/转换格",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "异次元软件世界",
+   "source_url": "https://www.iplaysoft.com/handbrake.html",
+   "published": "Sun, 27 De",
+   "found_at": "2026-12-28 16:02:36"
+  },
+  "https://www.ghacks.net/2026/12/27/freenet-1-0-decentralized-web-apps-anonymity/|freenet 1.0 launches as a server-free web for apps, but it does not promise anonymity": {
+   "title": "Freenet 1.0 Launches as a Server-Free Web for Apps, but It Does Not Promise Anonymity",
+   "category": "其他",
+   "value_text": "Freenet 1.0 is out, a peer-to-peer network that runs web apps on its users' computers instead of company servers. Thank you for being a Ghacks reader. The post Freenet 1.0 Launches as a Server-Free We",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "Ghacks",
+   "source_url": "https://www.ghacks.net/2026/12/27/freenet-1-0-decentralized-web-apps-anonymity/",
+   "published": "Sun, 27 De",
+   "found_at": "2026-12-28 16:02:36"
   }
  },
  "runs": [
@@ -1753,6 +1808,41 @@
     }
    ],
    "error": ""
+  },
+  {
+   "ts": "2026-12-28 16:02:36",
+   "status": "ok",
+   "fetched": 110,
+   "new": 5,
+   "removed": 0,
+   "feeds": [
+    {
+     "name": "什么值得买",
+     "ok": true,
+     "note": "抓到 20 条，命中 2 条"
+    },
+    {
+     "name": "小众软件",
+     "ok": true,
+     "note": "抓到 10 条，命中 3 条"
+    },
+    {
+     "name": "异次元软件世界",
+     "ok": true,
+     "note": "抓到 30 条，命中 20 条"
+    },
+    {
+     "name": "少数派",
+     "ok": true,
+     "note": "抓到 10 条，命中 0 条"
+    },
+    {
+     "name": "Ghacks",
+     "ok": true,
+     "note": "抓到 40 条，命中 8 条"
+    }
+   ],
+   "error": ""
   }
  ],
  "last_feeds": [
@@ -1764,7 +1854,7 @@
   {
    "name": "小众软件",
    "ok": true,
-   "note": "抓到 10 条，命中 2 条"
+   "note": "抓到 10 条，命中 3 条"
   },
   {
    "name": "异次元软件世界",
@@ -1779,7 +1869,7 @@
   {
    "name": "Ghacks",
    "ok": true,
-   "note": "抓到 40 条，命中 7 条"
+   "note": "抓到 40 条，命中 8 条"
   }
  ]
 }
