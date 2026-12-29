@@ -3190,6 +3190,108 @@
    "monetization": "",
    "refined": false,
    "found_on": "2026-12-28"
+  },
+  "https://www.v2ex.com/t/1268498|折腾了这么久，我们想解决 claude 封号和 gpt 降智这两件事": {
+   "title": "折腾了这么久，我们想解决 Claude 封号和 GPT 降智这两件事",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1268498",
+   "extra": "V2EX · 推广 · 0 回复",
+   "excerpt": "不知道各位 V 友有没有同感，用 AI 写代码没花多少时间，折腾账号和网络环境倒是花了不少时间。 Claude 用着用着就怕封号，GPT 回答稍微离谱一点，就开始怀疑是不是又降智了。 好不容易解决了账号问题，还要考虑网络稳定性、海外支付、电脑配置…… 所以，我们做了一个产品，叫 **PapoWork（泡泡工作）**。 简单来说，就是把 AI 工作环境搬到了云端，打开浏览器就能直接使用。 目前支持： - 使用 Claude Code 和 Codex - 无需自己注册海外账号、绑定海外银行卡 - 无需自己配置复杂的网络和本地开发环境 - 手机、电脑均可访问，随时随地继续之前的项目 - 支持拼单和独",
+   "evidence_quote": "不知道各位 V 友有没有同感，用 AI 写代码没花多少时间，折腾账号和网络环境倒是花了不少时间。 Claude 用着用着就怕封号，GPT 回答稍微离谱一点，就开始怀疑是不是又降智了。 好不容易解决了账号问题，还要考虑网络稳定性、海外支付、电脑配置…… 所以，我们做了一个产品，叫 **PapoWork（泡泡工作）**。 ",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-29"
+  },
+  "https://www.v2ex.com/t/1268491|做 ai 视频有啥便宜的方案": {
+   "title": "做 ai 视频有啥便宜的方案",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1268491",
+   "extra": "V2EX · 分享创造 · 16 回复",
+   "excerpt": "最近想做 ai 短视频，实践发现生成方案太贵了。前几天开了个 minimax 119 的套餐，跑 6 个几秒视频就周限额了，所以想找找有没便宜的方案。 1 优先线上的，最好 1 集几块钱搞定 2 线下自己部署的话预算不超过 5w 每集就 1 分钟左右。",
+   "evidence_quote": "最近想做 ai 短视频，实践发现生成方案太贵了。前几天开了个 minimax 119 的套餐，跑 6 个几秒视频就周限额了，所以想找找有没便宜的方案。 1 优先线上的，最好 1 集几块钱搞定 2 线下自己部署的话预算不超过 5w 每集就 1 分钟左右。",
+   "category": "recommendation",
+   "matched_keywords": [
+    "想找"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-29"
+  },
+  "https://www.v2ex.com/t/1268482|做了个 mac 效率工具 包含 dock 截图 启动器，想找几位朋友试用一下，有兴趣也可以一起开发": {
+   "title": "做了个 Mac 效率工具 包含 Dock 截图 启动器，想找几位朋友试用一下，有兴趣也可以一起开发",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1268482",
+   "extra": "V2EX · 程序员 · 1 回复",
+   "excerpt": "大家好，最近在做一款叫 **Nudge** 的 Mac 菜单栏工具。想找几位用 **macOS 27 或更高版本** 的朋友，试试启动器、刘海岛、截图和工作区 Dock。 目前有几个问题，我想做一些菜单栏的管理，参考了 icon 这种逻辑感觉效果不是很好，后续也没有时间优化 1. 启动器 2. 刘海屏与刘海岛 ![1798514415186000_E17C9673-57F0-406C-B004-53A3EC1C9667](https://p.ipic.vip/a4mkwv.png) 3. 截图与标注 4. 工作区 Dock ![1798514349522000_36499C19-769F-4A",
+   "evidence_quote": "大家好，最近在做一款叫 **Nudge** 的 Mac 菜单栏工具。想找几位用 **macOS 27 或更高版本** 的朋友，试试启动器、刘海岛、截图和工作区 Dock。 目前有几个问题，我想做一些菜单栏的管理，参考了 icon 这种逻辑感觉效果不是很好，后续也没有时间优化 1. 启动器 2. 刘海屏与刘海岛 ![17",
+   "category": "recommendation",
+   "matched_keywords": [
+    "想找"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-29"
+  },
+  "https://news.ycombinator.com/item?id=51098067|ask hn: online space for substantive discussions": {
+   "title": "Ask HN: Online Space for Substantive Discussions",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51098067",
+   "extra": "Hacker News · Ask HN · 1 评论",
+   "excerpt": "Is there a well-moderated online space where people engage in discussions that are not full of retorts and scoring points without substance? I know it&#x27;s a long running trope, but I swear the rise of LLM postings on HN, combined with low effort takes on politics has truly lowered the level of di",
+   "evidence_quote": "Is there a well-moderated online space where people engage in discussions that are not full of retorts and scoring points without substance? I know it&#x27;s a ",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "is there"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-29"
+  },
+  "https://news.ycombinator.com/item?id=51095831|hit a guardrail- file a chargeback": {
+   "title": "Hit a Guardrail- File a Chargeback",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51095831",
+   "extra": "Hacker News · Ask HN · 13 评论",
+   "excerpt": "I was working on my personal website project last night and hit claude&#x27;s guardrails for no reason. I filed a chargeback, and cancelled my subscription. I paid for a service and the service was not provided as advertised. I encourage others to do the same if you feel frustrated and willing to sw",
+   "evidence_quote": "I was working on my personal website project last night and hit claude&#x27;s guardrails for no reason. I filed a chargeback, and cancelled my subscription. I p",
+   "category": "complaint",
+   "matched_keywords": [
+    "frustrated"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-29"
+  },
+  "https://news.ycombinator.com/item?id=51094500|ask hn: self hosted google workspace email": {
+   "title": "Ask HN: Self hosted Google workspace email",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51094500",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "I have 6 custom domains that I receive email on and paying Google Workspace for 4 annual single user plans. I have extra EC2 capacity and want to attempt self hosting inbound&#x2F;outbound mail for my custom domains. Prefer containerized deploy. Any recommendations? I took a peak and quick install o",
+   "evidence_quote": "I have 6 custom domains that I receive email on and paying Google Workspace for 4 annual single user plans. I have extra EC2 capacity and want to attempt self h",
+   "category": "recommendation",
+   "matched_keywords": [
+    "recommend"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2026-12-29"
   }
  },
  "runs": [
@@ -3732,15 +3834,42 @@
      "hits": 9
     }
    ]
+  },
+  {
+   "ts": "2026-12-29 16:18:12",
+   "new": 6,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 55 帖，命中 3 条",
+     "fetched": 55,
+     "hits": 3
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 3 条",
+     "fetched": 50,
+     "hits": 3
+    }
+   ]
   }
  ],
  "last_sources": [
   {
    "name": "V2EX",
    "ok": true,
-   "note": "抓到 49 帖，命中 6 条",
-   "fetched": 49,
-   "hits": 6
+   "note": "抓到 55 帖，命中 3 条",
+   "fetched": 55,
+   "hits": 3
   },
   {
    "name": "Reddit",
@@ -3752,9 +3881,9 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "note": "抓到 50 帖，命中 9 条",
+   "note": "抓到 50 帖，命中 3 条",
    "fetched": 50,
-   "hits": 9
+   "hits": 3
   }
  ]
 }
