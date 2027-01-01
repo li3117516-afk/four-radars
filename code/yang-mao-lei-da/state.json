@@ -1286,44 +1286,42 @@
    "source_url": "https://www.ghacks.net/2026/12/30/steamletter-free-game-alerts-android/",
    "published": "Wed, 30 De",
    "found_at": "2026-12-31 15:56:42"
+  },
+  "https://post.smzdm.com/p/a0332q38/|买贵能退差价，线上线下本来就一个价：源氏木语什么时候买最划算": {
+   "title": "买贵能退差价，线上线下本来就一个价：源氏木语什么时候买最划算",
+   "category": "其他",
+   "value_text": "\"大促前一天点开购物车，这件家具居然比平时还贵。\"这大概是买源氏木语最经典的一次心跳。真有人碰上过，气冲冲找客服对质，结果是个大乌龙：没涨价，只是平台券失效了。那两天刚好卡在活动空档期，之前的券过期、立减没叠上，对比着看就像涨价。用这位当事人的话说，“差...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/a0332q38/",
+   "published": "Fri, 01 Ja",
+   "found_at": "2027-01-01 16:11:26"
+  },
+  "https://www.appinn.com/eggs-christmas-2026/|每日赛博领鸡蛋（2026 圣诞特别版）1月1日": {
+   "title": "每日赛博领鸡蛋（2026 圣诞特别版）1月1日",
+   "category": "其他",
+   "value_text": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，多数仅送 24 小时，最后一款现已揭晓，可以领整整一周。免费领取后可保留在游戏库中。青小蛙会每天更新这",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/eggs-christmas-2026/",
+   "published": "Fri, 01 Ja",
+   "found_at": "2027-01-01 16:11:26"
+  },
+  "https://www.iplaysoft.com/viewrs.html|启动仅 0.12 秒！“秒开”看图工具 viewrs ！小巧免费开源跨平台 (win/mac/linux)": {
+   "title": "启动仅 0.12 秒！“秒开”看图工具 ViewRS ！小巧免费开源跨平台 (Win/Mac/Linux)",
+   "category": "其他",
+   "value_text": "电脑上一堆 壁纸 、摄影照片、工作 素材 ，每天要重复打开几十遍，但经常都需要等待加载，非常烦人。明明现在电脑性能已经很强，但「 看图 」这个简单的需求，居然没多少软件能做得好。 Windows 11 自带的“照片”应用安装后占用 881MB 空间，打开一张 JPG 吃掉 140 MB 内存，堪比一个虚拟机了。 ViewRS 是一款轻量小巧+速度飞快的看图软件！Win、macOS 和 Linux ",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "异次元软件世界",
+   "source_url": "https://www.iplaysoft.com/viewrs.html",
+   "published": "Thu, 31 De",
+   "found_at": "2027-01-01 16:11:26"
   }
  },
  "runs": [
-  {
-   "ts": "2026-12-12 23:34:55",
-   "status": "ok",
-   "fetched": 110,
-   "new": 8,
-   "removed": 0,
-   "feeds": [
-    {
-     "name": "什么值得买",
-     "ok": true,
-     "note": "抓到 20 条，命中 2 条"
-    },
-    {
-     "name": "小众软件",
-     "ok": true,
-     "note": "抓到 10 条，命中 6 条"
-    },
-    {
-     "name": "异次元软件世界",
-     "ok": true,
-     "note": "抓到 30 条，命中 20 条"
-    },
-    {
-     "name": "少数派",
-     "ok": true,
-     "note": "抓到 10 条，命中 0 条"
-    },
-    {
-     "name": "Ghacks",
-     "ok": true,
-     "note": "抓到 40 条，命中 7 条"
-    }
-   ],
-   "error": ""
-  },
   {
    "ts": "2026-12-13 22:25:35",
    "status": "ok",
@@ -1988,18 +1986,53 @@
     }
    ],
    "error": ""
+  },
+  {
+   "ts": "2027-01-01 16:11:26",
+   "status": "ok",
+   "fetched": 110,
+   "new": 3,
+   "removed": 0,
+   "feeds": [
+    {
+     "name": "什么值得买",
+     "ok": true,
+     "note": "抓到 20 条，命中 1 条"
+    },
+    {
+     "name": "小众软件",
+     "ok": true,
+     "note": "抓到 10 条，命中 1 条"
+    },
+    {
+     "name": "异次元软件世界",
+     "ok": true,
+     "note": "抓到 30 条，命中 20 条"
+    },
+    {
+     "name": "少数派",
+     "ok": true,
+     "note": "抓到 10 条，命中 0 条"
+    },
+    {
+     "name": "Ghacks",
+     "ok": true,
+     "note": "抓到 40 条，命中 6 条"
+    }
+   ],
+   "error": ""
   }
  ],
  "last_feeds": [
   {
    "name": "什么值得买",
    "ok": true,
-   "note": "抓到 20 条，命中 2 条"
+   "note": "抓到 20 条，命中 1 条"
   },
   {
    "name": "小众软件",
    "ok": true,
-   "note": "抓到 10 条，命中 2 条"
+   "note": "抓到 10 条，命中 1 条"
   },
   {
    "name": "异次元软件世界",
@@ -2014,7 +2047,7 @@
   {
    "name": "Ghacks",
    "ok": true,
-   "note": "抓到 40 条，命中 7 条"
+   "note": "抓到 40 条，命中 6 条"
   }
  ]
 }
