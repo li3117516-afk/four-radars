@@ -1319,44 +1319,42 @@
    "source_url": "https://www.iplaysoft.com/viewrs.html",
    "published": "Thu, 31 De",
    "found_at": "2027-01-01 16:11:26"
+  },
+  "https://post.smzdm.com/p/a6zzlggg/|电动车颠得屁股疼？先别换减震，免费的调完再花钱": {
+   "title": "电动车颠得屁股疼？先别换减震，免费的调完再花钱",
+   "category": "其他",
+   "value_text": "电动车颠得屁股疼？先别换减震，免费的调完再花钱骑电动车的人，十个有八个吐槽原厂减震硬。但翻遍测评区和修车铺的反馈，你会发现一个扎心的事实：真正需要换减震的，可能不到一半。剩下那半，问题压根不在减震上。先说为什么原厂减震普遍偏硬。厂家要兼顾载人载货、跑烂路...",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "什么值得买",
+   "source_url": "https://post.smzdm.com/p/a6zzlggg/",
+   "published": "Sat, 02 Ja",
+   "found_at": "2027-01-02 15:42:07"
+  },
+  "https://www.appinn.com/eggs-christmas-2026/|每日赛博领鸡蛋（2026 圣诞特别版）1月2日": {
+   "title": "每日赛博领鸡蛋（2026 圣诞特别版）1月2日",
+   "category": "免费试用",
+   "value_text": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，多数仅送 24 小时。每日神秘游戏已经结束，最后一款可以领整整一周，Epic 恢复每周限免的节奏。免费",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "小众软件",
+   "source_url": "https://www.appinn.com/eggs-christmas-2026/",
+   "published": "Sat, 02 Ja",
+   "found_at": "2027-01-02 15:42:07"
+  },
+  "https://www.ghacks.net/2027/01/01/second-seat-windows-11-two-users-one-pc/|second seat turns one windows 11 pc into two gaming seats sharing one graphics card": {
+   "title": "Second Seat Turns One Windows 11 PC Into Two Gaming Seats Sharing One Graphics Card",
+   "category": "其他",
+   "value_text": "Second Seat is a free, open source tool that lets two people use one Windows 11 PC at the same time, each with their own monitor, keyboard, mouse,&#8230; Thank you for being a Ghacks reader. The post ",
+   "deadline_text": "",
+   "deadline_date": "",
+   "source_name": "Ghacks",
+   "source_url": "https://www.ghacks.net/2027/01/01/second-seat-windows-11-two-users-one-pc/",
+   "published": "Fri, 01 Ja",
+   "found_at": "2027-01-02 15:42:07"
   }
  },
  "runs": [
-  {
-   "ts": "2026-12-13 22:25:35",
-   "status": "ok",
-   "fetched": 110,
-   "new": 5,
-   "removed": 0,
-   "feeds": [
-    {
-     "name": "什么值得买",
-     "ok": true,
-     "note": "抓到 20 条，命中 2 条"
-    },
-    {
-     "name": "小众软件",
-     "ok": true,
-     "note": "抓到 10 条，命中 6 条"
-    },
-    {
-     "name": "异次元软件世界",
-     "ok": true,
-     "note": "抓到 30 条，命中 20 条"
-    },
-    {
-     "name": "少数派",
-     "ok": true,
-     "note": "抓到 10 条，命中 0 条"
-    },
-    {
-     "name": "Ghacks",
-     "ok": true,
-     "note": "抓到 40 条，命中 7 条"
-    }
-   ],
-   "error": ""
-  },
   {
    "ts": "2026-12-14 23:36:56",
    "status": "ok",
@@ -2021,6 +2019,41 @@
     }
    ],
    "error": ""
+  },
+  {
+   "ts": "2027-01-02 15:42:07",
+   "status": "ok",
+   "fetched": 110,
+   "new": 3,
+   "removed": 0,
+   "feeds": [
+    {
+     "name": "什么值得买",
+     "ok": true,
+     "note": "抓到 20 条，命中 1 条"
+    },
+    {
+     "name": "小众软件",
+     "ok": true,
+     "note": "抓到 10 条，命中 1 条"
+    },
+    {
+     "name": "异次元软件世界",
+     "ok": true,
+     "note": "抓到 30 条，命中 20 条"
+    },
+    {
+     "name": "少数派",
+     "ok": true,
+     "note": "抓到 10 条，命中 0 条"
+    },
+    {
+     "name": "Ghacks",
+     "ok": true,
+     "note": "抓到 40 条，命中 5 条"
+    }
+   ],
+   "error": ""
   }
  ],
  "last_feeds": [
@@ -2047,7 +2080,7 @@
   {
    "name": "Ghacks",
    "ok": true,
-   "note": "抓到 40 条，命中 6 条"
+   "note": "抓到 40 条，命中 5 条"
   }
  ]
 }

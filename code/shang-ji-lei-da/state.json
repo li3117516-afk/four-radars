@@ -3872,6 +3872,143 @@
    "monetization": "",
    "refined": false,
    "found_on": "2027-01-01"
+  },
+  "https://www.v2ex.com/t/1269307|我把 11,062 个宋体汉字拆成了 133,685 笔，数据和算法都开源了": {
+   "title": "我把 11,062 个宋体汉字拆成了 133,685 笔，数据和算法都开源了",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1269307",
+   "extra": "V2EX · 分享创造 · 12 回复",
+   "excerpt": "业务需要，能正确展示常见汉字正确的书写顺序。搜了一圈发现还是 GitHub 上的 Make Me a Hanzi 项目，提供了楷体的汉字笔画数据，但楷体的字体本身覆盖范围较小，甚至无法覆盖全《通用规范汉字》的 8105 个字。我需要一份宋体的，找了一圈没找到，于是决定自己做一份。 项目取名 Make Me a Songti，向前者致敬。成品可以在这里体验，随便输入一个汉字试试。https://chinese-typing-practice.com/projects/makemeasongti/explorer/ ### 一个字体文件里，究竟有没有笔画？ 最初觉得这件事应该挺简单的。 笔顺有国家",
+   "evidence_quote": "业务需要，能正确展示常见汉字正确的书写顺序。搜了一圈发现还是 GitHub 上的 Make Me a Hanzi 项目，提供了楷体的汉字笔画数据，但楷体的字体本身覆盖范围较小，甚至无法覆盖全《通用规范汉字》的 8105 个字。我需要一份宋体的，找了一圈没找到，于是决定自己做一份。 项目取名 Make Me a Song",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2027-01-02"
+  },
+  "https://www.v2ex.com/t/1269333|有人在用 skydive 了吗？体验感如何？有没有人推荐一下我应该用 gemini 还是 skydive，想要一个能一直帮我盯盘和分析的 ai，准备让 ai 帮我直播": {
+   "title": "有人在用 skydive 了吗？体验感如何？有没有人推荐一下我应该用 gemini 还是 skydive，想要一个能一直帮我盯盘和分析的 ai，准备让 ai 帮我直播",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1269333",
+   "extra": "V2EX · macOS · 11 回复",
+   "excerpt": "",
+   "evidence_quote": "有人在用 skydive 了吗？体验感如何？有没有人推荐一下我应该用 gemini 还是 skydive，想要一个能一直帮我盯盘和分析的 ai，准备让 ai 帮我直播",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有",
+    "想要一个"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2027-01-02"
+  },
+  "https://www.v2ex.com/t/1269400|程序员转行教培怎么样？": {
+   "title": "程序员转行教培怎么样？",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1269400",
+   "extra": "V2EX · 问与答 · 7 回复",
+   "excerpt": "本人双非硕士学历 本科：电气工程及其自动化 硕士：控制工程 干了 3 年软件开发，现在已经彻底失业，行业也没了。。。 有没有程序员已经转行教培的老哥聊聊好不好转，有哪些坑？ 或者失业的程序员你们都转行去哪里了？？？",
+   "evidence_quote": "本人双非硕士学历 本科：电气工程及其自动化 硕士：控制工程 干了 3 年软件开发，现在已经彻底失业，行业也没了。。。 有没有程序员已经转行教培的老哥聊聊好不好转，有哪些坑？ 或者失业的程序员你们都转行去哪里了？？？",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2027-01-02"
+  },
+  "https://www.v2ex.com/t/1269388|独立开发 app 接入大模型，现在有没有靠谱的免费方案？": {
+   "title": "独立开发 APP 接入大模型，现在有没有靠谱的免费方案？",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1269388",
+   "extra": "V2EX · 问与答 · 4 回复",
+   "excerpt": "如题，自己最近在开发一个个人 APP，核心场景是**图片内容分析**（需要调用多模态/视觉大模型）。 产品的长期规划是**让用户自己填 API Key 或者登录账号**使用（BYOK 模式），这样后续我不需要承担用户的 Token 成本。但目前还在前期开发和测试验证阶段，想先找一些**免费**或者**低成本白嫖**的方案把流程跑通。 想请教一下各位大佬，目前针对图片分析/视觉理解，有哪些靠谱的免费路子？比如： 1. **云厂商 / 平台的免费视觉 API**：例如国内或海外哪些平台的 API 现在有长期免费的多模态模型，或者比较大方的免费额度？ 2. **中转 / 聚合平台**：有没有稳定且带",
+   "evidence_quote": "如题，自己最近在开发一个个人 APP，核心场景是**图片内容分析**（需要调用多模态/视觉大模型）。 产品的长期规划是**让用户自己填 API Key 或者登录账号**使用（BYOK 模式），这样后续我不需要承担用户的 Token 成本。但目前还在前期开发和测试验证阶段，想先找一些**免费**或者**低成本白嫖**的方",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2027-01-02"
+  },
+  "https://www.v2ex.com/t/1269374|watch 上不同地区 app store 的 app 似乎没办法下载和更新": {
+   "title": "watch 上不同地区 App Store 的 app 似乎没办法下载和更新",
+   "source_name": "V2EX",
+   "source_url": "https://www.v2ex.com/t/1269374",
+   "extra": "V2EX ·  WATCH · 0 回复",
+   "excerpt": "忘记从什么时候开始 Apple Watch 上的 app 下载和更新只能在手机上切换回原 app 的购买地区才行 不能和手机一样跨区更新 不知道有没有什么解决办法没有",
+   "evidence_quote": "忘记从什么时候开始 Apple Watch 上的 app 下载和更新只能在手机上切换回原 app 的购买地区才行 不能和手机一样跨区更新 不知道有没有什么解决办法没有",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "有没有"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2027-01-02"
+  },
+  "https://news.ycombinator.com/item?id=51151388|looking for good ai for video generation": {
+   "title": "Looking for good AI for video generation",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51151388",
+   "extra": "Hacker News · Ask HN · 0 评论",
+   "excerpt": "anyone know which ai is best for video generation like to make alomst real life animations,i know some but im not sure which one is the best since there are a lot and cant really trust promotions",
+   "evidence_quote": "anyone know which ai is best for video generation like to make alomst real life animations,i know some but im not sure which one is the best since there are a l",
+   "category": "recommendation",
+   "matched_keywords": [
+    "looking for"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2027-01-02"
+  },
+  "https://news.ycombinator.com/item?id=51149801|ask hn: print magazines worth supporting?": {
+   "title": "Ask HN: Print magazines worth supporting?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51149801",
+   "extra": "Hacker News · Ask HN · 166 评论",
+   "excerpt": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting.",
+   "evidence_quote": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any re",
+   "category": "recommendation",
+   "matched_keywords": [
+    "recommend"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2027-01-02"
+  },
+  "https://news.ycombinator.com/item?id=51146057|ask hn: how do you position your portfolio for a possible asi world?": {
+   "title": "Ask HN: How do you position your portfolio for a possible ASI world?",
+   "source_name": "Hacker News",
+   "source_url": "https://news.ycombinator.com/item?id=51146057",
+   "extra": "Hacker News · Ask HN · 2 评论",
+   "excerpt": "Hi all, I would love to hear how you all protect&#x2F;position your money for a potential AGI&#x2F;ASI world. It feels harder than ever to predict what&#x27;ll be valuable in 1-3 years. I&#x27;ll start. For context: I&#x27;m aiming for 10% returns per year, but I&#x27;m not willing to make the full ",
+   "evidence_quote": "Hi all, I would love to hear how you all protect&#x2F;position your money for a potential AGI&#x2F;ASI world. It feels harder than ever to predict what&#x27;ll ",
+   "category": "unmet_need",
+   "matched_keywords": [
+    "how do you"
+   ],
+   "summary": "",
+   "signal_strength": null,
+   "monetization": "",
+   "refined": false,
+   "found_on": "2027-01-02"
   }
  },
  "runs": [
@@ -4522,15 +4659,42 @@
      "hits": 7
     }
    ]
+  },
+  {
+   "ts": "2027-01-02 15:42:06",
+   "new": 8,
+   "sources": [
+    {
+     "name": "V2EX",
+     "ok": true,
+     "note": "抓到 46 帖，命中 5 条",
+     "fetched": 46,
+     "hits": 5
+    },
+    {
+     "name": "Reddit",
+     "ok": false,
+     "note": "本轮抓取失败：HTTP Error 429: Too Many Requests",
+     "fetched": 0,
+     "hits": 0
+    },
+    {
+     "name": "Hacker News",
+     "ok": true,
+     "note": "抓到 50 帖，命中 3 条",
+     "fetched": 50,
+     "hits": 3
+    }
+   ]
   }
  ],
  "last_sources": [
   {
    "name": "V2EX",
    "ok": true,
-   "note": "抓到 50 帖，命中 7 条",
-   "fetched": 50,
-   "hits": 7
+   "note": "抓到 46 帖，命中 5 条",
+   "fetched": 46,
+   "hits": 5
   },
   {
    "name": "Reddit",
@@ -4542,9 +4706,9 @@
   {
    "name": "Hacker News",
    "ok": true,
-   "note": "抓到 50 帖，命中 7 条",
+   "note": "抓到 50 帖，命中 3 条",
    "fetched": 50,
-   "hits": 7
+   "hits": 3
   }
  ]
 }
